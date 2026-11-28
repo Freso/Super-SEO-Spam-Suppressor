@@ -15268,8 +15268,6 @@
 ::1 www.221war.tokyo
 ::1 221x38.cyou
 ::1 www.221x38.cyou
-::1 222-t.com
-::1 www.222-t.com
 ::1 222.142.183.194
 ::1 www.222.142.183.194
 ::1 222.5634111.com
@@ -75520,8 +75518,6 @@
 ::1 www.allergy-relief-guide.info
 ::1 allerhand-md.de
 ::1 www.allerhand-md.de
-::1 allerleitrendshop.de
-::1 www.allerleitrendshop.de
 ::1 allerockgunho.tk
 ::1 www.allerockgunho.tk
 ::1 alleroed-mc.dk
@@ -160780,8 +160776,6 @@
 ::1 www.chimacakara.ga
 ::1 chimavolthengerp.tk
 ::1 www.chimavolthengerp.tk
-::1 chimballsas.com
-::1 www.chimballsas.com
 ::1 chimedaful.tk
 ::1 www.chimedaful.tk
 ::1 chimembtalisboi.ml
@@ -190232,8 +190226,6 @@
 ::1 www.crypsoftremlilipop.tk
 ::1 crypteo.io
 ::1 www.crypteo.io
-::1 crypto-bulot.com
-::1 www.crypto-bulot.com
 ::1 crypto-currency-exchanges.trade
 ::1 www.crypto-currency-exchanges.trade
 ::1 crypto-institute.com
@@ -216988,8 +216980,6 @@
 ::1 www.divorcesailing.com
 ::1 divorcioenciudadreal.es
 ::1 www.divorcioenciudadreal.es
-::1 divorion.com
-::1 www.divorion.com
 ::1 divtgt.tokyo
 ::1 www.divtgt.tokyo
 ::1 divxlemaces.tk
@@ -490844,8 +490834,6 @@
 ::1 www.novambients.de
 ::1 novamenstruhilfe.de
 ::1 www.novamenstruhilfe.de
-::1 novando.de
-::1 www.novando.de
 ::1 novanw.net
 ::1 www.novanw.net
 ::1 novaoutletshopcheckout.online
@@ -522518,8 +522506,6 @@
 ::1 www.patagoniaoutlet.fr
 ::1 patagoniaoutletfrance.fr
 ::1 www.patagoniaoutletfrance.fr
-::1 patagoniasat.at
-::1 www.patagoniasat.at
 ::1 patagoniasparis.fr
 ::1 www.patagoniasparis.fr
 ::1 patagsfulteno.tk
@@ -695126,6 +695112,8 @@
 ::1 www.trade-industry.eu
 ::1 trade-money.cam
 ::1 www.trade-money.cam
+::1 trade-pro.io
+::1 www.trade-pro.io
 ::1 trade-republic-france.fr
 ::1 www.trade-republic-france.fr
 ::1 trade-shop.online
@@ -783734,8 +783722,6 @@
 ::1 www.xxxxcumwap.buzz
 ::1 xxxxhereforum.buzz
 ::1 www.xxxxhereforum.buzz
-::1 xxxxlutz.shop
-::1 www.xxxxlutz.shop
 ::1 xxxxnewsxcams.xyz
 ::1 www.xxxxnewsxcams.xyz
 ::1 xxxxnxxhd.agency
@@ -805872,6 +805858,8 @@
 ::1 www.zigggastclapavexib.tk
 ::1 ziggssanchintvani.tk
 ::1 www.ziggssanchintvani.tk
+::1 zignalor.at
+::1 www.zignalor.at
 ::1 zigoko.bar
 ::1 www.zigoko.bar
 ::1 zigora.tokyo
