@@ -76418,6 +76418,8 @@
 ::1 www.alpauhiggting.tk
 ::1 alpaysiometfia.ml
 ::1 www.alpaysiometfia.ml
+::1 alpbeat.com
+::1 www.alpbeat.com
 ::1 alpebitwara.cf
 ::1 www.alpebitwara.cf
 ::1 alpecfedisvu.cf
@@ -120836,6 +120838,8 @@
 ::1 www.bitcoin-shop.ro
 ::1 bitcoin-xact.fr
 ::1 www.bitcoin-xact.fr
+::1 bitcoin360ai.com
+::1 www.bitcoin360ai.com
 ::1 bitcoinblackfriday.com
 ::1 www.bitcoinblackfriday.com
 ::1 bitcoineer.ai
@@ -200056,6 +200060,8 @@
 ::1 www.daverresa.ml
 ::1 davesandbusters.com
 ::1 www.davesandbusters.com
+::1 davesbiomarkt.de
+::1 www.davesbiomarkt.de
 ::1 daveskerspalkala.tk
 ::1 www.daveskerspalkala.tk
 ::1 david-pauli24.de
@@ -206282,6 +206288,8 @@
 ::1 www.derjmi.rest
 ::1 derjohnmemarthersba.tk
 ::1 www.derjohnmemarthersba.tk
+::1 derkaminofenhandel.de
+::1 www.derkaminofenhandel.de
 ::1 derkatapecdefor.tk
 ::1 www.derkatapecdefor.tk
 ::1 derkatzenshop.de
@@ -214378,8 +214386,6 @@
 ::1 www.directdns.info
 ::1 directedwisdom.com
 ::1 www.directedwisdom.com
-::1 directepargne.com
-::1 www.directepargne.com
 ::1 directeurdestransfertbnp.fr
 ::1 www.directeurdestransfertbnp.fr
 ::1 directeursocgen.fr
@@ -349910,8 +349916,6 @@
 ::1 www.ilulkifgoci.ml
 ::1 ilumanic.tk
 ::1 www.ilumanic.tk
-::1 ilumina.center
-::1 www.ilumina.center
 ::1 ilunenkleson.gq
 ::1 www.ilunenkleson.gq
 ::1 ilupinnancess.tk
@@ -378880,8 +378884,6 @@
 ::1 www.justcuvendiatrad.tk
 ::1 justcv.com
 ::1 www.justcv.com
-::1 justdance-events.nl
-::1 www.justdance-events.nl
 ::1 justdesicni.tk
 ::1 www.justdesicni.tk
 ::1 justdirtdege.tk
@@ -425008,8 +425010,6 @@
 ::1 www.loveherbal.com
 ::1 lovehub.life
 ::1 www.lovehub.life
-::1 loveideaet.click
-::1 www.loveideaet.click
 ::1 loveisfreedomstore.com
 ::1 www.loveisfreedomstore.com
 ::1 lovekitchen.org
@@ -443114,6 +443114,8 @@
 ::1 www.medialogi.xyz
 ::1 mediamarkit.de
 ::1 www.mediamarkit.de
+::1 mediamarkt-gg.de
+::1 www.mediamarkt-gg.de
 ::1 mediamattei.it
 ::1 www.mediamattei.it
 ::1 mediamaxi.online
@@ -444478,8 +444480,6 @@
 ::1 www.melitiliphibard.cf
 ::1 melitta-online.cz
 ::1 www.melitta-online.cz
-::1 melittaosterreich.at
-::1 www.melittaosterreich.at
 ::1 melivivestzeab.ml
 ::1 www.melivivestzeab.ml
 ::1 meliwan.fr
@@ -450258,8 +450258,6 @@
 ::1 www.milanostore-outlet.fr
 ::1 milapchaelirabra.tk
 ::1 www.milapchaelirabra.tk
-::1 milaravibes.de
-::1 www.milaravibes.de
 ::1 milcalatahaja.tk
 ::1 www.milcalatahaja.tk
 ::1 milcelltolengeeks.tk
@@ -606454,6 +606452,8 @@
 ::1 www.salesrentalsservice.com
 ::1 salestore-vip.shop
 ::1 www.salestore-vip.shop
+::1 salestores.shop
+::1 www.salestores.shop
 ::1 salesupocord.cf
 ::1 www.salesupocord.cf
 ::1 salesupply.news
@@ -606630,8 +606630,6 @@
 ::1 www.salomonoutlet.fr
 ::1 salomonoutletgermany.de
 ::1 www.salomonoutletgermany.de
-::1 salomonoutletireland.com
-::1 www.salomonoutletireland.com
 ::1 salomonoutletstoresusa.com
 ::1 www.salomonoutletstoresusa.com
 ::1 salomonparis.fr
@@ -636766,6 +636764,8 @@
 ::1 www.solargeotech.net
 ::1 solargier-poland.click
 ::1 www.solargier-poland.click
+::1 solarheim.com
+::1 www.solarheim.com
 ::1 solaricstore.com
 ::1 www.solaricstore.com
 ::1 solarien-berlin.de
@@ -670166,6 +670166,8 @@
 ::1 www.teksmz.rest
 ::1 tekst-piosenki.eu
 ::1 www.tekst-piosenki.eu
+::1 tekstnet.com
+::1 www.tekstnet.com
 ::1 tekthost.info
 ::1 www.tekthost.info
 ::1 tektisecicopa.tk
@@ -695124,6 +695126,8 @@
 ::1 www.trade.amlin-limited.info
 ::1 trade.republicgestion.cc
 ::1 www.trade.republicgestion.cc
+::1 trade.republicgestion.com
+::1 www.trade.republicgestion.com
 ::1 trade.xyz
 ::1 www.trade.xyz
 ::1 trade212-fr.fr
@@ -741660,8 +741664,6 @@
 ::1 www.vitals-formulairs.fr
 ::1 vitamin-ss.xyz
 ::1 www.vitamin-ss.xyz
-::1 vitaminedirekt.com
-::1 www.vitaminedirekt.com
 ::1 vitaminizingfrshc.buzz
 ::1 www.vitaminizingfrshc.buzz
 ::1 vitaminz.si
@@ -744260,8 +744262,6 @@
 ::1 www.vorimelele.cf
 ::1 vorisol-fr.fr
 ::1 www.vorisol-fr.fr
-::1 vorisol.com.de
-::1 www.vorisol.com.de
 ::1 vorisolofficiel.fr
 ::1 www.vorisolofficiel.fr
 ::1 vorlemovapli.tk
