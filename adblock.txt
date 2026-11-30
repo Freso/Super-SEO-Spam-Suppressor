@@ -2755,7 +2755,6 @@
 ||1-class-sexshop.dk^$document
 ||1-coolzino.fr^$document
 ||1-jj.xyz^$document
-||1-rx-shop.com^$document
 ||1-speaking.com^$document
 ||1-win.fr^$document
 ||1-wins.fr^$document
@@ -3278,6 +3277,7 @@
 ||123secure.org^$document
 ||123tng.buzz^$document
 ||123vin.com^$document
+||123woning.com^$document
 ||123xrw.shop^$document
 ||124.163.130.175^$document
 ||124.91.237.188^$document
@@ -6000,7 +6000,6 @@
 ||1ncbym8.shop^$document
 ||1ne6hz.cyou^$document
 ||1neegr8.shop^$document
-||1netzteil.de^$document
 ||1neuq.cyou^$document
 ||1newstoregame.com^$document
 ||1nfjfz8.shop^$document
@@ -30960,8 +30959,6 @@
 ||abobemax.fr^$document
 ||abobfolgaupi.ml^$document
 ||abocakchanmoti.tk^$document
-||abodeare.com^$document
-||abodeena.com^$document
 ||abodespot.com^$document
 ||abodisneyplus.fr^$document
 ||abodtagajet.ml^$document
@@ -35762,6 +35759,7 @@
 ||aiai26.tokyo^$document
 ||aiajmz.tokyo^$document
 ||aiakid.rest^$document
+||aiakku.de^$document
 ||aiallure.com^$document
 ||aialone.xyz^$document
 ||aianimeartgeneratorfree.com^$document
@@ -49130,6 +49128,7 @@
 ||autohaus-ferkl.de^$document
 ||autohaus-keilhauer.de^$document
 ||autohaus-talk.de^$document
+||autohaus-wustenberg.de^$document
 ||autohauselsdorf.de^$document
 ||autohausfuerst.de^$document
 ||autohausszymon.cz^$document
@@ -60502,6 +60501,7 @@
 ||bitpoint.xyz^$document
 ||bitportfolio.de^$document
 ||bitprofix.com^$document
+||bitpsolution.com^$document
 ||bitreactor.dk^$document
 ||bitrotervadore.gq^$document
 ||bitsdrawadprosneu.tk^$document
@@ -64626,7 +64626,6 @@
 ||boxinvesting.com^$document
 ||boxklimade.com^$document
 ||boxlcw.bar^$document
-||boxloadpallet.com^$document
 ||boxmailserver-283.xyz^$document
 ||boxmaster.org^$document
 ||boxmg1.cyou^$document
@@ -65756,6 +65755,7 @@
 ||brennholz-konig.de^$document
 ||brennholz-pellets.com^$document
 ||brennholz-quelle.de^$document
+||brennholz-sale.com^$document
 ||brennholz-wieslohn.de^$document
 ||brennholz-world.at^$document
 ||brennholz-ws.de^$document
@@ -75151,6 +75151,7 @@
 ||catvitupamoncu.ml^$document
 ||catw.info^$document
 ||catwacuretlygun.cf^$document
+||catwebshop.com^$document
 ||catwolf.org^$document
 ||catysofremar.tk^$document
 ||caubebankrurantu.cf^$document
@@ -87020,7 +87021,6 @@
 ||coincpa.xyz^$document
 ||coindigital.xyz^$document
 ||coinediswarene.gq^$document
-||coinentvklp.top^$document
 ||coinfund.xyz^$document
 ||coinglobal.xyz^$document
 ||coinidabamys.ga^$document
@@ -104237,7 +104237,6 @@
 ||dewebhosetem.tk^$document
 ||dewebphypu.tk^$document
 ||deweeranacsmonsre.ga^$document
-||deweins.com^$document
 ||dewelviking.tk^$document
 ||dewesraveperfland.tk^$document
 ||dewettusupge.ga^$document
@@ -115839,6 +115838,7 @@
 ||easycash-biganos.fr^$document
 ||easycleancook.com^$document
 ||easycleanswpeden.tk^$document
+||easycontainer-gmbh.de^$document
 ||easyconvenient.com^$document
 ||easydealforever.xyz^$document
 ||easydisplay.no^$document
@@ -118546,6 +118546,7 @@
 ||einfacherkredit.com^$document
 ||einfachknorke.de^$document
 ||einfachlagerverwaltung.de^$document
+||einfachmobel.com^$document
 ||einfahbacken.de^$document
 ||einigkeit-tettenweis.de^$document
 ||einkaufsbahnhof-bewegt.de^$document
@@ -118968,7 +118969,6 @@
 ||ekzesz.tokyo^$document
 ||ekzjhg.bar^$document
 ||ekzjhg.rest^$document
-||ekzsale.shop^$document
 ||ekzx.cc^$document
 ||ekzywn.rest^$document
 ||el-gsuproos.eu^$document
@@ -121390,6 +121390,7 @@
 ||enginepadlock.com^$document
 ||enginepolicy.com^$document
 ||engines.tv^$document
+||enginflux.at^$document
 ||engjfg.tokyo^$document
 ||englandconfident.com^$document
 ||englandsoccerfanstore.com^$document
@@ -138164,7 +138165,6 @@
 ||fortiositherta.cf^$document
 ||fortiremafurdough.cf^$document
 ||fortirerire.tk^$document
-||fortis-heizoel.de^$document
 ||fortis-prime.com^$document
 ||fortisagipar.tk^$document
 ||fortithedismo.ga^$document
@@ -144161,6 +144161,7 @@
 ||gakker.eu^$document
 ||gakspyn.tokyo^$document
 ||galaauto.com^$document
+||galabau-brennholz.com^$document
 ||galabau-trautmann.de^$document
 ||galabingo-casino.fr^$document
 ||galabingocasino.fr^$document
@@ -144923,7 +144924,6 @@
 ||gartenbarriere.com^$document
 ||gartenbau-blomberg.de^$document
 ||gartenbau-service.de^$document
-||gartenbaukunster.de^$document
 ||gartenbaurheinruhr.de^$document
 ||gartenbedarf-online.com^$document
 ||gartenbiliger.com^$document
@@ -146188,6 +146188,7 @@
 ||geirecbumi.tk^$document
 ||geirodefmoiplanun.ml^$document
 ||geiromumema.ml^$document
+||geisleranhanger.de^$document
 ||geislurourunarde.ml^$document
 ||geisopgeco.tk^$document
 ||geisouffcredoceg.ga^$document
@@ -157048,7 +157049,6 @@
 ||gym-experte.de^$document
 ||gym-nation.de^$document
 ||gym-shark-france.fr^$document
-||gym2goshop.de^$document
 ||gymanoi.xyz^$document
 ||gymcnba.tokyo^$document
 ||gymcornticompslanzers.cf^$document
@@ -158141,7 +158141,6 @@
 ||habilitation-interieurgouv.fr^$document
 ||habitat-impact-positif.fr^$document
 ||habitataro.com^$document
-||habitatero.com^$document
 ||habitatovae.com^$document
 ||habitspaschers.fr^$document
 ||habitualivoryashes.com^$document
@@ -179997,6 +179996,7 @@
 ||investisafe.com^$document
 ||investissement-ehpad-2023.fr^$document
 ||investissement.strategie-business.com^$document
+||investissement.svbs-ltd.com^$document
 ||investixcrypto.com^$document
 ||investly-explained.com^$document
 ||investmaza.com^$document
@@ -191465,7 +191465,6 @@
 ||kaminanzuender.eu^$document
 ||kaminexpertstore.com^$document
 ||kamingmbh.de^$document
-||kaminholz-deppes.com^$document
 ||kaminholz-premium.de^$document
 ||kaminholz-wohnort.com^$document
 ||kaminholzbeumer.de^$document
@@ -191792,6 +191791,7 @@
 ||kartables.fr^$document
 ||kartamelejensie.cf^$document
 ||karteczki3d.pl^$document
+||kartensammlungen.com^$document
 ||kartideajesszo.ml^$document
 ||kartm.com^$document
 ||kartnucremoteva.tk^$document
@@ -196627,7 +196627,6 @@
 ||kosatec.fr^$document
 ||kosatil.xyz^$document
 ||kosdebalweilock.ml^$document
-||kosecikva.com^$document
 ||kosesobalunchver.cf^$document
 ||kosguk.es^$document
 ||kosidefju.tk^$document
@@ -220444,6 +220443,7 @@
 ||maveranbara.tk^$document
 ||maverfire.tk^$document
 ||maverification.fr^$document
+||maveroflipatm.com^$document
 ||maverruckgagghardhelp.tk^$document
 ||maveweaphi.cf^$document
 ||mavgpog.tokyo^$document
@@ -220464,6 +220464,7 @@
 ||mavitalinfo.fr^$document
 ||maviwhaphorithern.tk^$document
 ||mavkfh.rest^$document
+||mavordenoatm.com^$document
 ||mavorsehsderlacar.tk^$document
 ||mavulcatiro.ga^$document
 ||mavupzk.cn^$document
@@ -231974,6 +231975,7 @@
 ||msvolk.shop^$document
 ||msvqti.bar^$document
 ||msvqti.rest^$document
+||msw-handel.de^$document
 ||mswcdsd.bar^$document
 ||mswczq.rest^$document
 ||mswdiy.tokyo^$document
@@ -244778,6 +244780,7 @@
 ||nordoil.de^$document
 ||nordparisien.fr^$document
 ||nordpass.fr^$document
+||nordroestkaffee.shop^$document
 ||nordsee-agrar.com^$document
 ||nordsmitpoper.tk^$document
 ||nordstolz.com^$document
@@ -250007,7 +250010,6 @@
 ||official-lancaster.fr^$document
 ||officialadresim.biz^$document
 ||officialdtspharmacy.shop^$document
-||officialdubaichocolate.shop^$document
 ||officialeventss.buzz^$document
 ||officialfixdessertchocolatier.com^$document
 ||officialhimself.de^$document
@@ -264548,6 +264550,7 @@
 ||petsconcvelus.gq^$document
 ||petscysighpersgrosar.cf^$document
 ||petsdouthecharpo.cf^$document
+||petsend.execturm.shop^$document
 ||petserenviarec.tk^$document
 ||petsfanatic.com^$document
 ||petshops1.com^$document
@@ -282879,6 +282882,7 @@
 ||quenatecessu.ml^$document
 ||quenawiltiho.gq^$document
 ||quendora.com^$document
+||quendronal.com^$document
 ||queneatingcheemon.cf^$document
 ||queneocresakprim.gq^$document
 ||quenewoma.gq^$document
@@ -287098,7 +287102,6 @@
 ||rapopouconnajstruc.ml^$document
 ||raporttehling.tk^$document
 ||rapowordnaru.tk^$document
-||rapp-brennholz.com^$document
 ||rappdeditan.tk^$document
 ||rappel-ameii.fr^$document
 ||rappel-amendes.fr^$document
@@ -287591,7 +287594,6 @@
 ||raum-lust.de^$document
 ||raumbauteile.com^$document
 ||raumduftpflegebedarf.com^$document
-||raumgartenwerk.de^$document
 ||raumonmagire.ml^$document
 ||raumyburmemoo.tk^$document
 ||raumymabavihe.ml^$document
@@ -305021,6 +305023,7 @@
 ||sbgibi.tokyo^$document
 ||sbgvdrc.bar^$document
 ||sbhatzw.rest^$document
+||sbhbrennholzhandelug.de^$document
 ||sbhscc.bar^$document
 ||sbhscc.rest^$document
 ||sbhtzpa.bar^$document
@@ -306008,7 +306011,6 @@
 ||sciloczayde.tk^$document
 ||scilwebpathecanne.ga^$document
 ||scimatricscoachingclasses.in.net^$document
-||scimonge.com^$document
 ||scinanmirava.tk^$document
 ||scincallandbuhyd.ga^$document
 ||scindolltextika.ml^$document
@@ -310198,7 +310200,6 @@
 ||sev2eh9.cyou^$document
 ||sevabati.gq^$document
 ||sevacomsau.tk^$document
-||sevatrix.com^$document
 ||sevbesau.xyz^$document
 ||sevdrr.rest^$document
 ||seveap.tokyo^$document
@@ -310931,6 +310932,7 @@
 ||sfradsl.fr^$document
 ||sfraide.fr^$document
 ||sfral3.shop^$document
+||sfraldruko.at^$document
 ||sfrb8i.cyou^$document
 ||sfrbusiness-mobiles.fr^$document
 ||sfrcegetel.fr^$document
@@ -314104,6 +314106,7 @@
 ||sissifoodditou.gq^$document
 ||sissimnracomp.tk^$document
 ||sissioconbyrea.tk^$document
+||sissoko-keita.com^$document
 ||sissumeteatemp.gq^$document
 ||sissy-piss-diaper-porn.ru^$document
 ||sissyssoapswholesale.com^$document
@@ -328880,7 +328883,6 @@
 ||swathhokinchinghyd.gq^$document
 ||swathokuladbenchia.tk^$document
 ||swatnidila.tk^$document
-||swatpants.com^$document
 ||swattering.com^$document
 ||swatubcloussacge.tk^$document
 ||swatunizhuders.gq^$document
@@ -329865,6 +329867,7 @@
 ||sysdaitrimed.tk^$document
 ||sysdarofacta.gq^$document
 ||sysdazokena.tk^$document
+||syselforst.cz^$document
 ||sysgokidtaron.tk^$document
 ||syshizhi.com^$document
 ||syshodetamope.tk^$document
@@ -337173,6 +337176,7 @@
 ||terus.my.id^$document
 ||terusterpbulkzupf.ga^$document
 ||tervalomicon.tk^$document
+||tervandoka.com^$document
 ||tervanicorla.ml^$document
 ||tervechohocre.ga^$document
 ||tervenox.com^$document
@@ -364219,7 +364223,6 @@
 ||velililess.tk^$document
 ||velimese-bld.gov.tr^$document
 ||velinurero.tk^$document
-||velionpartner.net^$document
 ||velipawmacktreeh.gq^$document
 ||veliqo.fr^$document
 ||velitersset.tk^$document
@@ -364267,6 +364270,7 @@
 ||veltaspphelengdowsmet.cf^$document
 ||velthebepoti.gq^$document
 ||veltingdellra.tk^$document
+||veltriscapital.com^$document
 ||velttemptavesinlie.gq^$document
 ||velucrafounquikind.gq^$document
 ||veluflex.com^$document
@@ -370205,7 +370209,6 @@
 ||viomuccomppelan.tk^$document
 ||viomunconszil.tk^$document
 ||vioneonalfufar.tk^$document
-||vionicmexico.com^$document
 ||vionicshoesfrance.fr^$document
 ||vionrenores.tk^$document
 ||viopancwolfparchoi.tk^$document
@@ -370476,6 +370479,7 @@
 ||virejeneli.gq^$document
 ||virejimcula.cf^$document
 ||virekabsandthani.tk^$document
+||virelagentatm.com^$document
 ||virelmoewant.tk^$document
 ||virement-boursorama.fr^$document
 ||virement-leboncoin.fr^$document
@@ -370735,7 +370739,6 @@
 ||vital-sko.dk^$document
 ||vitalassur-formulaire.fr^$document
 ||vitalassur.fr^$document
-||vitaldelikatesse.com^$document
 ||vitale-actualisation.fr^$document
 ||vitale-actualiser.fr^$document
 ||vitale-aide.fr^$document
@@ -370830,6 +370833,7 @@
 ||vitalprime.fr^$document
 ||vitals-formulairs.fr^$document
 ||vitamin-ss.xyz^$document
+||vitaminedirekt.com^$document
 ||vitaminizingfrshc.buzz^$document
 ||vitaminz.si^$document
 ||vitamurigast.cf^$document
@@ -378330,6 +378334,7 @@
 ||westfetowargiabu.ml^$document
 ||westfielde.fr^$document
 ||westfieldfrance.fr^$document
+||westflethpassage.shop^$document
 ||westflicrupfo.tk^$document
 ||westflorsuppvinxand.ga^$document
 ||westgonpyheartrac.tk^$document
@@ -388633,6 +388638,7 @@
 ||xmadramen.club^$document
 ||xmanour.xyz^$document
 ||xmanpower.fr^$document
+||xmasschmuck.com^$document
 ||xmate.pp.ua^$document
 ||xmb.cc^$document
 ||xmbjqp.shop^$document
@@ -401205,6 +401211,7 @@
 ||zaloweb.vn^$document
 ||zalsivibilis.tk^$document
 ||zalvetra.com^$document
+||zalvori.com^$document
 ||zam7s90.cyou^$document
 ||zamaccajassangperc.ga^$document
 ||zamantravel.com.sa^$document
@@ -405049,6 +405056,7 @@
 ||zuluspins-casino.fr^$document
 ||zuluspins-fr.fr^$document
 ||zuluuc.dk^$document
+||zulveninvestatm.com^$document
 ||zulvoriax-official.fr^$document
 ||zulvoriaxofficial.fr^$document
 ||zulyjp.cyou^$document
@@ -405755,7 +405763,6 @@
 ||zyoepnol.shop^$document
 ||zyoonut.tokyo^$document
 ||zyp6wk.cyou^$document
-||zyphorbit-at.com^$document
 ||zypkpg.shop^$document
 ||zypnereaccoces.ml^$document
 ||zypocquiregici.gq^$document
