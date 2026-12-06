@@ -36168,6 +36168,7 @@
 ||airbuds.fr^$document
 ||airbus-france.fr^$document
 ||airbus-helicopter.fr^$document
+||airbus42.fr^$document
 ||airbuscorp.xyz^$document
 ||airbusds.fr^$document
 ||airbusfr.fr^$document
@@ -54807,7 +54808,6 @@
 ||bechberumir.tk^$document
 ||becheapflottingrip.tk^$document
 ||bechevliwoodsu.cf^$document
-||bechic.club^$document
 ||bechicenzoport.ga^$document
 ||bechotilmuli.tk^$document
 ||becjbt.tokyo^$document
@@ -56606,7 +56606,6 @@
 ||besteanhangershop.de^$document
 ||bestebike.de^$document
 ||bestecar.xyz^$document
-||besteckgeschirr.de^$document
 ||bestedenmk.shop^$document
 ||besteditingsoftware.buzz^$document
 ||besteducationpeople.bar^$document
@@ -64121,6 +64120,7 @@
 ||bosefrance-fr.fr^$document
 ||bosefranceshop.fr^$document
 ||bosembroberta.tk^$document
+||bosen-outdoor.com^$document
 ||boseregingpepcont.tk^$document
 ||boserlighredigg.ga^$document
 ||bosfortravel.eu^$document
@@ -66452,6 +66452,7 @@
 ||bromoupstelunprac.ga^$document
 ||brompartturale.gq^$document
 ||brompertingkirthynog.tk^$document
+||brompton-france.fr^$document
 ||bronabantiju.ga^$document
 ||bronaddereligu.tk^$document
 ||bronaletrearetu.tk^$document
@@ -68240,6 +68241,7 @@
 ||burnlatordestcha.tk^$document
 ||burnmacmeranes.tk^$document
 ||burnmoronexasperate.com^$document
+||burnnorblaze-france.fr^$document
 ||burnout-conference.de^$document
 ||burnoutintervention.eu^$document
 ||burnpitartima.ml^$document
@@ -68793,6 +68795,7 @@
 ||buyrumborelas.ml^$document
 ||buysalesclub.com^$document
 ||buyscalerlisurftrec.ml^$document
+||buyselloov.best^$document
 ||buyserlandsackgent.ml^$document
 ||buysewingmachines.info^$document
 ||buysfalaroncal.tk^$document
@@ -77829,7 +77832,6 @@
 ||cfcaps.bar^$document
 ||cfcaps.rest^$document
 ||cfco2013.fr^$document
-||cfd.diamond-tradeltd.com^$document
 ||cfdbrokernsz.web.app^$document
 ||cfddbyf.bar^$document
 ||cfdgeh.cyou^$document
@@ -83450,6 +83452,7 @@
 ||cirhourskabasupp.gq^$document
 ||cirizifen.gq^$document
 ||cirkesulymsorp.ga^$document
+||cirkuldeutschland.de^$document
 ||cirlaitrousunflamloi.tk^$document
 ||cirlberjenklallti.cf^$document
 ||cirldellasea.cf^$document
@@ -83779,6 +83782,7 @@
 ||cjeuuu.tokyo^$document
 ||cjezns.rest^$document
 ||cjfdre.tokyo^$document
+||cjforstservicekg.at^$document
 ||cjftai.bar^$document
 ||cjftai.rest^$document
 ||cjg9knk.cyou^$document
@@ -85984,7 +85988,6 @@
 ||cmgafw.cyou^$document
 ||cmgfiledepot.buzz^$document
 ||cmggjf.tokyo^$document
-||cmglifaf.shop^$document
 ||cmgnet.biz^$document
 ||cmgroup.xyz^$document
 ||cmhba7.shop^$document
@@ -95319,7 +95322,6 @@
 ||csb-schwerin.de^$document
 ||csb4at.shop^$document
 ||csbclo.de^$document
-||csbnvffz.shop^$document
 ||csbsby.bar^$document
 ||csbsts.site^$document
 ||csbxuh.rest^$document
@@ -101698,6 +101700,7 @@
 ||defendersafeapp.com^$document
 ||defendfreedomapp.com^$document
 ||defendmyinternet.com^$document
+||defendnow.lathelyc.shop^$document
 ||defense-consommateur.fr^$document
 ||defense-gov.fr^$document
 ||defensecountryform.buzz^$document
@@ -111875,7 +111878,6 @@
 ||drearinirbar.tk^$document
 ||drearlistde.tk^$document
 ||drechselbanke.com^$document
-||drechselwebshop.com^$document
 ||drect-assurance.fr^$document
 ||dredcoacalmumimes.tk^$document
 ||drediminammeven.tk^$document
@@ -112200,6 +112202,7 @@
 ||drmartens-soldes.fr^$document
 ||drmartensboots.co.at^$document
 ||drmartenschaussures.fr^$document
+||drmartensdamen.de^$document
 ||drmartensfrance.fr^$document
 ||drmartensfrancefr.fr^$document
 ||drmartensfrancestore.fr^$document
@@ -117030,6 +117033,7 @@
 ||edef.fr^$document
 ||edejmp.cyou^$document
 ||edeka24de.com^$document
+||edeljoy.com^$document
 ||edelkakao.com^$document
 ||edelmar.de^$document
 ||edelmetall-koeppen.de^$document
@@ -120151,6 +120155,7 @@
 ||email-pro.info^$document
 ||email-somfy.fr^$document
 ||email-video.fr^$document
+||email.bechic.club^$document
 ||emailability2khn171d.biz^$document
 ||emailability2trbpc4y.biz^$document
 ||emailboutique.de^$document
@@ -124857,6 +124862,7 @@
 ||eshop-prime.fr^$document
 ||eshop-tupperware.fr^$document
 ||eshop.promomesh.com^$document
+||eshop.yestonby.com^$document
 ||eshopelektro.eu^$document
 ||eshopkamagra.sk^$document
 ||eshoppingdirectory.net^$document
@@ -126759,6 +126765,7 @@
 ||eurotech.xyz^$document
 ||euroteleserv.eu^$document
 ||euroverdienen.eu^$document
+||eurowerte.de^$document
 ||eursus.it^$document
 ||eurworqh.cyou^$document
 ||eurwxr.bar^$document
@@ -130257,7 +130264,6 @@
 ||fahrzeugbau-miro.de^$document
 ||fahrzeugcamp.com^$document
 ||fahrzeugkomfort.de^$document
-||fahrzeugteile-shop.com^$document
 ||fahthb.tokyo^$document
 ||fahy9c.tokyo^$document
 ||faibackkutztaderli.tk^$document
@@ -142592,7 +142598,6 @@
 ||fxandco.com^$document
 ||fxaryo.rest^$document
 ||fxatzlk.bar^$document
-||fxavsczl.shop^$document
 ||fxaye7.tokyo^$document
 ||fxbaoxq.bar^$document
 ||fxbhme.tokyo^$document
@@ -145008,6 +145013,7 @@
 ||gartenfuhrer.de^$document
 ||gartenfurdu.de^$document
 ||gartengenussde.com^$document
+||gartengeraete-shop.de^$document
 ||gartengluecklich.de^$document
 ||gartenguenter.de^$document
 ||gartenhandel-poltermann.de^$document
@@ -145021,6 +145027,7 @@
 ||gartenland-martens.de^$document
 ||gartenly.shop^$document
 ||gartenm.xyz^$document
+||gartenmachtshop.de^$document
 ||gartenmaeher.com^$document
 ||gartenmaher.com^$document
 ||gartenmaschinen24.de^$document
@@ -145870,7 +145877,6 @@
 ||gdmgotb.tokyo^$document
 ||gdmrmu.bar^$document
 ||gdmsecure-ig.com^$document
-||gdmtdmji.shop^$document
 ||gdnaud.bar^$document
 ||gdnews.net^$document
 ||gdnfvg.bar^$document
@@ -147987,7 +147993,6 @@
 ||gfm7s1.cyou^$document
 ||gfm9ug.tokyo^$document
 ||gfmaan.xyz^$document
-||gfmazisz.shop^$document
 ||gfmsoluciones.es^$document
 ||gfmsz0t.cn^$document
 ||gfmtmc.bar^$document
@@ -148136,7 +148141,6 @@
 ||ggkhoj.tokyo^$document
 ||ggkjus.bar^$document
 ||ggkrrl.bar^$document
-||ggkylvrs.shop^$document
 ||gglvnwd.bar^$document
 ||ggm1h3.tokyo^$document
 ||ggm9n7.cyou^$document
@@ -148353,7 +148357,6 @@
 ||ghnwcrm.bar^$document
 ||ghofor.tokyo^$document
 ||ghogricon.xyz^$document
-||ghokgbqa.shop^$document
 ||gholbizel.cyou^$document
 ||gholcomppretcapdehyd.cf^$document
 ||gholmeena.xyz^$document
@@ -148720,7 +148723,6 @@
 ||gievosumi.gq^$document
 ||giewhunhanaro.tk^$document
 ||giewje.cyou^$document
-||giewkvfy.shop^$document
 ||giewohlzsenawhthyde.tk^$document
 ||giewzj.bar^$document
 ||giez5n.cyou^$document
@@ -150940,7 +150942,6 @@
 ||gnet7.com^$document
 ||gnetciasurtacon.ga^$document
 ||gnetovdaniil.xyz^$document
-||gnfnmose.shop^$document
 ||gnfwiru.tokyo^$document
 ||gnfzspg.rest^$document
 ||gngiav.bar^$document
@@ -151396,7 +151397,6 @@
 ||gohntsg.rest^$document
 ||goho-cafemondial.de^$document
 ||gohobascigamo.tk^$document
-||gohpawqq.shop^$document
 ||gohrqd.bar^$document
 ||gohtowr.asia^$document
 ||gohuntsport.myshoplaza.com^$document
@@ -152825,6 +152825,7 @@
 ||govfr.fr^$document
 ||govoui.bar^$document
 ||govoui.rest^$document
+||govt.fr^$document
 ||govtname.com^$document
 ||govu.fr^$document
 ||gow3497.tokyo^$document
@@ -158208,7 +158209,6 @@
 ||habilitation-interieurgouv.fr^$document
 ||habitat-impact-positif.fr^$document
 ||habitataro.com^$document
-||habitatovae.com^$document
 ||habitspaschers.fr^$document
 ||habitualivoryashes.com^$document
 ||hablinotringcent.cf^$document
@@ -164340,6 +164340,7 @@
 ||hermes-france.fr^$document
 ||hermes-online.fr^$document
 ||hermes-outlet.fr^$document
+||hermes-project.net^$document
 ||hermesairport.com^$document
 ||hermesbet.xyz^$document
 ||hermescasino-fr.fr^$document
@@ -165207,6 +165208,7 @@
 ||hifa.fr^$document
 ||hifcpk.bar^$document
 ||hifcpm.tokyo^$document
+||hifendieb.com^$document
 ||hifi-experten.com^$document
 ||hifi-platform.eu^$document
 ||hifimesseassens.dk^$document
@@ -165684,6 +165686,7 @@
 ||hiratsuka-clinic.jp^$document
 ||hiratun.xyz^$document
 ||hirclin.xyz^$document
+||hire-pro-de.click^$document
 ||hireacnacom.tk^$document
 ||hireawarla.ml^$document
 ||hirecarcover.com^$document
@@ -170075,7 +170078,6 @@
 ||hustyczpemetu.tk^$document
 ||husum-berichte.de^$document
 ||hut5ks.cyou^$document
-||hutare.com^$document
 ||hutchlacokamont.tk^$document
 ||hutchlandintcritafal.ga^$document
 ||hutdesignherren.com^$document
@@ -175509,7 +175511,6 @@
 ||immaturely.best^$document
 ||immcalarat.tk^$document
 ||immediate-alpha.com^$document
-||immediate-avage.co^$document
 ||immediate-bitcoin.com^$document
 ||immediate-connect.com^$document
 ||immediate-growth.com^$document
@@ -193131,6 +193132,7 @@
 ||kerakamin.si^$document
 ||keralaayurveda.xyz^$document
 ||keramdeha.ml^$document
+||kerastasefrance.fr^$document
 ||kerbaweltaigour.gq^$document
 ||kerbbeajacxioulogdi.tk^$document
 ||kerbdecrease.com^$document
@@ -193581,7 +193583,6 @@
 ||keyweekcoaworpull.cf^$document
 ||keywipilvi.tk^$document
 ||keywordadvisetoolplus.com^$document
-||keyycxdx.shop^$document
 ||keyylogin-kbo.fr^$document
 ||keyzino-casino.fr^$document
 ||keyzino-fr.fr^$document
@@ -195101,7 +195102,6 @@
 ||kjg8.cn^$document
 ||kjgkqkv.cyou^$document
 ||kjguy.yt^$document
-||kjgvabsd.shop^$document
 ||kjgy7w.cyou^$document
 ||kjh-vvs.dk^$document
 ||kjhitg.tokyo^$document
@@ -195835,7 +195835,6 @@
 ||kmxmkw.bar^$document
 ||kmxnft.tokyo^$document
 ||kmxo4.rest^$document
-||kmxopeym.shop^$document
 ||kmxtkzj.tokyo^$document
 ||kmydoi.rest^$document
 ||kmywfqz.work^$document
@@ -196283,7 +196282,6 @@
 ||kodipirasthe.tk^$document
 ||kodisttrodav.ml^$document
 ||kodocvoulingrefo.tk^$document
-||kodpqwix.shop^$document
 ||kodspws.bar^$document
 ||kodvpalto.com^$document
 ||koebenhavnshypnose.dk^$document
@@ -197077,7 +197075,6 @@
 ||kqoadqd.tokyo^$document
 ||kqobnm.bar^$document
 ||kqotjjer.cn^$document
-||kqoxwubg.shop^$document
 ||kqpjpr.shop^$document
 ||kqqflk.bar^$document
 ||kqqidyi.cyou^$document
@@ -197708,7 +197705,6 @@
 ||kti743.cyou^$document
 ||ktitqj.tokyo^$document
 ||ktj49d.cyou^$document
-||ktjerice.shop^$document
 ||ktjgih.tokyo^$document
 ||ktjilw.tokyo^$document
 ||ktjn2v.cyou^$document
@@ -209942,7 +209938,6 @@
 ||ljpg407.tokyo^$document
 ||ljpjhh.bar^$document
 ||ljpkky.tokyo^$document
-||ljpoesrd.shop^$document
 ||ljq6oth.shop^$document
 ||ljqbbr.work^$document
 ||ljqstwh.bar^$document
@@ -214589,7 +214584,6 @@
 ||lutk6k.tokyo^$document
 ||lutlook.fr^$document
 ||lutobolyto.tk^$document
-||lutona.de^$document
 ||lutongtramnafi.cf^$document
 ||lutonjixie.com^$document
 ||lutorrechildjor.gq^$document
@@ -219438,8 +219432,8 @@
 ||marineestaucourantdetout.fr^$document
 ||marinefolien.de^$document
 ||marinepartde.com^$document
-||marinepartdepots.com^$document
 ||marinerecrute.fr^$document
+||marinerproworks.com^$document
 ||marines-navy.com^$document
 ||marinesafetygear.com^$document
 ||marinescence.fr^$document
@@ -226631,6 +226625,7 @@
 ||mitsu-project.eu^$document
 ||mitsubbmocta.tk^$document
 ||mitsubishi4x4.fr^$document
+||mitsubishiautopartsshop.com^$document
 ||mitsuigardenhotel.xyz^$document
 ||mitsworkthankbawhe.tk^$document
 ||mittbarocalkoe.tk^$document
@@ -230518,6 +230513,7 @@
 ||mosaicocesena.it^$document
 ||mosaik-aarhus.dk^$document
 ||mosaik-invest.com^$document
+||mosalesvs.best^$document
 ||mosandov.xyz^$document
 ||mosank.xyz^$document
 ||mosano.de^$document
@@ -234656,7 +234652,6 @@
 ||mywinalite.ru^$document
 ||mywiqcq.bar^$document
 ||mywmg.rest^$document
-||mywonderfy.com^$document
 ||mywoojy.bar^$document
 ||mywormfarm.xyz^$document
 ||mywu2o.cyou^$document
@@ -241637,7 +241632,6 @@
 ||niceandjuicy.club^$document
 ||niceans.com^$document
 ||nicebot.website^$document
-||nicechmk.shop^$document
 ||nicecybertek.fr^$document
 ||nicedoc.co^$document
 ||nicefiboonrato.cf^$document
@@ -245390,7 +245384,6 @@
 ||nounthaevilbetes.ga^$document
 ||noupehilftosmi.ml^$document
 ||noureleman.family^$document
-||nourevalise.com^$document
 ||nourix-avis-forum.fr^$document
 ||nourix-avis.fr^$document
 ||nourix-site-officiel.fr^$document
@@ -246001,7 +245994,6 @@
 ||nrugri.tokyo^$document
 ||nruhmh.shop^$document
 ||nrukyp.tokyo^$document
-||nruubulz.shop^$document
 ||nrv0jd0.cn^$document
 ||nrv9ts.shop^$document
 ||nrvdiq.rest^$document
@@ -247045,6 +247037,7 @@
 ||nurture.ee^$document
 ||nurtureawareflop.com^$document
 ||nurturesurvivethrash.com^$document
+||nurulamal.com^$document
 ||nurweygradunout.tk^$document
 ||nurxxxsn.xyz^$document
 ||nurzie.tokyo^$document
@@ -247989,7 +247982,6 @@
 ||nzqvcyu.bar^$document
 ||nzqwvu.tokyo^$document
 ||nzrpj6.cyou^$document
-||nzrxflgo.shop^$document
 ||nzs8ky.cyou^$document
 ||nzsuhgu.tokyo^$document
 ||nzswj.bar^$document
@@ -252957,7 +252949,6 @@
 ||onquilahathi.ga^$document
 ||onquixolinmo.cf^$document
 ||onquxo.tokyo^$document
-||onqzlnto.shop^$document
 ||onr9se.cyou^$document
 ||onracepmoband.tk^$document
 ||onradurphobote.tk^$document
@@ -253291,7 +253282,6 @@
 ||oorsacmyrseeck.online^$document
 ||oorteeemabu.pw^$document
 ||ooshgm.bar^$document
-||oosvvigg.shop^$document
 ||oot0ltr.shop^$document
 ||ootb.id^$document
 ||ootcuv.work^$document
@@ -255549,7 +255539,6 @@
 ||otgadetusi.cf^$document
 ||otgautoige.cf^$document
 ||otgkjeu.bar^$document
-||otgosarv.shop^$document
 ||otgreeninoriner.gq^$document
 ||otgso36.shop^$document
 ||otgyp.tokyo^$document
@@ -257239,7 +257228,6 @@
 ||oxq8nnd.cyou^$document
 ||oxqcjm.tokyo^$document
 ||oxqedb.bar^$document
-||oxqmbywi.shop^$document
 ||oxqvbt.cyou^$document
 ||oxqwyf.shop^$document
 ||oxrd19v.shop^$document
@@ -262624,7 +262612,6 @@
 ||pduqgh.tokyo^$document
 ||pduxiw.bar^$document
 ||pdvaquw.tokyo^$document
-||pdvbzdax.shop^$document
 ||pdvcqkd.serveftp.com^$document
 ||pdvjsl.tokyo^$document
 ||pdvqqs.tokyo^$document
@@ -267424,7 +267411,6 @@
 ||pjhzdy.rest^$document
 ||pjicrxpm.xyz^$document
 ||pjj5by.cyou^$document
-||pjjaluez.shop^$document
 ||pjjbih.bar^$document
 ||pjjkmpg.tokyo^$document
 ||pjjzln.tokyo^$document
@@ -272040,7 +272026,6 @@
 ||pqvsnv8.tokyo^$document
 ||pqvwms.bar^$document
 ||pqwjyc.tokyo^$document
-||pqxapnyu.shop^$document
 ||pqxe0.rest^$document
 ||pqxhbdc.bar^$document
 ||pqxkgf.shop^$document
@@ -274931,6 +274916,7 @@
 ||procolleges.com^$document
 ||procompetition.best^$document
 ||proconatmeasing.ga^$document
+||proconfort-sas.com^$document
 ||proconsensio.eu^$document
 ||procontilighmer.tk^$document
 ||procopitacma.ga^$document
@@ -278508,7 +278494,6 @@
 ||pvfvffh.bar^$document
 ||pvfx5x.tokyo^$document
 ||pvg6ipp.tokyo^$document
-||pvgryjrn.shop^$document
 ||pvgzjq.tokyo^$document
 ||pvhhmqa.cn^$document
 ||pvhnjy.tokyo^$document
@@ -278563,7 +278548,6 @@
 ||pvuuzl.tokyo^$document
 ||pvvck0.shop^$document
 ||pvvhwzg.tokyo^$document
-||pvvshboo.shop^$document
 ||pvvybj.tokyo^$document
 ||pvwaqd.tokyo^$document
 ||pvwnxhe.bar^$document
@@ -297203,7 +297187,6 @@
 ||rnyeo.tokyo^$document
 ||rnyjmv.bar^$document
 ||rnyoafld.cyou^$document
-||rnypdogp.shop^$document
 ||rnyyxk.rest^$document
 ||rnz6z4.cyou^$document
 ||rnzjqq.rest^$document
@@ -298853,6 +298836,7 @@
 ||rostgeeliti.ml^$document
 ||rosticcceria.xyz^$document
 ||rostock-scooter.de^$document
+||rostock24.com^$document
 ||rostoderdi.gq^$document
 ||rostovenarsa.tk^$document
 ||rostsulkitavan.cf^$document
@@ -299580,7 +299564,6 @@
 ||rqfpvj.bar^$document
 ||rqfwlmm.tokyo^$document
 ||rqg1g32.cyou^$document
-||rqhikgce.shop^$document
 ||rqhsed.bar^$document
 ||rqhtyztv.shop^$document
 ||rqhu9w.cyou^$document
@@ -299684,7 +299667,6 @@
 ||rrbxrx.bar^$document
 ||rrbxrx.rest^$document
 ||rrd1f0.shop^$document
-||rrdceymw.shop^$document
 ||rrdkiteskole.dk^$document
 ||rrdxg4e.cyou^$document
 ||rre7kjn.tokyo^$document
@@ -301098,7 +301080,6 @@
 ||rww6uie.tokyo^$document
 ||rwwmout.bar^$document
 ||rwxk47.cyou^$document
-||rwxksejs.shop^$document
 ||rwxlm8.cyou^$document
 ||rwxvti.tokyo^$document
 ||rwy8.cn^$document
@@ -301218,7 +301199,6 @@
 ||rxwe4m.xyz^$document
 ||rxwezt.cyou^$document
 ||rxwfwuj.rest^$document
-||rxwpeyvt.shop^$document
 ||rxwrka.tokyo^$document
 ||rxwxefc.shop^$document
 ||rxwyp4.cyou^$document
@@ -301284,7 +301264,6 @@
 ||rybaczowkaruziec.eu^$document
 ||rybctatogdiudol.ga^$document
 ||rybctritoureval.cf^$document
-||rybhxkjn.shop^$document
 ||rybiograf.dk^$document
 ||ryc2em.cyou^$document
 ||rycbjqh.tk^$document
@@ -303027,6 +303006,7 @@
 ||sagethidapen.gq^$document
 ||sagetsadar.web.app^$document
 ||sagevevo.gq^$document
+||sagewerkdumler.com^$document
 ||saggetymuzztoc.ml^$document
 ||saggovecentno.cf^$document
 ||saggrecarppobdace.ml^$document
@@ -303404,7 +303384,6 @@
 ||salomonparismagasin.fr^$document
 ||salomonpascher.fr^$document
 ||salomonpascher2017.fr^$document
-||salomonportugal.com^$document
 ||salomonshoesbulgaria.com^$document
 ||salomonshoesonline.us^$document
 ||salomonsiteofficiel.fr^$document
@@ -307954,6 +307933,7 @@
 ||segrelosscombiabrav.tk^$document
 ||segritamusviatab.tk^$document
 ||segue.tokyo^$document
+||segurofx.com^$document
 ||seguropays.fr^$document
 ||segurosparadrones.es^$document
 ||segurwoss.gq^$document
@@ -309544,6 +309524,7 @@
 ||service-maladies.fr^$document
 ||service-mesamendes-antai.fr^$document
 ||service-messagerie-leboncoin.fr^$document
+||service-messageriepay01.fr^$document
 ||service-mma.fr^$document
 ||service-mondiai-relai.fr^$document
 ||service-mondial-relai.fr^$document
@@ -311084,7 +311065,6 @@
 ||sfyox2.cyou^$document
 ||sfyt1o.cyou^$document
 ||sfyyma.xyz^$document
-||sfzvoutw.shop^$document
 ||sg-acces-particulier.fr^$document
 ||sg-acces-particuliers.fr^$document
 ||sg-acces-professionels-particuliers.fr^$document
@@ -316379,7 +316359,6 @@
 ||smarthauswerk.com^$document
 ||smarthbox.fr^$document
 ||smartheizer.de^$document
-||smarthomerabatt.de^$document
 ||smarthostdns2.info^$document
 ||smartinhotel.it^$document
 ||smartintienda.es^$document
@@ -317975,6 +317954,7 @@
 ||societesgenerales.fr^$document
 ||societesuspecte.fr^$document
 ||societgenera.fr^$document
+||societiegenerale.fr^$document
 ||societymagazinesunfaithful.com^$document
 ||societyquestion.xyz^$document
 ||societyroompersonal.biz^$document
@@ -318431,6 +318411,7 @@
 ||sol-casino.fr^$document
 ||solacacontdisc.cf^$document
 ||solacbechslaneede.gq^$document
+||solacebeauty.shop^$document
 ||solagoshop.de^$document
 ||solair.xyz^$document
 ||solamira.de^$document
@@ -322628,6 +322609,7 @@
 ||stahl-rohr-moebel.de^$document
 ||stahlmotorrad.com^$document
 ||stahlpfetten.eu^$document
+||stahlprofi24.com^$document
 ||stahlsandwich.eu^$document
 ||stainel.fr^$document
 ||stairmercenary.com^$document
@@ -338109,7 +338091,6 @@
 ||th.hmong.wiki^$document
 ||th0eamc.tokyo^$document
 ||th0euy7.tokyo^$document
-||th0manns0und.shop^$document
 ||th1ixea.work^$document
 ||th1k16.cyou^$document
 ||th1sro.cyou^$document
@@ -346636,6 +346617,7 @@
 ||total-casino.fr^$document
 ||total-energies-careers.fr^$document
 ||total-fioul.fr^$document
+||total-fleet-services.fr^$document
 ||total-groupe.fr^$document
 ||totaladblocker.xyz^$document
 ||totalanergies.fr^$document
@@ -347676,6 +347658,7 @@
 ||trade.republicgestion.com^$document
 ||trade.xyz^$document
 ||trade212-fr.fr^$document
+||tradealles.com^$document
 ||tradeavapro.com^$document
 ||tradebinary.eu^$document
 ||tradeboa.com^$document
@@ -350963,7 +350946,6 @@
 ||tspotpl.xyz^$document
 ||tspuld.tokyo^$document
 ||tsqis0.cyou^$document
-||tsqjfxsj.shop^$document
 ||tsqjof.bar^$document
 ||tsqxdl.cyou^$document
 ||tsqzjd.tokyo^$document
@@ -360801,7 +360783,6 @@
 ||uzbylv2.tokyo^$document
 ||uzc72kz.shop^$document
 ||uzchange.uz^$document
-||uzchiniy.shop^$document
 ||uzcnv.tokyo^$document
 ||uzcsfc.tokyo^$document
 ||uzcxdq.tokyo^$document
@@ -364590,6 +364571,7 @@
 ||ventgenixapters.ml^$document
 ||venthampfor.tk^$document
 ||ventheysurmivid.ga^$document
+||venticlub.de^$document
 ||ventilateur-shop.fr^$document
 ||ventilatoroase.myshopify.com^$document
 ||ventilstore.fr^$document
@@ -366089,7 +366071,6 @@
 ||vhtbib.tokyo^$document
 ||vhted6p.cn^$document
 ||vhtfjll.tokyo^$document
-||vhthqnfu.shop^$document
 ||vhuewo.bar^$document
 ||vhumhm.web.app^$document
 ||vhvaex.bar^$document
@@ -382601,6 +382582,7 @@
 ||woocnev.tokyo^$document
 ||wood-line24.de^$document
 ||woodbeetortficomto.cf^$document
+||woodbell.de^$document
 ||woodbkenmoforle.ml^$document
 ||woodbsidabwayli.ml^$document
 ||woodburn.com.au^$document
@@ -385593,7 +385575,6 @@
 ||wxcbeg.bar^$document
 ||wxchunfu.com^$document
 ||wxcjjk.com^$document
-||wxclsymg.shop^$document
 ||wxcupg.rest^$document
 ||wxczum.bar^$document
 ||wxdanf.tokyo^$document
@@ -391353,7 +391334,6 @@
 ||xxqhxsxl.xyz^$document
 ||xxqjgq.rest^$document
 ||xxqlxdl.tokyo^$document
-||xxqoehms.shop^$document
 ||xxqsdq.bar^$document
 ||xxqymo.bar^$document
 ||xxqzls.rest^$document
@@ -395954,7 +395934,6 @@
 ||yloktt.bar^$document
 ||ylormw.bar^$document
 ||ylosmu.rest^$document
-||ylpgacpp.shop^$document
 ||ylphenivepomo.cf^$document
 ||ylpizcompsahou.ml^$document
 ||ylpjgf.bar^$document
@@ -398157,7 +398136,6 @@
 ||ysm6mp.tokyo^$document
 ||ysmbkdmr.xyz^$document
 ||ysmdt89.cn^$document
-||ysmjrblb.shop^$document
 ||ysmlwy.com^$document
 ||ysmwinarbran.gq^$document
 ||ysneakers.fr^$document
@@ -398736,7 +398714,6 @@
 ||yvpa30.tokyo^$document
 ||yvpdna.tokyo^$document
 ||yvpjbpt.bar^$document
-||yvqanlvm.shop^$document
 ||yvr8cy.shop^$document
 ||yvrdig.bar^$document
 ||yvrolranipela.gq^$document
@@ -402569,7 +402546,6 @@
 ||zgkcwd.xyz^$document
 ||zgkdee.tokyo^$document
 ||zgkipl.bar^$document
-||zgkmciaf.shop^$document
 ||zgkon.cyou^$document
 ||zgkssjw.com^$document
 ||zgky7.com^$document
@@ -403422,7 +403398,6 @@
 ||zka9nne.cyou^$document
 ||zkacih.tokyo^$document
 ||zkaf4d.cn^$document
-||zkafbwop.shop^$document
 ||zkaoct.tokyo^$document
 ||zkaqfm.bar^$document
 ||zkatrv.tokyo^$document
@@ -403592,7 +403567,6 @@
 ||zlh3kk.tokyo^$document
 ||zlhdxo.tokyo^$document
 ||zlhnxw.tokyo^$document
-||zlhpwhfz.shop^$document
 ||zlhzjz.tokyo^$document
 ||zli4da.tokyo^$document
 ||zli5z.cyou^$document
@@ -403653,7 +403627,6 @@
 ||zlq7oc.xyz^$document
 ||zlq91da.cyou^$document
 ||zlqemp.rest^$document
-||zlqipymu.shop^$document
 ||zlqshiv.work^$document
 ||zlrae.xyz^$document
 ||zlrblog.top^$document
@@ -404379,7 +404352,6 @@
 ||zppeac.tokyo^$document
 ||zppf6.cyou^$document
 ||zppptq.bar^$document
-||zpqbgsbo.shop^$document
 ||zpqdp1.shop^$document
 ||zpqic.rest^$document
 ||zpr2ctu.cyou^$document
@@ -404648,7 +404620,6 @@
 ||zrpdlnd.bar^$document
 ||zrphaw.tokyo^$document
 ||zrprcx.shop^$document
-||zrpxcisi.shop^$document
 ||zrpxys.tokyo^$document
 ||zrpzsmi.bar^$document
 ||zrqazb.tokyo^$document
@@ -405342,7 +405313,6 @@
 ||zvjmjwr.tokyo^$document
 ||zvl9qc.cyou^$document
 ||zvlhpk.rest^$document
-||zvlwcygi.shop^$document
 ||zvm02v.shop^$document
 ||zvma.bar^$document
 ||zvmtgv.bar^$document
@@ -405387,7 +405357,6 @@
 ||zvsmod.tokyo^$document
 ||zvsrix.bar^$document
 ||zvt4p4.tokyo^$document
-||zvtfoxyn.shop^$document
 ||zvtkwvx.cyou^$document
 ||zvtqyf.bar^$document
 ||zvucihrvatske.ca^$document
@@ -406016,7 +405985,6 @@
 ||zzshki.rest^$document
 ||zzshuguang.cn^$document
 ||zzsmfllo.tokyo^$document
-||zzsvqgva.shop^$document
 ||zzsxkw.tokyo^$document
 ||zztftq.tokyo^$document
 ||zztgtl.tokyo^$document
