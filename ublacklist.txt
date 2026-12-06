@@ -45268,6 +45268,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.arlequincasinofr.fr/*
 *://*.arlequincasinofrance.fr/*
 *://*.arlequincasinos.fr/*
+*://*.arlequinfinance.com/*
 *://*.arlequininvest.io/*
 *://*.arlesmibersi.gq/*
 *://*.arletti.fr/*
@@ -95487,6 +95488,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.cszvla.bar/*
 *://*.cszvla.rest/*
 *://*.cszxbd.tokyo/*
+*://*.ct-broker.com/*
 *://*.ct07j5.cyou/*
 *://*.ct0bma.cyou/*
 *://*.ct0gi69.cyou/*
@@ -127916,6 +127918,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.exfecanciesidit.tk/*
 *://*.exfiberriso.tk/*
 *://*.exfibumbbola.gq/*
+*://*.exfinances.com/*
 *://*.exfipuhor.cf/*
 *://*.exfirbauprofwohnhist.tk/*
 *://*.exfitanire.cf/*
@@ -195715,6 +195718,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kmgfl5f.cyou/*
 *://*.kmgmwbb.bar/*
 *://*.kmgr-shop.com/*
+*://*.kmgr.store/*
 *://*.kmh188.shop/*
 *://*.kmhanas.gq/*
 *://*.kmhcoq.tokyo/*
@@ -231029,6 +231033,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.move-prime.fr/*
 *://*.move-quick.life/*
 *://*.movedv.cn/*
+*://*.moveislar.com/*
 *://*.movementdetail.com/*
 *://*.movementhandssystem.biz/*
 *://*.movementkoeln.de/*
@@ -285897,7 +285902,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.radswadzacuma.gq/*
 *://*.radteiledeal.com/*
 *://*.radthqk.bar/*
-*://*.radtrikotoutlet.de/*
 *://*.radtrikottourdefrance.de/*
 *://*.radumadmotabta.ga/*
 *://*.raduncoten.tk/*

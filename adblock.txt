@@ -45267,6 +45267,7 @@
 ||arlequincasinofr.fr^$document
 ||arlequincasinofrance.fr^$document
 ||arlequincasinos.fr^$document
+||arlequinfinance.com^$document
 ||arlequininvest.io^$document
 ||arlesmibersi.gq^$document
 ||arletti.fr^$document
@@ -95486,6 +95487,7 @@
 ||cszvla.bar^$document
 ||cszvla.rest^$document
 ||cszxbd.tokyo^$document
+||ct-broker.com^$document
 ||ct07j5.cyou^$document
 ||ct0bma.cyou^$document
 ||ct0gi69.cyou^$document
@@ -127915,6 +127917,7 @@
 ||exfecanciesidit.tk^$document
 ||exfiberriso.tk^$document
 ||exfibumbbola.gq^$document
+||exfinances.com^$document
 ||exfipuhor.cf^$document
 ||exfirbauprofwohnhist.tk^$document
 ||exfitanire.cf^$document
@@ -195714,6 +195717,7 @@
 ||kmgfl5f.cyou^$document
 ||kmgmwbb.bar^$document
 ||kmgr-shop.com^$document
+||kmgr.store^$document
 ||kmh188.shop^$document
 ||kmhanas.gq^$document
 ||kmhcoq.tokyo^$document
@@ -231028,6 +231032,7 @@
 ||move-prime.fr^$document
 ||move-quick.life^$document
 ||movedv.cn^$document
+||moveislar.com^$document
 ||movementdetail.com^$document
 ||movementhandssystem.biz^$document
 ||movementkoeln.de^$document
@@ -285896,7 +285901,6 @@
 ||radswadzacuma.gq^$document
 ||radteiledeal.com^$document
 ||radthqk.bar^$document
-||radtrikotoutlet.de^$document
 ||radtrikottourdefrance.de^$document
 ||radumadmotabta.ga^$document
 ||raduncoten.tk^$document

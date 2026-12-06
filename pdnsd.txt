@@ -45180,6 +45180,7 @@ neg {name=arlequincasino1.fr; types=domain;}
 neg {name=arlequincasinofr.fr; types=domain;}
 neg {name=arlequincasinofrance.fr; types=domain;}
 neg {name=arlequincasinos.fr; types=domain;}
+neg {name=arlequinfinance.com; types=domain;}
 neg {name=arlequininvest.io; types=domain;}
 neg {name=arlesmibersi.gq; types=domain;}
 neg {name=arletti.fr; types=domain;}
@@ -95298,6 +95299,7 @@ neg {name=cszeyn.cyou; types=domain;}
 neg {name=cszvla.bar; types=domain;}
 neg {name=cszvla.rest; types=domain;}
 neg {name=cszxbd.tokyo; types=domain;}
+neg {name=ct-broker.com; types=domain;}
 neg {name=ct07j5.cyou; types=domain;}
 neg {name=ct0bma.cyou; types=domain;}
 neg {name=ct0gi69.cyou; types=domain;}
@@ -127646,6 +127648,7 @@ neg {name=exfdja.rest; types=domain;}
 neg {name=exfecanciesidit.tk; types=domain;}
 neg {name=exfiberriso.tk; types=domain;}
 neg {name=exfibumbbola.gq; types=domain;}
+neg {name=exfinances.com; types=domain;}
 neg {name=exfipuhor.cf; types=domain;}
 neg {name=exfirbauprofwohnhist.tk; types=domain;}
 neg {name=exfitanire.cf; types=domain;}
@@ -195336,6 +195339,7 @@ neg {name=kmg48b.shop; types=domain;}
 neg {name=kmgfl5f.cyou; types=domain;}
 neg {name=kmgmwbb.bar; types=domain;}
 neg {name=kmgr-shop.com; types=domain;}
+neg {name=kmgr.store; types=domain;}
 neg {name=kmh188.shop; types=domain;}
 neg {name=kmhanas.gq; types=domain;}
 neg {name=kmhcoq.tokyo; types=domain;}
@@ -230591,6 +230595,7 @@ neg {name=movalpbalrage.ga; types=domain;}
 neg {name=move-prime.fr; types=domain;}
 neg {name=move-quick.life; types=domain;}
 neg {name=movedv.cn; types=domain;}
+neg {name=moveislar.com; types=domain;}
 neg {name=movementdetail.com; types=domain;}
 neg {name=movementhandssystem.biz; types=domain;}
 neg {name=movementkoeln.de; types=domain;}
@@ -285313,7 +285318,6 @@ neg {name=radssmutintartiua.tk; types=domain;}
 neg {name=radswadzacuma.gq; types=domain;}
 neg {name=radteiledeal.com; types=domain;}
 neg {name=radthqk.bar; types=domain;}
-neg {name=radtrikotoutlet.de; types=domain;}
 neg {name=radtrikottourdefrance.de; types=domain;}
 neg {name=radumadmotabta.ga; types=domain;}
 neg {name=raduncoten.tk; types=domain;}
