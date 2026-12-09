@@ -13642,6 +13642,10 @@
 0.0.0.0 www.1wilson.buzz
 0.0.0.0 1win-1.fr
 0.0.0.0 www.1win-1.fr
+0.0.0.0 1win-acces-direct-france.fr
+0.0.0.0 www.1win-acces-direct-france.fr
+0.0.0.0 1win-acces.fr
+0.0.0.0 www.1win-acces.fr
 0.0.0.0 1win-bonus.fr
 0.0.0.0 www.1win-bonus.fr
 0.0.0.0 1win-casino.fr
@@ -13664,6 +13668,10 @@
 0.0.0.0 www.1win-login.fr
 0.0.0.0 1win-promo.fr
 0.0.0.0 www.1win-promo.fr
+0.0.0.0 1win-securise.fr
+0.0.0.0 www.1win-securise.fr
+0.0.0.0 1win-tours-gratuits.fr
+0.0.0.0 www.1win-tours-gratuits.fr
 0.0.0.0 1win.pm
 0.0.0.0 www.1win.pm
 0.0.0.0 1win.re
@@ -47326,8 +47334,6 @@
 0.0.0.0 www.81cpr7.cyou
 0.0.0.0 81evx9.cyou
 0.0.0.0 www.81evx9.cyou
-0.0.0.0 81ex.com
-0.0.0.0 www.81ex.com
 0.0.0.0 81fhic.cyou
 0.0.0.0 www.81fhic.cyou
 0.0.0.0 81ftyn.shop
@@ -60322,6 +60328,10 @@
 0.0.0.0 www.a7tlyt.tokyo
 0.0.0.0 a7tms3f.shop
 0.0.0.0 www.a7tms3f.shop
+0.0.0.0 a7trust.com
+0.0.0.0 www.a7trust.com
+0.0.0.0 a7trust.eu
+0.0.0.0 www.a7trust.eu
 0.0.0.0 a7ugb.bar
 0.0.0.0 www.a7ugb.bar
 0.0.0.0 a7vhv.tokyo
@@ -63232,6 +63242,8 @@
 0.0.0.0 www.acceptworldstudent.biz
 0.0.0.0 acceramic.com
 0.0.0.0 www.acceramic.com
+0.0.0.0 acces-afkspin.fr
+0.0.0.0 www.acces-afkspin.fr
 0.0.0.0 acces-ameli-info.fr
 0.0.0.0 www.acces-ameli-info.fr
 0.0.0.0 acces-ameli.fr
@@ -63314,6 +63326,10 @@
 0.0.0.0 www.accesdesign.fr
 0.0.0.0 accesdgfip.fr
 0.0.0.0 www.accesdgfip.fr
+0.0.0.0 accesluckyblock.fr
+0.0.0.0 www.accesluckyblock.fr
+0.0.0.0 accesmagicalspin.fr
+0.0.0.0 www.accesmagicalspin.fr
 0.0.0.0 accesmescomptes.fr
 0.0.0.0 www.accesmescomptes.fr
 0.0.0.0 accesoriisimargele.ro
@@ -63360,6 +63376,8 @@
 0.0.0.0 www.accesswebmail-orangepluse.fr
 0.0.0.0 accestore.fr
 0.0.0.0 www.accestore.fr
+0.0.0.0 accesvincispin.fr
+0.0.0.0 www.accesvincispin.fr
 0.0.0.0 acceuil-ameli.fr
 0.0.0.0 www.acceuil-ameli.fr
 0.0.0.0 acceuil-amendes.fr
@@ -104314,8 +104332,6 @@
 0.0.0.0 www.balduyboxjacarab.tk
 0.0.0.0 baldwin.studio
 0.0.0.0 www.baldwin.studio
-0.0.0.0 baldyandthefidgets.com
-0.0.0.0 www.baldyandthefidgets.com
 0.0.0.0 balearvet.es
 0.0.0.0 www.balearvet.es
 0.0.0.0 balecumtyli.tk
@@ -108080,8 +108096,6 @@
 0.0.0.0 www.bbpx.fr
 0.0.0.0 bbpxhn.rest
 0.0.0.0 www.bbpxhn.rest
-0.0.0.0 bbqaccessoriessale.com
-0.0.0.0 www.bbqaccessoriessale.com
 0.0.0.0 bbqbros.com
 0.0.0.0 www.bbqbros.com
 0.0.0.0 bbqdgu.tokyo
@@ -115230,6 +115244,10 @@
 0.0.0.0 www.betsbunny.fr
 0.0.0.0 betscarab-casino.fr
 0.0.0.0 www.betscarab-casino.fr
+0.0.0.0 betscarab1.fr
+0.0.0.0 www.betscarab1.fr
+0.0.0.0 betscarab2.fr
+0.0.0.0 www.betscarab2.fr
 0.0.0.0 betscarabcasino.fr
 0.0.0.0 www.betscarabcasino.fr
 0.0.0.0 betsclic.fr
@@ -117714,6 +117732,8 @@
 0.0.0.0 www.bigclash-review.fr
 0.0.0.0 bigclash-slot.fr
 0.0.0.0 www.bigclash-slot.fr
+0.0.0.0 bigclash-vip.fr
+0.0.0.0 www.bigclash-vip.fr
 0.0.0.0 bigclash1.fr
 0.0.0.0 www.bigclash1.fr
 0.0.0.0 bigclash3.fr
@@ -118240,6 +118260,8 @@
 0.0.0.0 www.bikehelfer.com
 0.0.0.0 bikehelmlab.com
 0.0.0.0 www.bikehelmlab.com
+0.0.0.0 bikelager-shop.de
+0.0.0.0 www.bikelager-shop.de
 0.0.0.0 bikelane.ro
 0.0.0.0 www.bikelane.ro
 0.0.0.0 bikelight.de
@@ -118460,8 +118482,6 @@
 0.0.0.0 www.biljxu.bar
 0.0.0.0 bilkaphowo.tk
 0.0.0.0 www.bilkaphowo.tk
-0.0.0.0 billa.prizmar.at
-0.0.0.0 www.billa.prizmar.at
 0.0.0.0 billabong-soldes.fr
 0.0.0.0 www.billabong-soldes.fr
 0.0.0.0 billabong-turkiye.com
@@ -118740,6 +118760,8 @@
 0.0.0.0 www.billionairespin-online.fr
 0.0.0.0 billionairespin2.fr
 0.0.0.0 www.billionairespin2.fr
+0.0.0.0 billionairespinbet.fr
+0.0.0.0 www.billionairespinbet.fr
 0.0.0.0 billionairespincasino.fr
 0.0.0.0 www.billionairespincasino.fr
 0.0.0.0 billionairetissu.fr
@@ -121144,8 +121166,6 @@
 0.0.0.0 www.biw3rk.shop
 0.0.0.0 biwadetaslila.ml
 0.0.0.0 www.biwadetaslila.ml
-0.0.0.0 biwakstern.com
-0.0.0.0 www.biwakstern.com
 0.0.0.0 biwalisopahg.ml
 0.0.0.0 www.biwalisopahg.ml
 0.0.0.0 biwaqc.cyou
@@ -131496,8 +131516,6 @@
 0.0.0.0 www.brennholzescher.de
 0.0.0.0 brennholzgarten.de
 0.0.0.0 www.brennholzgarten.de
-0.0.0.0 brennholzhandelmartens.com
-0.0.0.0 www.brennholzhandelmartens.com
 0.0.0.0 brennholzhaus.com
 0.0.0.0 www.brennholzhaus.com
 0.0.0.0 brennholzhaus.de
@@ -131516,10 +131534,14 @@
 0.0.0.0 www.brennholzrupp.de
 0.0.0.0 brennholzs.com
 0.0.0.0 www.brennholzs.com
+0.0.0.0 brennholzschneble.de
+0.0.0.0 www.brennholzschneble.de
 0.0.0.0 brennholzschommer.de
 0.0.0.0 www.brennholzschommer.de
 0.0.0.0 brennholzshop24.com
 0.0.0.0 www.brennholzshop24.com
+0.0.0.0 brennholzullrich.com
+0.0.0.0 www.brennholzullrich.com
 0.0.0.0 brennholzvidos.at
 0.0.0.0 www.brennholzvidos.at
 0.0.0.0 brennholzweber.de
@@ -137550,6 +137572,8 @@
 0.0.0.0 www.buytursidi.cf
 0.0.0.0 buytusimare.cf
 0.0.0.0 www.buytusimare.cf
+0.0.0.0 buyusa.ru
+0.0.0.0 www.buyusa.ru
 0.0.0.0 buyvesplustdibull.ml
 0.0.0.0 www.buyvesplustdibull.ml
 0.0.0.0 buyveweasare.ga
@@ -141454,6 +141478,8 @@
 0.0.0.0 www.caf-seinesaintdenis.fr
 0.0.0.0 caf33.fr
 0.0.0.0 www.caf33.fr
+0.0.0.0 caf92-caf.fr
+0.0.0.0 www.caf92-caf.fr
 0.0.0.0 caf94.fr
 0.0.0.0 www.caf94.fr
 0.0.0.0 cafa.my.id
@@ -143792,6 +143818,8 @@
 0.0.0.0 www.canadiannewstoday.com
 0.0.0.0 canadianokpharmacy.com
 0.0.0.0 www.canadianokpharmacy.com
+0.0.0.0 canadianpharmacyking.com
+0.0.0.0 www.canadianpharmacyking.com
 0.0.0.0 canadianpharmacysir.com
 0.0.0.0 www.canadianpharmacysir.com
 0.0.0.0 canadianpharmacystore.com
@@ -149750,8 +149778,6 @@
 0.0.0.0 www.casualdatingpage.xyz
 0.0.0.0 casualoutlet.fr
 0.0.0.0 www.casualoutlet.fr
-0.0.0.0 casualstore77.de
-0.0.0.0 www.casualstore77.de
 0.0.0.0 casualstreet.de
 0.0.0.0 www.casualstreet.de
 0.0.0.0 casualtry.de
@@ -152904,8 +152930,6 @@
 0.0.0.0 www.cellnonpticomri.tk
 0.0.0.0 cellpeptides.com
 0.0.0.0 www.cellpeptides.com
-0.0.0.0 cellphonelocation.net
-0.0.0.0 www.cellphonelocation.net
 0.0.0.0 cellprettysdaykill.rest
 0.0.0.0 www.cellprettysdaykill.rest
 0.0.0.0 cellreacuralu.tk
@@ -155566,6 +155590,8 @@
 0.0.0.0 www.cfcaps.rest
 0.0.0.0 cfco2013.fr
 0.0.0.0 www.cfco2013.fr
+0.0.0.0 cfd.diamond-tradeltd.com
+0.0.0.0 www.cfd.diamond-tradeltd.com
 0.0.0.0 cfdbrokernsz.web.app
 0.0.0.0 www.cfdbrokernsz.web.app
 0.0.0.0 cfddbyf.bar
@@ -170538,8 +170564,6 @@
 0.0.0.0 www.clkoplardir.com
 0.0.0.0 clksov.tokyo
 0.0.0.0 www.clksov.tokyo
-0.0.0.0 clkvsmpe.shop
-0.0.0.0 www.clkvsmpe.shop
 0.0.0.0 clkwwh.tokyo
 0.0.0.0 www.clkwwh.tokyo
 0.0.0.0 cllnvb.tokyo
@@ -179568,6 +179592,8 @@
 0.0.0.0 www.connexion-mescomptes.fr
 0.0.0.0 connexion-mgen.fr
 0.0.0.0 www.connexion-mgen.fr
+0.0.0.0 connexion-midasluck.fr
+0.0.0.0 www.connexion-midasluck.fr
 0.0.0.0 connexion-moncompte.fr
 0.0.0.0 www.connexion-moncompte.fr
 0.0.0.0 connexion-netfiix.fr
@@ -179584,6 +179610,8 @@
 0.0.0.0 www.connexion-orange-renouvellement.fr
 0.0.0.0 connexion-orange.fr
 0.0.0.0 www.connexion-orange.fr
+0.0.0.0 connexion-oscarspin.fr
+0.0.0.0 www.connexion-oscarspin.fr
 0.0.0.0 connexion-particulier-sg.fr
 0.0.0.0 www.connexion-particulier-sg.fr
 0.0.0.0 connexion-particuliers-n.fr
@@ -179620,8 +179648,12 @@
 0.0.0.0 www.connexion-suivi-colis.fr
 0.0.0.0 connexion-support.fr
 0.0.0.0 www.connexion-support.fr
+0.0.0.0 connexion-thor-fortune.fr
+0.0.0.0 www.connexion-thor-fortune.fr
 0.0.0.0 connexion-validation.fr
 0.0.0.0 www.connexion-validation.fr
+0.0.0.0 connexion-vegas-plus.fr
+0.0.0.0 www.connexion-vegas-plus.fr
 0.0.0.0 connexion-verification.fr
 0.0.0.0 www.connexion-verification.fr
 0.0.0.0 connexion-vitale.fr
@@ -179654,6 +179686,8 @@
 0.0.0.0 www.connexionespacepersomaj.fr
 0.0.0.0 connexionlbc.fr
 0.0.0.0 www.connexionlbc.fr
+0.0.0.0 connexionmegawin.fr
+0.0.0.0 www.connexionmegawin.fr
 0.0.0.0 connexionmobile.fr
 0.0.0.0 www.connexionmobile.fr
 0.0.0.0 connexionnetflix.fr
@@ -182586,6 +182620,8 @@
 0.0.0.0 www.coolzino-france-fr.fr
 0.0.0.0 coolzino-online.fr
 0.0.0.0 www.coolzino-online.fr
+0.0.0.0 coolzino3.fr
+0.0.0.0 www.coolzino3.fr
 0.0.0.0 coolzinocasina.fr
 0.0.0.0 www.coolzinocasina.fr
 0.0.0.0 coolzinocasino-fr.fr
@@ -183848,8 +183884,6 @@
 0.0.0.0 www.cosafannolealgheinacquarioacquariofilia.biz
 0.0.0.0 cosanmocagou.cf
 0.0.0.0 www.cosanmocagou.cf
-0.0.0.0 cosanne-baumarkt.com
-0.0.0.0 www.cosanne-baumarkt.com
 0.0.0.0 cosapomilssub.tk
 0.0.0.0 www.cosapomilssub.tk
 0.0.0.0 cosappfimotepud.ml
@@ -187594,6 +187628,8 @@
 0.0.0.0 www.creditagricole-departement.fr
 0.0.0.0 creditagricole-formulaire-remboursement.fr
 0.0.0.0 www.creditagricole-formulaire-remboursement.fr
+0.0.0.0 creditagricole-immobilier.fr
+0.0.0.0 www.creditagricole-immobilier.fr
 0.0.0.0 creditagricole-pass.fr
 0.0.0.0 www.creditagricole-pass.fr
 0.0.0.0 creditagricole-securpass.fr
@@ -190226,8 +190262,6 @@
 0.0.0.0 www.crypsoftremlilipop.tk
 0.0.0.0 crypteo.io
 0.0.0.0 www.crypteo.io
-0.0.0.0 cryptex-vip.com
-0.0.0.0 www.cryptex-vip.com
 0.0.0.0 crypto-currency-exchanges.trade
 0.0.0.0 www.crypto-currency-exchanges.trade
 0.0.0.0 crypto-institute.com
@@ -198628,6 +198662,8 @@
 0.0.0.0 www.danidisduli.ml
 0.0.0.0 daniel-roch.fr
 0.0.0.0 www.daniel-roch.fr
+0.0.0.0 danielcasino.fr
+0.0.0.0 www.danielcasino.fr
 0.0.0.0 danielibanez.xyz
 0.0.0.0 www.danielibanez.xyz
 0.0.0.0 danieliu.xyz
@@ -201914,8 +201950,6 @@
 0.0.0.0 www.de.jxsaen.shop
 0.0.0.0 de.osmo-official.com
 0.0.0.0 www.de.osmo-official.com
-0.0.0.0 de.wwiqtest.com
-0.0.0.0 www.de.wwiqtest.com
 0.0.0.0 de00y.rest
 0.0.0.0 www.de00y.rest
 0.0.0.0 de030x.shop
@@ -204810,6 +204844,8 @@
 0.0.0.0 www.denbswizrestcamequar.tk
 0.0.0.0 denburslinrerete.cf
 0.0.0.0 www.denburslinrerete.cf
+0.0.0.0 denbypotteryuk.com
+0.0.0.0 www.denbypotteryuk.com
 0.0.0.0 dencadehoumis.ml
 0.0.0.0 www.dencadehoumis.ml
 0.0.0.0 dencarubel.cf
@@ -207456,8 +207492,6 @@
 0.0.0.0 www.despmukarcamentcount.tk
 0.0.0.0 despnafalhaistal.cf
 0.0.0.0 www.despnafalhaistal.cf
-0.0.0.0 desportartikelrabatt.com
-0.0.0.0 www.desportartikelrabatt.com
 0.0.0.0 desprecomlong.tk
 0.0.0.0 www.desprecomlong.tk
 0.0.0.0 despresstermontbest.cf
@@ -208148,8 +208182,6 @@
 0.0.0.0 www.deutsche-rentenauskunft.de
 0.0.0.0 deutsche-solarunion.de
 0.0.0.0 www.deutsche-solarunion.de
-0.0.0.0 deutsche-warentests.de
-0.0.0.0 www.deutsche-warentests.de
 0.0.0.0 deutsche-wurst-manufaktur.com
 0.0.0.0 www.deutsche-wurst-manufaktur.com
 0.0.0.0 deutschebankag.fr
@@ -212604,6 +212636,8 @@
 0.0.0.0 www.digitale-notrufzentrale.eu
 0.0.0.0 digitale-prime.fr
 0.0.0.0 www.digitale-prime.fr
+0.0.0.0 digitale-vignette-online.at
+0.0.0.0 www.digitale-vignette-online.at
 0.0.0.0 digitalerkredit.com
 0.0.0.0 www.digitalerkredit.com
 0.0.0.0 digitalfinex.xyz
@@ -222936,8 +222970,6 @@
 0.0.0.0 www.dragonia-casino-777.fr
 0.0.0.0 dragonia-casino-888.fr
 0.0.0.0 www.dragonia-casino-888.fr
-0.0.0.0 dragonia-casino-online.com
-0.0.0.0 www.dragonia-casino-online.com
 0.0.0.0 dragonia-casino-online.fr
 0.0.0.0 www.dragonia-casino-online.fr
 0.0.0.0 dragonia-casino.fr
@@ -242662,8 +242694,6 @@
 0.0.0.0 www.engecakemmo.tk
 0.0.0.0 engeisriwunat.cf
 0.0.0.0 www.engeisriwunat.cf
-0.0.0.0 engelhardt-holzhandlung.de
-0.0.0.0 www.engelhardt-holzhandlung.de
 0.0.0.0 engeliebe.de
 0.0.0.0 www.engeliebe.de
 0.0.0.0 engellanein.xyz
@@ -251348,6 +251378,8 @@
 0.0.0.0 www.essentialpomegranate.com
 0.0.0.0 essentials-osterreich.at
 0.0.0.0 www.essentials-osterreich.at
+0.0.0.0 essentialsoutlet.fr
+0.0.0.0 www.essentialsoutlet.fr
 0.0.0.0 essentialssiteofficiel.fr
 0.0.0.0 www.essentialssiteofficiel.fr
 0.0.0.0 esserbitefi.gq
@@ -260294,8 +260326,6 @@
 0.0.0.0 www.fahrradlenker.com
 0.0.0.0 fahrradpack.com
 0.0.0.0 www.fahrradpack.com
-0.0.0.0 fahrradprojekt.com
-0.0.0.0 www.fahrradprojekt.com
 0.0.0.0 fahrradproshop.com
 0.0.0.0 www.fahrradproshop.com
 0.0.0.0 fahrradradde.com
@@ -260864,6 +260894,8 @@
 0.0.0.0 www.falkeco.de
 0.0.0.0 falkefrance.fr
 0.0.0.0 www.falkefrance.fr
+0.0.0.0 falken-stein.de
+0.0.0.0 www.falken-stein.de
 0.0.0.0 falkensee-hebamme-eva.de
 0.0.0.0 www.falkensee-hebamme-eva.de
 0.0.0.0 falkenstahl.de
@@ -261012,8 +261044,6 @@
 0.0.0.0 www.familienbegleiterin.de
 0.0.0.0 familienicentrum.dk
 0.0.0.0 www.familienicentrum.dk
-0.0.0.0 familienzeltneu.com
-0.0.0.0 www.familienzeltneu.com
 0.0.0.0 familienzentrum-deutenheim.de
 0.0.0.0 www.familienzentrum-deutenheim.de
 0.0.0.0 familienzentrum-huenxe.de
@@ -264716,6 +264746,8 @@
 0.0.0.0 www.felixspin-casino.fr
 0.0.0.0 felixspin-official.fr
 0.0.0.0 www.felixspin-official.fr
+0.0.0.0 felixspin-site.fr
+0.0.0.0 www.felixspin-site.fr
 0.0.0.0 felixspin1.fr
 0.0.0.0 www.felixspin1.fr
 0.0.0.0 felixspinfr.fr
@@ -269252,8 +269284,6 @@
 0.0.0.0 www.firewalneu.cf
 0.0.0.0 firewhowala.tk
 0.0.0.0 www.firewhowala.tk
-0.0.0.0 fireworksecho.com
-0.0.0.0 www.fireworksecho.com
 0.0.0.0 firfunctouro.cf
 0.0.0.0 www.firfunctouro.cf
 0.0.0.0 firgocicgieber.cf
@@ -269902,6 +269932,8 @@
 0.0.0.0 www.fiuqwsb.tokyo
 0.0.0.0 fivarsim.my.id
 0.0.0.0 www.fivarsim.my.id
+0.0.0.0 five-media011.com
+0.0.0.0 www.five-media011.com
 0.0.0.0 five.support
 0.0.0.0 www.five.support
 0.0.0.0 fivecoloursearth.buzz
@@ -269982,6 +270014,8 @@
 0.0.0.0 www.fix-infoperfume.xyz
 0.0.0.0 fix9e9.cyou
 0.0.0.0 www.fix9e9.cyou
+0.0.0.0 fixardo.de
+0.0.0.0 www.fixardo.de
 0.0.0.0 fixbet.fr
 0.0.0.0 www.fixbet.fr
 0.0.0.0 fixbetcasino.fr
@@ -277636,8 +277670,12 @@
 0.0.0.0 www.fqznuz.tokyo
 0.0.0.0 fqzy6l.tokyo
 0.0.0.0 www.fqzy6l.tokyo
+0.0.0.0 fr-1win-bonus.fr
+0.0.0.0 www.fr-1win-bonus.fr
 0.0.0.0 fr-absys-cyborg.fr
 0.0.0.0 www.fr-absys-cyborg.fr
+0.0.0.0 fr-acces-goldenpanda.fr
+0.0.0.0 www.fr-acces-goldenpanda.fr
 0.0.0.0 fr-access.fr
 0.0.0.0 www.fr-access.fr
 0.0.0.0 fr-actualisation-situation.fr
@@ -278108,6 +278146,8 @@
 0.0.0.0 www.fr-nomini.fr
 0.0.0.0 fr-nomios.fr
 0.0.0.0 www.fr-nomios.fr
+0.0.0.0 fr-nouveau-1win.fr
+0.0.0.0 www.fr-nouveau-1win.fr
 0.0.0.0 fr-nv.fr
 0.0.0.0 www.fr-nv.fr
 0.0.0.0 fr-nxotelecom.fr
@@ -278164,6 +278204,8 @@
 0.0.0.0 www.fr-robocat.fr
 0.0.0.0 fr-rocketman.fr
 0.0.0.0 www.fr-rocketman.fr
+0.0.0.0 fr-rockyspin-nouveau.fr
+0.0.0.0 www.fr-rockyspin-nouveau.fr
 0.0.0.0 fr-roobet.fr
 0.0.0.0 www.fr-roobet.fr
 0.0.0.0 fr-roobetcasino.fr
@@ -278286,6 +278328,8 @@
 0.0.0.0 www.fr-technologiemedicale.fr
 0.0.0.0 fr-telegren.org
 0.0.0.0 www.fr-telegren.org
+0.0.0.0 fr-test-spinbara.fr
+0.0.0.0 www.fr-test-spinbara.fr
 0.0.0.0 fr-tiktok.fr
 0.0.0.0 www.fr-tiktok.fr
 0.0.0.0 fr-tkhsecuritysas.fr
@@ -278318,6 +278362,8 @@
 0.0.0.0 www.fr-uniquecasino.fr
 0.0.0.0 fr-vegashero.fr
 0.0.0.0 www.fr-vegashero.fr
+0.0.0.0 fr-vegasplus-jeux.fr
+0.0.0.0 www.fr-vegasplus-jeux.fr
 0.0.0.0 fr-vegasplus.fr
 0.0.0.0 www.fr-vegasplus.fr
 0.0.0.0 fr-veoneerfrancesas.fr
@@ -278380,6 +278426,8 @@
 0.0.0.0 www.fr1-espace-cic.fr
 0.0.0.0 fr1kwz.cyou
 0.0.0.0 www.fr1kwz.cyou
+0.0.0.0 fr1winapp.fr
+0.0.0.0 www.fr1winapp.fr
 0.0.0.0 fr2sko.rest
 0.0.0.0 www.fr2sko.rest
 0.0.0.0 fr3p7.tokyo
@@ -278796,6 +278844,8 @@
 0.0.0.0 www.france-enligne-sante.fr
 0.0.0.0 france-finances.com
 0.0.0.0 www.france-finances.com
+0.0.0.0 france-goldenpanda-officiel.fr
+0.0.0.0 www.france-goldenpanda-officiel.fr
 0.0.0.0 france-gouvedpl-etranger.fr
 0.0.0.0 www.france-gouvedpl-etranger.fr
 0.0.0.0 france-gouvernement.fr
@@ -278906,6 +278956,10 @@
 0.0.0.0 www.france-travail82.fr
 0.0.0.0 france-travaill.fr
 0.0.0.0 www.france-travaill.fr
+0.0.0.0 france-vave-promo.fr
+0.0.0.0 www.france-vave-promo.fr
+0.0.0.0 france-vegasplus-code-bonus.fr
+0.0.0.0 www.france-vegasplus-code-bonus.fr
 0.0.0.0 france-verif-id-administration.fr
 0.0.0.0 www.france-verif-id-administration.fr
 0.0.0.0 france-verif.fr
@@ -281392,6 +281446,10 @@
 0.0.0.0 www.frjaccion.cf
 0.0.0.0 frjlw.cn
 0.0.0.0 www.frjlw.cn
+0.0.0.0 frjouermagius.fr
+0.0.0.0 www.frjouermagius.fr
+0.0.0.0 frjouervave.fr
+0.0.0.0 www.frjouervave.fr
 0.0.0.0 frjutdg.bar
 0.0.0.0 www.frjutdg.bar
 0.0.0.0 frjz7zd.cyou
@@ -281892,6 +281950,8 @@
 0.0.0.0 www.fruhenzipteerensio.tk
 0.0.0.0 fruitlessleanslender.com
 0.0.0.0 www.fruitlessleanslender.com
+0.0.0.0 fruitoftheloomfrance.fr
+0.0.0.0 www.fruitoftheloomfrance.fr
 0.0.0.0 fruitonix.com
 0.0.0.0 www.fruitonix.com
 0.0.0.0 fruitteaokl.org
@@ -282014,6 +282074,8 @@
 0.0.0.0 www.frvczf.cyou
 0.0.0.0 frvegasino.fr
 0.0.0.0 www.frvegasino.fr
+0.0.0.0 frvegasplussite.fr
+0.0.0.0 www.frvegasplussite.fr
 0.0.0.0 frvpl-prime.fr
 0.0.0.0 www.frvpl-prime.fr
 0.0.0.0 frvr-prime.fr
@@ -288394,8 +288456,6 @@
 0.0.0.0 www.galleri50.com
 0.0.0.0 galleri5middelfart.dk
 0.0.0.0 www.galleri5middelfart.dk
-0.0.0.0 galleria-kaufhof.de
-0.0.0.0 www.galleria-kaufhof.de
 0.0.0.0 galleria-speciale.eu
 0.0.0.0 www.galleria-speciale.eu
 0.0.0.0 gallerialighting.com
@@ -291742,8 +291802,6 @@
 0.0.0.0 www.geanviasirusthyri.ml
 0.0.0.0 geapplaince.com
 0.0.0.0 www.geapplaince.com
-0.0.0.0 geappliances-shop.com
-0.0.0.0 www.geappliances-shop.com
 0.0.0.0 gear88.com
 0.0.0.0 www.gear88.com
 0.0.0.0 gearderbcarsapppink.ga
@@ -297174,8 +297232,6 @@
 0.0.0.0 www.giessweins.es
 0.0.0.0 giessweins.it
 0.0.0.0 www.giessweins.it
-0.0.0.0 giessweinschuhe.com
-0.0.0.0 www.giessweinschuhe.com
 0.0.0.0 giethepentugyton.ga
 0.0.0.0 www.giethepentugyton.ga
 0.0.0.0 giethroprafibal.gq
@@ -302850,6 +302906,8 @@
 0.0.0.0 www.golden-panda-bonus.fr
 0.0.0.0 golden-panda-casinos.fr
 0.0.0.0 www.golden-panda-casinos.fr
+0.0.0.0 golden-panda-code-promo.fr
+0.0.0.0 www.golden-panda-code-promo.fr
 0.0.0.0 golden-panda-fr.fr
 0.0.0.0 www.golden-panda-fr.fr
 0.0.0.0 golden-panda-fra.fr
@@ -302864,8 +302922,12 @@
 0.0.0.0 www.golden-panda-login.fr
 0.0.0.0 golden-panda-mobile.fr
 0.0.0.0 www.golden-panda-mobile.fr
+0.0.0.0 golden-panda-officiel.fr
+0.0.0.0 www.golden-panda-officiel.fr
 0.0.0.0 golden-panda-online.fr
 0.0.0.0 www.golden-panda-online.fr
+0.0.0.0 golden-panda-test-fr.fr
+0.0.0.0 www.golden-panda-test-fr.fr
 0.0.0.0 golden-panda1.fr
 0.0.0.0 www.golden-panda1.fr
 0.0.0.0 golden-panda8.fr
@@ -303050,6 +303112,10 @@
 0.0.0.0 www.goldenpanda-fr.fr
 0.0.0.0 goldenpanda-france.fr
 0.0.0.0 www.goldenpanda-france.fr
+0.0.0.0 goldenpanda-info-france.fr
+0.0.0.0 www.goldenpanda-info-france.fr
+0.0.0.0 goldenpanda-jouer-fr.fr
+0.0.0.0 www.goldenpanda-jouer-fr.fr
 0.0.0.0 goldenpanda-login.fr
 0.0.0.0 www.goldenpanda-login.fr
 0.0.0.0 goldenpanda-m.fr
@@ -303162,6 +303228,8 @@
 0.0.0.0 www.goldentiger.fr
 0.0.0.0 goldentiger1.fr
 0.0.0.0 www.goldentiger1.fr
+0.0.0.0 goldentigerapp.fr
+0.0.0.0 www.goldentigerapp.fr
 0.0.0.0 goldentigercasino.fr
 0.0.0.0 www.goldentigercasino.fr
 0.0.0.0 goldenvegas-casino.fr
@@ -303342,8 +303410,6 @@
 0.0.0.0 www.goldtanchothage.tk
 0.0.0.0 goldtanesuteva.gq
 0.0.0.0 www.goldtanesuteva.gq
-0.0.0.0 goldtanne.de
-0.0.0.0 www.goldtanne.de
 0.0.0.0 goldtelladoros.tk
 0.0.0.0 www.goldtelladoros.tk
 0.0.0.0 goldtenbootsla.cf
@@ -307496,6 +307562,8 @@
 0.0.0.0 www.gratunvawebgichant.ml
 0.0.0.0 gratventwormmel.tk
 0.0.0.0 www.gratventwormmel.tk
+0.0.0.0 graubner-concept.shop
+0.0.0.0 www.graubner-concept.shop
 0.0.0.0 graumarket.com
 0.0.0.0 www.graumarket.com
 0.0.0.0 grauwindgarten.de
@@ -310294,6 +310362,8 @@
 0.0.0.0 www.gsare0.shop
 0.0.0.0 gsaw5a.shop
 0.0.0.0 www.gsaw5a.shop
+0.0.0.0 gsb-grosshandel.com
+0.0.0.0 www.gsb-grosshandel.com
 0.0.0.0 gsbctdv.tokyo
 0.0.0.0 www.gsbctdv.tokyo
 0.0.0.0 gsbhxyf.tokyo
@@ -317026,8 +317096,6 @@
 0.0.0.0 www.hallonaloubier.xyz
 0.0.0.0 hallooootranorinan.tk
 0.0.0.0 www.hallooootranorinan.tk
-0.0.0.0 halloweendekoration.com
-0.0.0.0 www.halloweendekoration.com
 0.0.0.0 hallpahumse.tk
 0.0.0.0 www.hallpahumse.tk
 0.0.0.0 hallpasdemitheca.ml
@@ -318126,8 +318194,6 @@
 0.0.0.0 www.hannestattoo.dk
 0.0.0.0 hannevewelltics.gq
 0.0.0.0 www.hannevewelltics.gq
-0.0.0.0 hannibalcorp.com
-0.0.0.0 www.hannibalcorp.com
 0.0.0.0 hanniharmbangsmucrus.tk
 0.0.0.0 www.hanniharmbangsmucrus.tk
 0.0.0.0 hannnewimulwitch.cf
@@ -321982,6 +322048,8 @@
 0.0.0.0 www.haushaltmarkt.de
 0.0.0.0 haushaltofficial.com
 0.0.0.0 www.haushaltofficial.com
+0.0.0.0 haushalts-fuchs.de
+0.0.0.0 www.haushalts-fuchs.de
 0.0.0.0 haushaltsgeraete-profis.de
 0.0.0.0 www.haushaltsgeraete-profis.de
 0.0.0.0 haushaltsgeratemarkt.com
@@ -322022,12 +322090,8 @@
 0.0.0.0 www.haustechnikmeine.de
 0.0.0.0 haustetekbomotnoo.tk
 0.0.0.0 www.haustetekbomotnoo.tk
-0.0.0.0 haustieralles.com
-0.0.0.0 www.haustieralles.com
 0.0.0.0 haustierbedarfshop.com
 0.0.0.0 www.haustierbedarfshop.com
-0.0.0.0 haustiererabatt.com
-0.0.0.0 www.haustiererabatt.com
 0.0.0.0 hausture.com
 0.0.0.0 www.hausture.com
 0.0.0.0 hausundwerkzeuge.store
@@ -335672,6 +335736,8 @@
 0.0.0.0 www.hot-movs-vidz.buzz
 0.0.0.0 hot-net-cum.buzz
 0.0.0.0 www.hot-net-cum.buzz
+0.0.0.0 hot-pharm.com
+0.0.0.0 www.hot-pharm.com
 0.0.0.0 hot-pretty-chiks.com
 0.0.0.0 www.hot-pretty-chiks.com
 0.0.0.0 hot-sex1.xyz
@@ -344980,8 +345046,6 @@
 0.0.0.0 www.icons8.com
 0.0.0.0 iconstreet.de
 0.0.0.0 www.iconstreet.de
-0.0.0.0 iconteppiche.com
-0.0.0.0 www.iconteppiche.com
 0.0.0.0 icontrastidelnero.com
 0.0.0.0 www.icontrastidelnero.com
 0.0.0.0 icool.xyz
@@ -358314,6 +358378,8 @@
 0.0.0.0 www.instanonniatermy.ml
 0.0.0.0 instanoschanlibo.cf
 0.0.0.0 www.instanoschanlibo.cf
+0.0.0.0 instant-bet.fr
+0.0.0.0 www.instant-bet.fr
 0.0.0.0 instant-cas1no.fr
 0.0.0.0 www.instant-cas1no.fr
 0.0.0.0 instant-casino-evaluation-france.fr
@@ -370396,8 +370462,6 @@
 0.0.0.0 www.jeansetbottines.fr
 0.0.0.0 jeanslorimadero.tk
 0.0.0.0 www.jeanslorimadero.tk
-0.0.0.0 jeansniedrigerpreis.com
-0.0.0.0 www.jeansniedrigerpreis.com
 0.0.0.0 jeanspeeredexotic.com
 0.0.0.0 www.jeanspeeredexotic.com
 0.0.0.0 jeansrabatt.de
@@ -375818,6 +375882,8 @@
 0.0.0.0 www.jouer-casino-extra.fr
 0.0.0.0 jouer-crownplay.fr
 0.0.0.0 www.jouer-crownplay.fr
+0.0.0.0 jouer-gratowin.fr
+0.0.0.0 www.jouer-gratowin.fr
 0.0.0.0 jouer-jackpot-bob.fr
 0.0.0.0 www.jouer-jackpot-bob.fr
 0.0.0.0 jouer-joker8.fr
@@ -375826,6 +375892,10 @@
 0.0.0.0 www.jouer-le-jeu.fr
 0.0.0.0 jouer-legianocasino.fr
 0.0.0.0 www.jouer-legianocasino.fr
+0.0.0.0 jouer-locowin.fr
+0.0.0.0 www.jouer-locowin.fr
+0.0.0.0 jouer-lolajack.fr
+0.0.0.0 www.jouer-lolajack.fr
 0.0.0.0 jouer-mafia-casino.fr
 0.0.0.0 www.jouer-mafia-casino.fr
 0.0.0.0 jouer-nine-casino.fr
@@ -375834,10 +375904,18 @@
 0.0.0.0 www.jouer-nirvanacasino.fr
 0.0.0.0 jouer-nvcasino-france.fr
 0.0.0.0 www.jouer-nvcasino-france.fr
+0.0.0.0 jouer-onlyspins.fr
+0.0.0.0 www.jouer-onlyspins.fr
+0.0.0.0 jouer-shinywilds.fr
+0.0.0.0 www.jouer-shinywilds.fr
+0.0.0.0 jouer-sportaza.fr
+0.0.0.0 www.jouer-sportaza.fr
 0.0.0.0 jouer-swiper.fr
 0.0.0.0 www.jouer-swiper.fr
 0.0.0.0 jouer-talismania.fr
 0.0.0.0 www.jouer-talismania.fr
+0.0.0.0 jouer-win-beast.fr
+0.0.0.0 www.jouer-win-beast.fr
 0.0.0.0 joueraucasinoargentreel.fr
 0.0.0.0 www.joueraucasinoargentreel.fr
 0.0.0.0 jouerautennis.fr
@@ -375852,6 +375930,10 @@
 0.0.0.0 www.jouerclub.fr
 0.0.0.0 jouermafiacasino.fr
 0.0.0.0 www.jouermafiacasino.fr
+0.0.0.0 jouerneon54.fr
+0.0.0.0 www.jouerneon54.fr
+0.0.0.0 jouerspinboss.fr
+0.0.0.0 www.jouerspinboss.fr
 0.0.0.0 jouertowerrush.fr
 0.0.0.0 www.jouertowerrush.fr
 0.0.0.0 jouesalconfribte.tk
@@ -375978,8 +376060,6 @@
 0.0.0.0 www.jovo2c2.cyou
 0.0.0.0 jovovamada.ga
 0.0.0.0 www.jovovamada.ga
-0.0.0.0 jovrel.com
-0.0.0.0 www.jovrel.com
 0.0.0.0 jow1up.tokyo
 0.0.0.0 www.jow1up.tokyo
 0.0.0.0 jowanow.bar
@@ -399998,6 +400078,8 @@
 0.0.0.0 www.lafolie88.myshopify.com
 0.0.0.0 lafonsabangchiro.tk
 0.0.0.0 www.lafonsabangchiro.tk
+0.0.0.0 lafontaine.finance
+0.0.0.0 www.lafontaine.finance
 0.0.0.0 lafoo3j.shop
 0.0.0.0 www.lafoo3j.shop
 0.0.0.0 lafoottipostgold.gq
@@ -402788,8 +402870,6 @@
 0.0.0.0 www.lasergravurprofi.com
 0.0.0.0 laserhobby.dk
 0.0.0.0 www.laserhobby.dk
-0.0.0.0 laserie50.com
-0.0.0.0 www.laserie50.com
 0.0.0.0 laserisujess.cf
 0.0.0.0 www.laserisujess.cf
 0.0.0.0 laserllum.es
@@ -407982,8 +408062,6 @@
 0.0.0.0 www.leimuhirlivi.gq
 0.0.0.0 leinapalsa.tk
 0.0.0.0 www.leinapalsa.tk
-0.0.0.0 leinenhemdverkauf.com
-0.0.0.0 www.leinenhemdverkauf.com
 0.0.0.0 leining21.xyz
 0.0.0.0 www.leining21.xyz
 0.0.0.0 leininuntiumur.ml
@@ -410804,6 +410882,8 @@
 0.0.0.0 www.letskeepitreal.com
 0.0.0.0 letslessceranhealthro.tk
 0.0.0.0 www.letslessceranhealthro.tk
+0.0.0.0 letslighting.de
+0.0.0.0 www.letslighting.de
 0.0.0.0 letslucky-casino.fr
 0.0.0.0 www.letslucky-casino.fr
 0.0.0.0 letslucky-fr.fr
@@ -422606,8 +422686,6 @@
 0.0.0.0 www.lojacomprestore.com.br
 0.0.0.0 lojaeconoshop.com
 0.0.0.0 www.lojaeconoshop.com
-0.0.0.0 lojaluna.com
-0.0.0.0 www.lojaluna.com
 0.0.0.0 lojapopstore.com.br
 0.0.0.0 www.lojapopstore.com.br
 0.0.0.0 lojasfirenzo.com
@@ -424936,8 +425014,6 @@
 0.0.0.0 www.lowaschuhefabrikverkauf.de
 0.0.0.0 lowatvetegetlai.tk
 0.0.0.0 www.lowatvetegetlai.tk
-0.0.0.0 lowawandelschoenen.com
-0.0.0.0 www.lowawandelschoenen.com
 0.0.0.0 lowbfachantega.tk
 0.0.0.0 www.lowbfachantega.tk
 0.0.0.0 lowbicogarthery.ga
@@ -433092,8 +433168,6 @@
 0.0.0.0 www.machineland.de
 0.0.0.0 machineryblunderillusive.com
 0.0.0.0 www.machineryblunderillusive.com
-0.0.0.0 machinerypartsmarket.com
-0.0.0.0 www.machinerypartsmarket.com
 0.0.0.0 machinesalaver.net
 0.0.0.0 www.machinesalaver.net
 0.0.0.0 machinesdayscentury.buzz
@@ -433466,8 +433540,8 @@
 0.0.0.0 www.madeferaga.ga
 0.0.0.0 madeforfl.com
 0.0.0.0 www.madeforfl.com
-0.0.0.0 madegslly.com
-0.0.0.0 www.madegslly.com
+0.0.0.0 madegsly.com
+0.0.0.0 www.madegsly.com
 0.0.0.0 madeingali.com
 0.0.0.0 www.madeingali.com
 0.0.0.0 madeinrussiastore.ru
@@ -434434,6 +434508,8 @@
 0.0.0.0 www.magius-casino1.fr
 0.0.0.0 magius-casinoofficiel.fr
 0.0.0.0 www.magius-casinoofficiel.fr
+0.0.0.0 magius-compte.fr
+0.0.0.0 www.magius-compte.fr
 0.0.0.0 magius-en-ligne.fr
 0.0.0.0 www.magius-en-ligne.fr
 0.0.0.0 magius-enligne.fr
@@ -438588,6 +438664,8 @@
 0.0.0.0 www.market.darrowmere.com
 0.0.0.0 market.fieldcrofton.com
 0.0.0.0 www.market.fieldcrofton.com
+0.0.0.0 market.galeririva.com
+0.0.0.0 www.market.galeririva.com
 0.0.0.0 market.glenleigha.com
 0.0.0.0 www.market.glenleigha.com
 0.0.0.0 market.livaxxen.org
@@ -443806,6 +443884,8 @@
 0.0.0.0 www.mein-ebikepro.com
 0.0.0.0 mein-euro-kredit.de
 0.0.0.0 www.mein-euro-kredit.de
+0.0.0.0 mein-gartenhaus-shop.de
+0.0.0.0 www.mein-gartenhaus-shop.de
 0.0.0.0 mein-gartenmarkt.de
 0.0.0.0 www.mein-gartenmarkt.de
 0.0.0.0 mein-gartentor.de
@@ -447406,8 +447486,6 @@
 0.0.0.0 www.meyer-handel.de
 0.0.0.0 meyerenergie.com
 0.0.0.0 www.meyerenergie.com
-0.0.0.0 meyerpoolwelt.com
-0.0.0.0 www.meyerpoolwelt.com
 0.0.0.0 meyeucon.xyz
 0.0.0.0 www.meyeucon.xyz
 0.0.0.0 meyfbr.tokyo
@@ -455340,8 +455418,6 @@
 0.0.0.0 www.modedeu.com
 0.0.0.0 modedisne.de
 0.0.0.0 www.modedisne.de
-0.0.0.0 modefest.de
-0.0.0.0 www.modefest.de
 0.0.0.0 modegocifa.ga
 0.0.0.0 www.modegocifa.ga
 0.0.0.0 modegonessrcaf.ga
@@ -461430,8 +461506,6 @@
 0.0.0.0 www.mountain-memories.buzz
 0.0.0.0 mountainbike-hotel-harz.de
 0.0.0.0 www.mountainbike-hotel-harz.de
-0.0.0.0 mountainbikerabatt.com
-0.0.0.0 www.mountainbikerabatt.com
 0.0.0.0 mountainbikevakantie.info
 0.0.0.0 www.mountainbikevakantie.info
 0.0.0.0 mountaincrestapartments.com
@@ -479974,6 +480048,8 @@
 0.0.0.0 www.newdaily.cn
 0.0.0.0 newdailyinformer.com
 0.0.0.0 www.newdailyinformer.com
+0.0.0.0 newdealfrance.fr
+0.0.0.0 www.newdealfrance.fr
 0.0.0.0 newdevzone.com
 0.0.0.0 www.newdevzone.com
 0.0.0.0 newdiaderestio.ml
@@ -484792,6 +484868,8 @@
 0.0.0.0 www.ninecasinos1.fr
 0.0.0.0 ninecasinosfr.fr
 0.0.0.0 www.ninecasinosfr.fr
+0.0.0.0 ninecasinospin.fr
+0.0.0.0 www.ninecasinospin.fr
 0.0.0.0 ninecasinots.fr
 0.0.0.0 www.ninecasinots.fr
 0.0.0.0 ninecasinou.fr
@@ -511258,8 +511336,6 @@
 0.0.0.0 www.ouil1qv.cyou
 0.0.0.0 ouiljnc.cyou
 0.0.0.0 www.ouiljnc.cyou
-0.0.0.0 ouinex.com
-0.0.0.0 www.ouinex.com
 0.0.0.0 ouitqe.tokyo
 0.0.0.0 www.ouitqe.tokyo
 0.0.0.0 oujcvkz.tokyo
@@ -511978,8 +512054,6 @@
 0.0.0.0 www.outletpace.fr
 0.0.0.0 outletparis.fr
 0.0.0.0 www.outletparis.fr
-0.0.0.0 outletpc.de
-0.0.0.0 www.outletpc.de
 0.0.0.0 outletpietramosaiciepiastrelle.it
 0.0.0.0 www.outletpietramosaiciepiastrelle.it
 0.0.0.0 outletprive.fr
@@ -530382,8 +530456,6 @@
 0.0.0.0 www.pharmacy-true.com
 0.0.0.0 pharmacy-xl.org
 0.0.0.0 www.pharmacy-xl.org
-0.0.0.0 pharmacyeurope24.com
-0.0.0.0 www.pharmacyeurope24.com
 0.0.0.0 pharmacyinventory.org
 0.0.0.0 www.pharmacyinventory.org
 0.0.0.0 pharmacymarketonline.com
@@ -533168,8 +533240,6 @@
 0.0.0.0 www.pinertions.xyz
 0.0.0.0 pineterest.fr
 0.0.0.0 www.pineterest.fr
-0.0.0.0 pinewoodsell.com
-0.0.0.0 www.pinewoodsell.com
 0.0.0.0 pinfemme.club
 0.0.0.0 www.pinfemme.club
 0.0.0.0 pinfic.xyz
@@ -535204,6 +535274,8 @@
 0.0.0.0 www.plagvolthatpfan.ga
 0.0.0.0 plaindodgy.com
 0.0.0.0 www.plaindodgy.com
+0.0.0.0 plainmarkco.com
+0.0.0.0 www.plainmarkco.com
 0.0.0.0 plains.fr
 0.0.0.0 www.plains.fr
 0.0.0.0 plainswebsitestudents.com
@@ -535898,8 +535970,6 @@
 0.0.0.0 www.platzimgarten.com
 0.0.0.0 platzsieg.com
 0.0.0.0 www.platzsieg.com
-0.0.0.0 platztellershop.com
-0.0.0.0 www.platztellershop.com
 0.0.0.0 plauditor.site
 0.0.0.0 www.plauditor.site
 0.0.0.0 plaustation.com
@@ -544984,8 +545054,6 @@
 0.0.0.0 www.preisrausch24.de
 0.0.0.0 preistech.de
 0.0.0.0 www.preistech.de
-0.0.0.0 preiswertoutdoor.com
-0.0.0.0 www.preiswertoutdoor.com
 0.0.0.0 preiswohnen.com
 0.0.0.0 www.preiswohnen.com
 0.0.0.0 prejenimimudas.cf
@@ -546818,6 +546886,8 @@
 0.0.0.0 www.primaddilesill.tk
 0.0.0.0 primadonnaparis.fr
 0.0.0.0 www.primadonnaparis.fr
+0.0.0.0 primagames.com
+0.0.0.0 www.primagames.com
 0.0.0.0 primagas.fr
 0.0.0.0 www.primagas.fr
 0.0.0.0 primaguerra.it
@@ -549786,8 +549856,6 @@
 0.0.0.0 www.profagansara.tk
 0.0.0.0 profagsaramciapa.gq
 0.0.0.0 www.profagsaramciapa.gq
-0.0.0.0 profahrradteile.com
-0.0.0.0 www.profahrradteile.com
 0.0.0.0 profalabenanaf.tk
 0.0.0.0 www.profalabenanaf.tk
 0.0.0.0 profalapbrinel.tk
@@ -550064,8 +550132,6 @@
 0.0.0.0 www.profisminbome.ml
 0.0.0.0 profit120.ru
 0.0.0.0 www.profit120.ru
-0.0.0.0 profitipp5.de
-0.0.0.0 www.profitipp5.de
 0.0.0.0 profitishere12.com
 0.0.0.0 www.profitishere12.com
 0.0.0.0 profititerra.co
@@ -552258,6 +552324,8 @@
 0.0.0.0 www.prospect-project.eu
 0.0.0.0 prospectheightsyoga.com
 0.0.0.0 www.prospectheightsyoga.com
+0.0.0.0 prosperconseil.app
+0.0.0.0 www.prosperconseil.app
 0.0.0.0 prosperhaisandsesan.ml
 0.0.0.0 www.prosperhaisandsesan.ml
 0.0.0.0 prosperity-concepts40eiwbro.biz
@@ -564854,6 +564922,8 @@
 0.0.0.0 www.quarroranhakenma.tk
 0.0.0.0 quartdotogduapars.gq
 0.0.0.0 www.quartdotogduapars.gq
+0.0.0.0 quartier97.shop
+0.0.0.0 www.quartier97.shop
 0.0.0.0 quartjohncobilsilis.tk
 0.0.0.0 www.quartjohncobilsilis.tk
 0.0.0.0 quartlypancporzehnde.ga
@@ -567232,6 +567302,8 @@
 0.0.0.0 www.quititemichetri.gq
 0.0.0.0 quitivbaworhard.tk
 0.0.0.0 www.quitivbaworhard.tk
+0.0.0.0 quitivo.com
+0.0.0.0 www.quitivo.com
 0.0.0.0 quitlacorin.ga
 0.0.0.0 www.quitlacorin.ga
 0.0.0.0 quitomilhiler.tk
@@ -572580,8 +572652,6 @@
 0.0.0.0 www.raletiberfute.ga
 0.0.0.0 ralevikasil.gq
 0.0.0.0 www.ralevikasil.gq
-0.0.0.0 ralf-modehaus.de
-0.0.0.0 www.ralf-modehaus.de
 0.0.0.0 ralf-schwarzer.de
 0.0.0.0 www.ralf-schwarzer.de
 0.0.0.0 ralfs-klima.de
@@ -605600,6 +605670,8 @@
 0.0.0.0 www.sahydfirsrentlec.cf
 0.0.0.0 sahyhanburn.tk
 0.0.0.0 www.sahyhanburn.tk
+0.0.0.0 saia-maschinen.com
+0.0.0.0 www.saia-maschinen.com
 0.0.0.0 saibalcerptasklesssunb.cf
 0.0.0.0 www.saibalcerptasklesssunb.cf
 0.0.0.0 saiberlectcenmimi.cf
@@ -606528,8 +606600,6 @@
 0.0.0.0 www.samconstiweaksing.gq
 0.0.0.0 samdiajafback.tk
 0.0.0.0 www.samdiajafback.tk
-0.0.0.0 same-academy.com
-0.0.0.0 www.same-academy.com
 0.0.0.0 sameararamecu.tk
 0.0.0.0 www.sameararamecu.tk
 0.0.0.0 samedelmanparis.fr
@@ -608458,6 +608528,8 @@
 0.0.0.0 www.sasouffcaweble.ga
 0.0.0.0 saspauratabketsca.tk
 0.0.0.0 www.saspauratabketsca.tk
+0.0.0.0 saspromordi.com
+0.0.0.0 www.saspromordi.com
 0.0.0.0 sassari-sexysexytime.space
 0.0.0.0 www.sassari-sexysexytime.space
 0.0.0.0 sassariadessonews.cloud
@@ -612760,8 +612832,6 @@
 0.0.0.0 www.sdjgf4.cyou
 0.0.0.0 sdjgjcsn.xyz
 0.0.0.0 www.sdjgjcsn.xyz
-0.0.0.0 sdjiy.shop
-0.0.0.0 www.sdjiy.shop
 0.0.0.0 sdjnal.shop
 0.0.0.0 www.sdjnal.shop
 0.0.0.0 sdjnnycom.xyz
@@ -614748,6 +614818,8 @@
 0.0.0.0 www.securiterenforcee.fr
 0.0.0.0 securiteroutieregouv.fr
 0.0.0.0 www.securiteroutieregouv.fr
+0.0.0.0 securitesg.fr
+0.0.0.0 www.securitesg.fr
 0.0.0.0 securitesocial-verif.fr
 0.0.0.0 www.securitesocial-verif.fr
 0.0.0.0 securitesocialameli.fr
@@ -622784,8 +622856,6 @@
 0.0.0.0 www.shill.xyz
 0.0.0.0 shimanochaussures.fr
 0.0.0.0 www.shimanochaussures.fr
-0.0.0.0 shimanofahrradrabatt.com
-0.0.0.0 www.shimanofahrradrabatt.com
 0.0.0.0 shimaozs.com
 0.0.0.0 www.shimaozs.com
 0.0.0.0 shinagawa-ch.com
@@ -622822,6 +622892,12 @@
 0.0.0.0 www.shiny-wilds-france.fr
 0.0.0.0 shiny-wilds-officiale.fr
 0.0.0.0 www.shiny-wilds-officiale.fr
+0.0.0.0 shiny-wilds-s-inscrire-france.fr
+0.0.0.0 www.shiny-wilds-s-inscrire-france.fr
+0.0.0.0 shiny-wilds-telecharger-france.fr
+0.0.0.0 www.shiny-wilds-telecharger-france.fr
+0.0.0.0 shiny-wilds-web.fr
+0.0.0.0 www.shiny-wilds-web.fr
 0.0.0.0 shiny-wildsfr.fr
 0.0.0.0 www.shiny-wildsfr.fr
 0.0.0.0 shiny-wildsfrance.fr
@@ -623692,14 +623768,10 @@
 0.0.0.0 www.shutters.cam
 0.0.0.0 shutterstock.com
 0.0.0.0 www.shutterstock.com
-0.0.0.0 shuttleockstore.com
-0.0.0.0 www.shuttleockstore.com
 0.0.0.0 shutupman.xyz
 0.0.0.0 www.shutupman.xyz
 0.0.0.0 shutxtssn.xyz
 0.0.0.0 www.shutxtssn.xyz
-0.0.0.0 shuuykj.com
-0.0.0.0 www.shuuykj.com
 0.0.0.0 shuxmmm.bar
 0.0.0.0 www.shuxmmm.bar
 0.0.0.0 shuzaos.com
@@ -631066,8 +631138,6 @@
 0.0.0.0 www.slotorado.fr
 0.0.0.0 slotornadocasino.fr
 0.0.0.0 www.slotornadocasino.fr
-0.0.0.0 slotoroaktionscode.de
-0.0.0.0 www.slotoroaktionscode.de
 0.0.0.0 slotorocasino.fr
 0.0.0.0 www.slotorocasino.fr
 0.0.0.0 slotosport-casino.fr
@@ -633888,8 +633958,6 @@
 0.0.0.0 www.sndyyt.tokyo
 0.0.0.0 sneak-easy.fr
 0.0.0.0 www.sneak-easy.fr
-0.0.0.0 sneak-r.de
-0.0.0.0 www.sneak-r.de
 0.0.0.0 sneakacdispachi.cf
 0.0.0.0 www.sneakacdispachi.cf
 0.0.0.0 sneakdisppucogehop.ga
@@ -636390,8 +636458,6 @@
 0.0.0.0 www.solarlc.com
 0.0.0.0 solarlion.de
 0.0.0.0 www.solarlion.de
-0.0.0.0 solarloesungen-shop-de.com
-0.0.0.0 www.solarloesungen-shop-de.com
 0.0.0.0 solarmatchs.online
 0.0.0.0 www.solarmatchs.online
 0.0.0.0 solarnachweis.de
@@ -640754,12 +640820,16 @@
 0.0.0.0 www.spinbara-francais.fr
 0.0.0.0 spinbara-jouer.fr
 0.0.0.0 www.spinbara-jouer.fr
+0.0.0.0 spinbara-mon-compte-france.fr
+0.0.0.0 www.spinbara-mon-compte-france.fr
 0.0.0.0 spinbara-officiel.fr
 0.0.0.0 www.spinbara-officiel.fr
 0.0.0.0 spinbara-online.fr
 0.0.0.0 www.spinbara-online.fr
 0.0.0.0 spinbara-onlline.fr
 0.0.0.0 www.spinbara-onlline.fr
+0.0.0.0 spinbara-web.fr
+0.0.0.0 www.spinbara-web.fr
 0.0.0.0 spinbara2.fr
 0.0.0.0 www.spinbara2.fr
 0.0.0.0 spinbara3.fr
@@ -640774,6 +640844,8 @@
 0.0.0.0 www.spinbarafr.fr
 0.0.0.0 spinbarafrance.fr
 0.0.0.0 www.spinbarafrance.fr
+0.0.0.0 spinbarajouerfrance.fr
+0.0.0.0 www.spinbarajouerfrance.fr
 0.0.0.0 spinbaraonline.fr
 0.0.0.0 www.spinbaraonline.fr
 0.0.0.0 spinbarra.fr
@@ -641522,6 +641594,8 @@
 0.0.0.0 www.spinup.xyz
 0.0.0.0 spinvibe-casino.fr
 0.0.0.0 www.spinvibe-casino.fr
+0.0.0.0 spinvibe-fr.fr
+0.0.0.0 www.spinvibe-fr.fr
 0.0.0.0 spinvibe.fr
 0.0.0.0 www.spinvibe.fr
 0.0.0.0 spinvibecasino.fr
@@ -648646,8 +648720,6 @@
 0.0.0.0 www.stofmutter.dk
 0.0.0.0 stogefimsporadgeo.gq
 0.0.0.0 www.stogefimsporadgeo.gq
-0.0.0.0 stoicdraussen.com
-0.0.0.0 www.stoicdraussen.com
 0.0.0.0 stoicyeti.xyz
 0.0.0.0 www.stoicyeti.xyz
 0.0.0.0 stoiximan.fr
@@ -649184,6 +649256,8 @@
 0.0.0.0 www.store.elmleigha.com
 0.0.0.0 store.promomesh.com
 0.0.0.0 www.store.promomesh.com
+0.0.0.0 store.rensby.com
+0.0.0.0 www.store.rensby.com
 0.0.0.0 store.roafy.com
 0.0.0.0 www.store.roafy.com
 0.0.0.0 store.woodgroven.com
@@ -649972,8 +650046,6 @@
 0.0.0.0 www.stripchat.re
 0.0.0.0 stripe-gateway.com
 0.0.0.0 www.stripe-gateway.com
-0.0.0.0 stripedshop.com
-0.0.0.0 www.stripedshop.com
 0.0.0.0 stripeternalseam.com
 0.0.0.0 www.stripeternalseam.com
 0.0.0.0 stripeybeadings.monster
@@ -666972,8 +667044,6 @@
 0.0.0.0 www.tavxuj.tokyo
 0.0.0.0 tawacrolecint.tk
 0.0.0.0 www.tawacrolecint.tk
-0.0.0.0 tawagold.store
-0.0.0.0 www.tawagold.store
 0.0.0.0 tawarticage.cf
 0.0.0.0 www.tawarticage.cf
 0.0.0.0 tawatisibesrent.tk
@@ -667660,6 +667730,8 @@
 0.0.0.0 www.tchasexblogfusup.tk
 0.0.0.0 tchfq1.cyou
 0.0.0.0 www.tchfq1.cyou
+0.0.0.0 tchibomode.com
+0.0.0.0 www.tchibomode.com
 0.0.0.0 tchihu.tokyo
 0.0.0.0 www.tchihu.tokyo
 0.0.0.0 tchinalverpaubea.ml
@@ -670600,8 +670672,6 @@
 0.0.0.0 www.telldoubtpostvestioco.ga
 0.0.0.0 tellechea-avocats.fr
 0.0.0.0 www.tellechea-avocats.fr
-0.0.0.0 teller-store.com
-0.0.0.0 www.teller-store.com
 0.0.0.0 telletoon.fr
 0.0.0.0 www.telletoon.fr
 0.0.0.0 tellevenperfamily.rest
@@ -673390,6 +673460,8 @@
 0.0.0.0 www.terpwinhakupar.tk
 0.0.0.0 terquehaga.cf
 0.0.0.0 www.terquehaga.cf
+0.0.0.0 terra-livret.com
+0.0.0.0 www.terra-livret.com
 0.0.0.0 terrabell.com.br
 0.0.0.0 www.terrabell.com.br
 0.0.0.0 terrabesoucent.tk
@@ -674226,6 +674298,8 @@
 0.0.0.0 www.test-rapide-covid.com
 0.0.0.0 test-supper.nl
 0.0.0.0 www.test-supper.nl
+0.0.0.0 test-vegasplus-france.fr
+0.0.0.0 www.test-vegasplus-france.fr
 0.0.0.0 test-your-luck.com
 0.0.0.0 www.test-your-luck.com
 0.0.0.0 testaigiding.tk
@@ -677410,8 +677484,6 @@
 0.0.0.0 www.thelifetimes-events.fr
 0.0.0.0 thelilighnepor.cf
 0.0.0.0 www.thelilighnepor.cf
-0.0.0.0 theliquordeals.com
-0.0.0.0 www.theliquordeals.com
 0.0.0.0 thelitfasuwidis.tk
 0.0.0.0 www.thelitfasuwidis.tk
 0.0.0.0 thelitis.cf
@@ -690862,8 +690934,6 @@
 0.0.0.0 www.tonickportatabsynch.ga
 0.0.0.0 tonies-de.com
 0.0.0.0 www.tonies-de.com
-0.0.0.0 tonies-spezialangebot.com
-0.0.0.0 www.tonies-spezialangebot.com
 0.0.0.0 toniesrabattde.com
 0.0.0.0 www.toniesrabattde.com
 0.0.0.0 toniesshop-de.com
@@ -691290,6 +691360,8 @@
 0.0.0.0 www.top-tube-hot.buzz
 0.0.0.0 top-tube-video.com
 0.0.0.0 www.top-tube-video.com
+0.0.0.0 top-vegasplus-fr.fr
+0.0.0.0 www.top-vegasplus-fr.fr
 0.0.0.0 top-velos.com
 0.0.0.0 www.top-velos.com
 0.0.0.0 top-video-content.com
@@ -700424,8 +700496,6 @@
 0.0.0.0 www.trujcarvinatinggen.cf
 0.0.0.0 truklink.xyz
 0.0.0.0 www.truklink.xyz
-0.0.0.0 trulann.com
-0.0.0.0 www.trulann.com
 0.0.0.0 trulceandsizzquadderi.ml
 0.0.0.0 www.trulceandsizzquadderi.ml
 0.0.0.0 trulvernetslahara.gq
@@ -714162,8 +714232,6 @@
 0.0.0.0 www.unite.ai
 0.0.0.0 unitechnica.com
 0.0.0.0 www.unitechnica.com
-0.0.0.0 unitednudesale.com
-0.0.0.0 www.unitednudesale.com
 0.0.0.0 unitedweswing.com
 0.0.0.0 www.unitedweswing.com
 0.0.0.0 unitel.xyz
@@ -714500,6 +714568,8 @@
 0.0.0.0 www.universitedeversailles.fr
 0.0.0.0 universiteelsan.fr
 0.0.0.0 www.universiteelsan.fr
+0.0.0.0 universitegustaveeiffel.fr
+0.0.0.0 www.universitegustaveeiffel.fr
 0.0.0.0 universitelyon.fr
 0.0.0.0 www.universitelyon.fr
 0.0.0.0 universitenice.fr
@@ -727452,6 +727522,16 @@
 0.0.0.0 www.vegas-nowcasino.fr
 0.0.0.0 vegas-plus-casinos.fr
 0.0.0.0 www.vegas-plus-casinos.fr
+0.0.0.0 vegas-plus-en-ligne-fr.fr
+0.0.0.0 www.vegas-plus-en-ligne-fr.fr
+0.0.0.0 vegas-plus-mobile.fr
+0.0.0.0 www.vegas-plus-mobile.fr
+0.0.0.0 vegas-plus-sans-depot-france.fr
+0.0.0.0 www.vegas-plus-sans-depot-france.fr
+0.0.0.0 vegas-plus-se-connecter.fr
+0.0.0.0 www.vegas-plus-se-connecter.fr
+0.0.0.0 vegas-plus-site-officiel-france.fr
+0.0.0.0 www.vegas-plus-site-officiel-france.fr
 0.0.0.0 vegas-plus-win.fr
 0.0.0.0 www.vegas-plus-win.fr
 0.0.0.0 vegas11.fr
@@ -727596,6 +727676,8 @@
 0.0.0.0 www.vegasplus-en-ligne.fr
 0.0.0.0 vegasplus-enligne.fr
 0.0.0.0 www.vegasplus-enligne.fr
+0.0.0.0 vegasplus-experience.fr
+0.0.0.0 www.vegasplus-experience.fr
 0.0.0.0 vegasplus-fr.fr
 0.0.0.0 www.vegasplus-fr.fr
 0.0.0.0 vegasplus-france.fr
@@ -727616,6 +727698,10 @@
 0.0.0.0 www.vegaspluscasinos.fr
 0.0.0.0 vegasplusfr.fr
 0.0.0.0 www.vegasplusfr.fr
+0.0.0.0 vegasplusseconnecterfrance.fr
+0.0.0.0 www.vegasplusseconnecterfrance.fr
+0.0.0.0 vegasplustemoignages.fr
+0.0.0.0 www.vegasplustemoignages.fr
 0.0.0.0 vegasrush.fr
 0.0.0.0 www.vegasrush.fr
 0.0.0.0 vegasslot-casino.fr
@@ -743888,8 +743974,6 @@
 0.0.0.0 www.vorwerk-tm7.de
 0.0.0.0 vorwerkhub.com
 0.0.0.0 www.vorwerkhub.com
-0.0.0.0 vorzeltede.com
-0.0.0.0 www.vorzeltede.com
 0.0.0.0 vos-abonnement.fr
 0.0.0.0 www.vos-abonnement.fr
 0.0.0.0 vos-accecompte.fr
@@ -753320,6 +753404,8 @@
 0.0.0.0 www.weaponimportant.club
 0.0.0.0 weaponproducewater.biz
 0.0.0.0 www.weaponproducewater.biz
+0.0.0.0 wearablemerch.com
+0.0.0.0 www.wearablemerch.com
 0.0.0.0 wearbreeze.de
 0.0.0.0 www.wearbreeze.de
 0.0.0.0 wearchannel.com
@@ -755998,8 +756084,6 @@
 0.0.0.0 www.weserstore.de
 0.0.0.0 wesgagadubzo.tk
 0.0.0.0 www.wesgagadubzo.tk
-0.0.0.0 weshowtech.de
-0.0.0.0 www.weshowtech.de
 0.0.0.0 wesmantcomnaporn.ga
 0.0.0.0 www.wesmantcomnaporn.ga
 0.0.0.0 wesmaywomanwoman.biz
@@ -756410,6 +756494,8 @@
 0.0.0.0 www.wex84m.bid
 0.0.0.0 wexam.xyz
 0.0.0.0 www.wexam.xyz
+0.0.0.0 wexfordadvisory-ltd.com
+0.0.0.0 www.wexfordadvisory-ltd.com
 0.0.0.0 wexhalbworllinmark.ga
 0.0.0.0 www.wexhalbworllinmark.ga
 0.0.0.0 wexl3y.cyou
@@ -758136,6 +758222,8 @@
 0.0.0.0 www.whzsedusn.xyz
 0.0.0.0 whztsapp.fr
 0.0.0.0 www.whztsapp.fr
+0.0.0.0 whzyxd.com
+0.0.0.0 www.whzyxd.com
 0.0.0.0 wi-pm.de
 0.0.0.0 www.wi-pm.de
 0.0.0.0 wi13ro.cyou
@@ -773634,8 +773722,6 @@
 0.0.0.0 www.xco9e6.cyou
 0.0.0.0 xcodecheats.xyz
 0.0.0.0 www.xcodecheats.xyz
-0.0.0.0 xcoinbroker.com
-0.0.0.0 www.xcoinbroker.com
 0.0.0.0 xcojrkjm.cyou
 0.0.0.0 www.xcojrkjm.cyou
 0.0.0.0 xcom.mobi
