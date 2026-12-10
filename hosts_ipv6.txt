@@ -62744,6 +62744,8 @@
 ::1 www.ac-marseille-aix.fr
 ::1 ac-matrinique.fr
 ::1 www.ac-matrinique.fr
+::1 ac-metz-nancy.fr
+::1 www.ac-metz-nancy.fr
 ::1 ac-monptellier.fr
 ::1 www.ac-monptellier.fr
 ::1 ac-montepellier.fr
@@ -65274,6 +65276,8 @@
 ::1 www.action-securi-client.fr
 ::1 action-sure.com
 ::1 www.action-sure.com
+::1 action24-24.fr
+::1 www.action24-24.fr
 ::1 actionalist.buzz
 ::1 www.actionalist.buzz
 ::1 actionautoauction.buzz
@@ -81012,6 +81016,8 @@
 ::1 www.amonapp.fr
 ::1 amonbe-t.fr
 ::1 www.amonbe-t.fr
+::1 amonbet-casino-fr.fr
+::1 www.amonbet-casino-fr.fr
 ::1 amonbet-casino.fr
 ::1 www.amonbet-casino.fr
 ::1 amonbet-casinos.fr
@@ -98226,6 +98232,8 @@
 ::1 www.autodiagnostik.ee
 ::1 autodisco.de
 ::1 www.autodisco.de
+::1 autodistribution-sas.fr
+::1 www.autodistribution-sas.fr
 ::1 autodoprava-mart.eu
 ::1 www.autodoprava-mart.eu
 ::1 autodrom.site
@@ -98256,8 +98264,6 @@
 ::1 www.autogiro.best
 ::1 autohaus-ferkl.de
 ::1 www.autohaus-ferkl.de
-::1 autohaus-keilhauer.de
-::1 www.autohaus-keilhauer.de
 ::1 autohaus-talk.de
 ::1 www.autohaus-talk.de
 ::1 autohaus-wustenberg.de
@@ -99068,6 +99074,8 @@
 ::1 www.avis-bourso-app.fr
 ::1 avis-contravention.fr
 ::1 www.avis-contravention.fr
+::1 avis-gratorama-fr.fr
+::1 www.avis-gratorama-fr.fr
 ::1 avis-pagejaune.fr
 ::1 www.avis-pagejaune.fr
 ::1 avis-penal.fr
@@ -99076,10 +99084,14 @@
 ::1 www.avis-penalite.fr
 ::1 avis-penalites.fr
 ::1 www.avis-penalites.fr
+::1 avis-rocky-spin.fr
+::1 www.avis-rocky-spin.fr
 ::1 avis-stationnement-telepaiement.fr
 ::1 www.avis-stationnement-telepaiement.fr
 ::1 avis-susp.fr
 ::1 www.avis-susp.fr
+::1 avis-winbeast.fr
+::1 www.avis-winbeast.fr
 ::1 avisborgosanmartino.it
 ::1 www.avisborgosanmartino.it
 ::1 avisclient-gbdh.fr
@@ -99092,6 +99104,8 @@
 ::1 www.avisdexpedition.fr
 ::1 avispenalite.fr
 ::1 www.avispenalite.fr
+::1 avisstonevegas.fr
+::1 www.avisstonevegas.fr
 ::1 avito.avito.avito.com
 ::1 www.avito.avito.avito.com
 ::1 avito.avito.www.avito.com
@@ -104208,8 +104222,6 @@
 ::1 www.bakcmarket.fr
 ::1 bakdcrp.work
 ::1 www.bakdcrp.work
-::1 bake-store.com
-::1 www.bake-store.com
 ::1 bakecaincontricaserta.online
 ::1 www.bakecaincontricaserta.online
 ::1 bakecaincontrii.com
@@ -108610,6 +108622,8 @@
 ::1 www.bdftoq.tokyo
 ::1 bdgbky.tokyo
 ::1 www.bdgbky.tokyo
+::1 bdgetsju.shop
+::1 www.bdgetsju.shop
 ::1 bdgfcuk.bar
 ::1 www.bdgfcuk.bar
 ::1 bdgjcp.com
@@ -115244,6 +115258,8 @@
 ::1 www.betsbunny.fr
 ::1 betscarab-casino.fr
 ::1 www.betscarab-casino.fr
+::1 betscarab-france.fr
+::1 www.betscarab-france.fr
 ::1 betscarab1.fr
 ::1 www.betscarab1.fr
 ::1 betscarab2.fr
@@ -118230,6 +118246,8 @@
 ::1 www.bikebabyseatde.com
 ::1 bikebitsde.com
 ::1 www.bikebitsde.com
+::1 bikeblitz.de
+::1 www.bikeblitz.de
 ::1 bikebox-salzgitter.de
 ::1 www.bikebox-salzgitter.de
 ::1 bikeboys-onlineshop.de
@@ -143366,8 +143384,6 @@
 ::1 www.camped.fr
 ::1 campementduferlo.fr
 ::1 www.campementduferlo.fr
-::1 campenwelt.com
-::1 www.campenwelt.com
 ::1 campeon-bet.fr
 ::1 www.campeon-bet.fr
 ::1 campeonbet-casino.fr
@@ -143794,6 +143810,8 @@
 ::1 www.canadagoosepaschere.fr
 ::1 canadanewsreport.com
 ::1 www.canadanewsreport.com
+::1 canadapharmacyonline.com
+::1 www.canadapharmacyonline.com
 ::1 canadapharmacypro.com
 ::1 www.canadapharmacypro.com
 ::1 canadapost.com
@@ -147498,6 +147516,10 @@
 ::1 www.casiniafrance.fr
 ::1 casiniajouer.fr
 ::1 www.casiniajouer.fr
+::1 casinio.fr
+::1 www.casinio.fr
+::1 casinio1.fr
+::1 www.casinio1.fr
 ::1 casinmegawin.fr
 ::1 www.casinmegawin.fr
 ::1 casino-007.fr
@@ -147760,6 +147782,8 @@
 ::1 www.casino-lab-fr.fr
 ::1 casino-labofficiel.fr
 ::1 www.casino-labofficiel.fr
+::1 casino-legal.fr
+::1 www.casino-legal.fr
 ::1 casino-legendplay.fr
 ::1 www.casino-legendplay.fr
 ::1 casino-legiano-fr.fr
@@ -151248,8 +151272,6 @@
 ::1 www.cbuowhi.cn
 ::1 cbur5v.tokyo
 ::1 www.cbur5v.tokyo
-::1 cbuwjilu.shop
-::1 www.cbuwjilu.shop
 ::1 cbvaiu.bar
 ::1 www.cbvaiu.bar
 ::1 cbvd0u.tokyo
@@ -166102,8 +166124,6 @@
 ::1 www.cinwindlislampcent.cf
 ::1 cinydj.tokyo
 ::1 www.cinydj.tokyo
-::1 cinzpflanzenhof.com
-::1 www.cinzpflanzenhof.com
 ::1 cio1tk.cyou
 ::1 www.cio1tk.cyou
 ::1 cio2no.cyou
@@ -173246,8 +173266,6 @@
 ::1 www.coconmitisi.ml
 ::1 coconroisandmon.ml
 ::1 www.coconroisandmon.ml
-::1 coconutmilk-shop.com
-::1 www.coconutmilk-shop.com
 ::1 cocoorusvirep.gq
 ::1 www.cocoorusvirep.gq
 ::1 cocorabnoi.tk
@@ -185194,8 +185212,6 @@
 ::1 www.coveragethroughout.com
 ::1 coverde.be
 ::1 www.coverde.be
-::1 coveredperfectlym.shop
-::1 www.coveredperfectlym.shop
 ::1 coveringbarrister.com
 ::1 www.coveringbarrister.com
 ::1 coveringevergreenstayed.com
@@ -203900,8 +203916,6 @@
 ::1 www.dekbv.cyou
 ::1 dekedwadosapa.cf
 ::1 www.dekedwadosapa.cf
-::1 dekhujoshop.com
-::1 www.dekhujoshop.com
 ::1 dekichanquibasnio.ga
 ::1 www.dekichanquibasnio.ga
 ::1 dekidsvolockgar.ga
@@ -224286,8 +224300,6 @@
 ::1 www.drmartensboots.co.at
 ::1 drmartenschaussures.fr
 ::1 www.drmartenschaussures.fr
-::1 drmartensdamen.de
-::1 www.drmartensdamen.de
 ::1 drmartensfrance.fr
 ::1 www.drmartensfrance.fr
 ::1 drmartensfrancefr.fr
@@ -224990,8 +225002,6 @@
 ::1 www.dryncorreperbe.tk
 ::1 drynintilatire.tk
 ::1 www.drynintilatire.tk
-::1 dryredwineshop.com
-::1 www.dryredwineshop.com
 ::1 dryrosewine.com
 ::1 www.dryrosewine.com
 ::1 drysinidtuanys.tk
@@ -226878,6 +226888,8 @@
 ::1 www.duospin1.fr
 ::1 duospincasino.fr
 ::1 www.duospincasino.fr
+::1 duospintestfr.fr
+::1 www.duospintestfr.fr
 ::1 duostupagmennateg.ga
 ::1 www.duostupagmennateg.ga
 ::1 duotinamilo.tk
@@ -231410,8 +231422,6 @@
 ::1 www.earthystick.com
 ::1 eartiatweakponmins.gq
 ::1 www.eartiatweakponmins.gq
-::1 eartischleuchten.com
-::1 www.eartischleuchten.com
 ::1 eartraining.biz
 ::1 www.eartraining.biz
 ::1 eartreminfiti.cf
@@ -237162,8 +237172,6 @@
 ::1 www.eiselefahrrad.de
 ::1 eisen-stengor-shop.shop
 ::1 www.eisen-stengor-shop.shop
-::1 eisenbahnzubehorde.com
-::1 www.eisenbahnzubehorde.com
 ::1 eisenwarensale-shop.com
 ::1 www.eisenwarensale-shop.com
 ::1 eishoky.de
@@ -240170,8 +240178,6 @@
 ::1 www.email-somfy.fr
 ::1 email-video.fr
 ::1 www.email-video.fr
-::1 email.bechic.club
-::1 www.email.bechic.club
 ::1 emailability2khn171d.biz
 ::1 www.emailability2khn171d.biz
 ::1 emailability2trbpc4y.biz
@@ -242824,6 +242830,8 @@
 ::1 www.enguidesulip.tk
 ::1 enguilaslina.ml
 ::1 www.enguilaslina.ml
+::1 engwe-ebike.com
+::1 www.engwe-ebike.com
 ::1 engwevelo.fr
 ::1 www.engwevelo.fr
 ::1 enhalchildcourco.tk
@@ -251372,8 +251380,6 @@
 ::1 www.essence-pas-cher.fr
 ::1 essencewidow.com
 ::1 www.essencewidow.com
-::1 essensverkaufs.com
-::1 www.essensverkaufs.com
 ::1 essentialpomegranate.com
 ::1 www.essentialpomegranate.com
 ::1 essentials-osterreich.at
@@ -262354,6 +262360,8 @@
 ::1 www.fat-boss-casino.fr
 ::1 fat-pirate-fr.fr
 ::1 www.fat-pirate-fr.fr
+::1 fat-pirate-france.fr
+::1 www.fat-pirate-france.fr
 ::1 fat-tits.top
 ::1 www.fat-tits.top
 ::1 fat65e.cyou
@@ -264752,6 +264760,8 @@
 ::1 www.felixspin1.fr
 ::1 felixspinfr.fr
 ::1 www.felixspinfr.fr
+::1 felixspininfofr.fr
+::1 www.felixspininfofr.fr
 ::1 felixspinjouer.fr
 ::1 www.felixspinjouer.fr
 ::1 felkeedirahasac.tk
@@ -266028,8 +266038,6 @@
 ::1 www.ffatric2.com
 ::1 ffatric3.com
 ::1 www.ffatric3.com
-::1 ffaxaneo.shop
-::1 www.ffaxaneo.shop
 ::1 ffbgv3a.cyou
 ::1 www.ffbgv3a.cyou
 ::1 ffbnofj.rest
@@ -281046,6 +281054,8 @@
 ::1 www.frgbbb.tokyo
 ::1 frgjxso.tokyo
 ::1 www.frgjxso.tokyo
+::1 frgoldenpandainfo.fr
+::1 www.frgoldenpandainfo.fr
 ::1 frgt5l1.cyou
 ::1 www.frgt5l1.cyou
 ::1 frhbenl.work
@@ -281480,6 +281490,8 @@
 ::1 www.frmedialive.fr
 ::1 frmedsspace.xyz
 ::1 www.frmedsspace.xyz
+::1 frmegawinbilan.fr
+::1 www.frmegawinbilan.fr
 ::1 frmeubles.xyz
 ::1 www.frmeubles.xyz
 ::1 frmfn3.cyou
@@ -283154,6 +283166,8 @@
 ::1 www.fufuzon.com
 ::1 fugefz.cyou
 ::1 www.fugefz.cyou
+::1 fuggler-france.fr
+::1 www.fuggler-france.fr
 ::1 fugglerfrance.fr
 ::1 www.fugglerfrance.fr
 ::1 fughr4p.tokyo
@@ -288676,6 +288690,10 @@
 ::1 www.gambrabawafuncber.tk
 ::1 gambraleweddce.ga
 ::1 www.gambraleweddce.ga
+::1 gambrik-casino.fr
+::1 www.gambrik-casino.fr
+::1 gambrikcasino.fr
+::1 www.gambrikcasino.fr
 ::1 gambsibkeysyn.ga
 ::1 www.gambsibkeysyn.ga
 ::1 gambsirisachand.tk
@@ -288706,6 +288724,8 @@
 ::1 www.gamduell.fr
 ::1 game-bgm.com
 ::1 www.game-bgm.com
+::1 game-parlor.com
+::1 www.game-parlor.com
 ::1 game-pool.xyz
 ::1 www.game-pool.xyz
 ::1 game-repack.site
@@ -289522,10 +289542,6 @@
 ::1 www.gardentips.pw
 ::1 gardentools.xyz
 ::1 www.gardentools.xyz
-::1 gardentoolsaleshop.com
-::1 www.gardentoolsaleshop.com
-::1 gardentoolssale.com
-::1 www.gardentoolssale.com
 ::1 gardeprowildkamera.de
 ::1 www.gardeprowildkamera.de
 ::1 garderepubliquefrancaise.fr
@@ -289812,8 +289828,6 @@
 ::1 www.garten-werkzeugshop.com
 ::1 garten66.ch
 ::1 www.garten66.ch
-::1 gartenaccessoiresshop.com
-::1 www.gartenaccessoiresshop.com
 ::1 gartenbarriere.com
 ::1 www.gartenbarriere.com
 ::1 gartenbau-blomberg.de
@@ -294248,12 +294262,8 @@
 ::1 www.geschhasoneved.tk
 ::1 geschheademanvo.ml
 ::1 www.geschheademanvo.ml
-::1 geschirrangebote.com
-::1 www.geschirrangebote.com
 ::1 geschirronyx.com
 ::1 www.geschirronyx.com
-::1 geschirrs-de.com
-::1 www.geschirrs-de.com
 ::1 geschlabpavehard.tk
 ::1 www.geschlabpavehard.tk
 ::1 geschmiracsinkga.cf
@@ -298772,6 +298782,8 @@
 ::1 www.giul6h.cyou
 ::1 giulianabufarini.it
 ::1 www.giulianabufarini.it
+::1 giuliaravelli.com
+::1 www.giuliaravelli.com
 ::1 giulli.fr
 ::1 www.giulli.fr
 ::1 giumomispcosi.ga
@@ -302822,6 +302834,10 @@
 ::1 www.goldbet-lion.fr
 ::1 goldbet-online.fr
 ::1 www.goldbet-online.fr
+::1 goldbet1.fr
+::1 www.goldbet1.fr
+::1 goldbet2.fr
+::1 www.goldbet2.fr
 ::1 goldbetcasino.fr
 ::1 www.goldbetcasino.fr
 ::1 goldbetcasinofrance.fr
@@ -305118,6 +305134,8 @@
 ::1 www.gouv-certification-air.fr
 ::1 gouv-certification.fr
 ::1 www.gouv-certification.fr
+::1 gouv-clbc.fr
+::1 www.gouv-clbc.fr
 ::1 gouv-cni.fr
 ::1 www.gouv-cni.fr
 ::1 gouv-connect.fr
@@ -307100,6 +307118,8 @@
 ::1 www.gransinoenligne.fr
 ::1 gransinofr.fr
 ::1 www.gransinofr.fr
+::1 gransinoinfo.fr
+::1 www.gransinoinfo.fr
 ::1 gransinojeux.fr
 ::1 www.gransinojeux.fr
 ::1 gransinor.fr
@@ -307176,8 +307196,6 @@
 ::1 www.grapefriends.net
 ::1 grapeshuspola.tk
 ::1 www.grapeshuspola.tk
-::1 grapewinesales.com
-::1 www.grapewinesales.com
 ::1 grapewire.com
 ::1 www.grapewire.com
 ::1 grapfectvarejabsubs.gq
@@ -311754,6 +311772,8 @@
 ::1 www.guide-prix.com
 ::1 guide-vitale.fr
 ::1 www.guide-vitale.fr
+::1 guide1winfr.fr
+::1 www.guide1winfr.fr
 ::1 guidedegse.ga
 ::1 www.guidedegse.ga
 ::1 guidedelivery.news
@@ -317082,8 +317102,6 @@
 ::1 www.haller-consulting.net
 ::1 hallglycrosdaypatem.gq
 ::1 www.hallglycrosdaypatem.gq
-::1 hallhuberfr.com
-::1 www.hallhuberfr.com
 ::1 hallktansiikayetlerigor.biz
 ::1 www.hallktansiikayetlerigor.biz
 ::1 halllistpreslemug.tk
@@ -321634,8 +321652,6 @@
 ::1 www.hasns.net
 ::1 hasnunfdisennnan.tk
 ::1 www.hasnunfdisennnan.tk
-::1 haso.co
-::1 www.haso.co
 ::1 hasosebenchleco.tk
 ::1 www.hasosebenchleco.tk
 ::1 hasourountersva.cf
@@ -326920,8 +326936,6 @@
 ::1 www.heimomolocallring.tk
 ::1 heimvoll.de
 ::1 www.heimvoll.de
-::1 heimwerkende.de
-::1 www.heimwerkende.de
 ::1 heimwerkzeugesde.com
 ::1 www.heimwerkzeugesde.com
 ::1 heimyasoisber.tk
@@ -327164,6 +327178,8 @@
 ::1 www.heizoel24.shop
 ::1 heizoel24h.de
 ::1 www.heizoel24h.de
+::1 heizoelblitz.de
+::1 www.heizoelblitz.de
 ::1 heizoelbp.de
 ::1 www.heizoelbp.de
 ::1 heizoeldeal.de
@@ -328580,8 +328596,6 @@
 ::1 www.herrbagambthalbio.ga
 ::1 herrchrisalotkyara.ga
 ::1 www.herrchrisalotkyara.ga
-::1 herren-shop.com
-::1 www.herren-shop.com
 ::1 herrenoase.de
 ::1 www.herrenoase.de
 ::1 herrestfenikab.tk
@@ -360934,8 +360948,6 @@
 ::1 www.ipunthenewhung.ml
 ::1 ipunucaresut.ga
 ::1 www.ipunucaresut.ga
-::1 ipuroangebote.com
-::1 www.ipuroangebote.com
 ::1 ipusqu.rest
 ::1 www.ipusqu.rest
 ::1 ipuwci.tokyo
@@ -421948,6 +421960,8 @@
 ::1 www.locowin-online.fr
 ::1 locowin-promo.fr
 ::1 www.locowin-promo.fr
+::1 locowin-test.fr
+::1 www.locowin-test.fr
 ::1 locowin7.fr
 ::1 www.locowin7.fr
 ::1 locowincasino-fr.fr
@@ -427324,6 +427338,8 @@
 ::1 www.lucky8-app.fr
 ::1 lucky8-bonus.fr
 ::1 www.lucky8-bonus.fr
+::1 lucky8-casino-fr.fr
+::1 www.lucky8-casino-fr.fr
 ::1 lucky8-casino-france.fr
 ::1 www.lucky8-casino-france.fr
 ::1 lucky8-casino.fr
@@ -427436,6 +427452,8 @@
 ::1 www.lucky8x.fr
 ::1 luckybai.com
 ::1 www.luckybai.com
+::1 luckyblock-avis.fr
+::1 www.luckyblock-avis.fr
 ::1 luckyblock-casino.fr
 ::1 www.luckyblock-casino.fr
 ::1 luckyblock-fr.fr
@@ -436016,8 +436034,6 @@
 ::1 www.makisderoli.cf
 ::1 makisushi.net
 ::1 www.makisushi.net
-::1 makitabillig.de
-::1 www.makitabillig.de
 ::1 makler-schiermeyer.de
 ::1 www.makler-schiermeyer.de
 ::1 makler.pro
@@ -438092,6 +438108,8 @@
 ::1 www.maranpo.gq
 ::1 maranteck.ro
 ::1 www.maranteck.ro
+::1 marantoutlet.fr
+::1 www.marantoutlet.fr
 ::1 marareworselcsa.cf
 ::1 www.marareworselcsa.cf
 ::1 mararysevi.ga
@@ -438648,8 +438666,6 @@
 ::1 www.markeat.net
 ::1 markenboss.de
 ::1 www.markenboss.de
-::1 markenkofferde.com
-::1 www.markenkofferde.com
 ::1 market-cost.cam
 ::1 www.market-cost.cam
 ::1 market-csgo.ru
@@ -477028,6 +477044,8 @@
 ::1 www.nervesoundconorth.cf
 ::1 nervipana.ga
 ::1 www.nervipana.ga
+::1 nervitorin.com
+::1 www.nervitorin.com
 ::1 nerwinor.cf
 ::1 www.nerwinor.cf
 ::1 nerybelfaste.xyz
@@ -484732,6 +484750,8 @@
 ::1 www.nine-casino2.fr
 ::1 nine-casinofr.fr
 ::1 www.nine-casinofr.fr
+::1 nine-casinofrance.fr
+::1 www.nine-casinofrance.fr
 ::1 nine-casinoonline.fr
 ::1 www.nine-casinoonline.fr
 ::1 nine-casinos-fr.fr
@@ -488458,8 +488478,6 @@
 ::1 www.nolachecont.tk
 ::1 nolanhall.me
 ::1 www.nolanhall.me
-::1 nolanmoto.com
-::1 www.nolanmoto.com
 ::1 nolateserphomo.ga
 ::1 www.nolateserphomo.ga
 ::1 nolawrexito.gq
@@ -505302,6 +505320,8 @@
 ::1 www.onlyspins-france.fr
 ::1 onlyspins-officiel.fr
 ::1 www.onlyspins-officiel.fr
+::1 onlyspins.fr
+::1 www.onlyspins.fr
 ::1 onlyspins1.fr
 ::1 www.onlyspins1.fr
 ::1 onlyspins2.fr
@@ -505318,6 +505338,8 @@
 ::1 www.onlyspinss-france.fr
 ::1 onlyspinss.fr
 ::1 www.onlyspinss.fr
+::1 onlyspinstop.fr
+::1 www.onlyspinstop.fr
 ::1 onlyspinz.fr
 ::1 www.onlyspinz.fr
 ::1 onlythebestshop.com
@@ -509580,8 +509602,6 @@
 ::1 www.orvomikacomic.gq
 ::1 orvoralumorxa.cf
 ::1 www.orvoralumorxa.cf
-::1 orvqtjrx.shop
-::1 www.orvqtjrx.shop
 ::1 orvvoy.tokyo
 ::1 www.orvvoy.tokyo
 ::1 orwarsilekoxys.tk
@@ -509792,6 +509812,8 @@
 ::1 www.oscarspin-france.fr
 ::1 oscarspin-login.fr
 ::1 www.oscarspin-login.fr
+::1 oscarspin-top.fr
+::1 www.oscarspin-top.fr
 ::1 oscarspincasino.fr
 ::1 www.oscarspincasino.fr
 ::1 oscarspincasinos.fr
@@ -519970,6 +519992,8 @@
 ::1 www.paragoosefrance.fr
 ::1 paragooseofficial.fr
 ::1 www.paragooseofficial.fr
+::1 paragooseofficials.fr
+::1 www.paragooseofficials.fr
 ::1 paragooseofficiel.fr
 ::1 www.paragooseofficiel.fr
 ::1 paragraph.xyz
@@ -529136,8 +529160,6 @@
 ::1 www.pfahvq.tokyo
 ::1 pfanepanextec.tk
 ::1 www.pfanepanextec.tk
-::1 pfannen-onshop.com
-::1 www.pfannen-onshop.com
 ::1 pfannenblech.eu
 ::1 www.pfannenblech.eu
 ::1 pfayzt.bar
@@ -555472,8 +555494,6 @@
 ::1 www.pumpderleviczo.tk
 ::1 pumpenprofi365.com
 ::1 www.pumpenprofi365.com
-::1 pumpeprada.com
-::1 www.pumpeprada.com
 ::1 pumpgatilahaldesq.tk
 ::1 www.pumpgatilahaldesq.tk
 ::1 pumpkins.care
@@ -556564,8 +556584,6 @@
 ::1 www.pvevab.bar
 ::1 pvew06.shop
 ::1 www.pvew06.shop
-::1 pvfhkxuj.shop
-::1 www.pvfhkxuj.shop
 ::1 pvfogx.tokyo
 ::1 www.pvfogx.tokyo
 ::1 pvfp29g.tokyo
@@ -560414,8 +560432,6 @@
 ::1 www.qdsoej.bar
 ::1 qdteny.bar
 ::1 www.qdteny.bar
-::1 qdtladeb.shop
-::1 www.qdtladeb.shop
 ::1 qdtotli.bar
 ::1 www.qdtotli.bar
 ::1 qdtowel.com
@@ -590446,8 +590462,6 @@
 ::1 www.rilixaweaforsi.gq
 ::1 rilizetire.gq
 ::1 www.rilizetire.gq
-::1 rilladesjab.com
-::1 www.rilladesjab.com
 ::1 rillehyddacont.ga
 ::1 www.rillehyddacont.ga
 ::1 rillgesubwingri.cf
@@ -593782,6 +593796,8 @@
 ::1 www.rnbdoq.rest
 ::1 rnbk2cm.cyou
 ::1 www.rnbk2cm.cyou
+::1 rncdonalds.fr
+::1 www.rncdonalds.fr
 ::1 rncjhhs.work
 ::1 www.rncjhhs.work
 ::1 rncvjj.rest
@@ -618058,6 +618074,8 @@
 ::1 www.servcenligne.fr
 ::1 servcivsantevitale.fr
 ::1 www.servcivsantevitale.fr
+::1 servclientdarty.fr
+::1 www.servclientdarty.fr
 ::1 servconfig.xyz
 ::1 www.servconfig.xyz
 ::1 serve-passbnsecu.fr
@@ -636652,6 +636670,8 @@
 ::1 www.solivagant-rpg.com
 ::1 solivilemont.ml
 ::1 www.solivilemont.ml
+::1 solixal.com
+::1 www.solixal.com
 ::1 solkem.rest
 ::1 www.solkem.rest
 ::1 solksrz.bar
@@ -642318,8 +642338,6 @@
 ::1 www.sportadvice-th.decathlon.co.th
 ::1 sportadvice-zh.decathlon.com.hk
 ::1 www.sportadvice-zh.decathlon.com.hk
-::1 sportandoutdoorstore.com
-::1 www.sportandoutdoorstore.com
 ::1 sportanwaelte.de
 ::1 www.sportanwaelte.de
 ::1 sportapothekeonline.com
@@ -642338,8 +642356,6 @@
 ::1 www.sportazacasinofrance.fr
 ::1 sportazacasinos.fr
 ::1 www.sportazacasinos.fr
-::1 sportbagsshop.com
-::1 www.sportbagsshop.com
 ::1 sportbet-casino.fr
 ::1 www.sportbet-casino.fr
 ::1 sportbetcasino.fr
@@ -650078,8 +650094,6 @@
 ::1 www.strokeqw.xyz
 ::1 stromae.xyz
 ::1 www.stromae.xyz
-::1 stromerzeugerde.com
-::1 www.stromerzeugerde.com
 ::1 stromlieferantenwechseln.de
 ::1 www.stromlieferantenwechseln.de
 ::1 stromraum-studio.de
@@ -659272,8 +659286,6 @@
 ::1 www.syntempcahymig.cf
 ::1 synthads.com
 ::1 www.synthads.com
-::1 synthalora-ai.fr
-::1 www.synthalora-ai.fr
 ::1 synthesia.io
 ::1 www.synthesia.io
 ::1 synthesia.io
@@ -670824,8 +670836,6 @@
 ::1 www.teltoweginpy.cf
 ::1 teltrinecfi.ga
 ::1 www.teltrinecfi.ga
-::1 telttamyyda.com
-::1 www.telttamyyda.com
 ::1 teltuchihoutason.tk
 ::1 www.teltuchihoutason.tk
 ::1 teltudiflirazz.tk
@@ -690934,8 +690944,6 @@
 ::1 www.tonickportatabsynch.ga
 ::1 tonies-de.com
 ::1 www.tonies-de.com
-::1 toniesrabattde.com
-::1 www.toniesrabattde.com
 ::1 toniesshop-de.com
 ::1 www.toniesshop-de.com
 ::1 toniesspielzeug.com
@@ -693430,8 +693438,6 @@
 ::1 www.toxtyt.bar
 ::1 toxzti.tokyo
 ::1 www.toxzti.tokyo
-::1 toy-boxsales.com
-::1 www.toy-boxsales.com
 ::1 toybonlikonf.ga
 ::1 www.toybonlikonf.ga
 ::1 toycacolsule.tk
@@ -695776,8 +695782,6 @@
 ::1 www.trangasibbsarsigar.tk
 ::1 trangemobuby.ga
 ::1 www.trangemobuby.ga
-::1 trangianverkaufe.com
-::1 www.trangianverkaufe.com
 ::1 trangnhadat24h.xyz
 ::1 www.trangnhadat24h.xyz
 ::1 tranhaclapeame.tk
@@ -697708,8 +697712,6 @@
 ::1 www.trendhardcorewap.agency
 ::1 trendhouse-saratov.ru
 ::1 www.trendhouse-saratov.ru
-::1 trendigetasche.com
-::1 www.trendigetasche.com
 ::1 trending-celeb-news.com
 ::1 www.trending-celeb-news.com
 ::1 trendingconsumernews.com
@@ -714054,6 +714056,8 @@
 ::1 www.unionharmoniemutuelle.fr
 ::1 unionjackpots.fr
 ::1 www.unionjackpots.fr
+::1 unionpompier13.fr
+::1 www.unionpompier13.fr
 ::1 unipapemtranup.tk
 ::1 www.unipapemtranup.tk
 ::1 unipbusoundcharci.ml
@@ -727944,6 +727948,8 @@
 ::1 www.vejabelgium.com
 ::1 vejabordeaux.fr
 ::1 www.vejabordeaux.fr
+::1 vejabrasil.net
+::1 www.vejabrasil.net
 ::1 vejachaussures-france.fr
 ::1 www.vejachaussures-france.fr
 ::1 vejachaussures.fr
@@ -728138,8 +728144,6 @@
 ::1 www.veloxapk.store
 ::1 veloxstoreofficial.com
 ::1 www.veloxstoreofficial.com
-::1 velozenit.com
-::1 www.velozenit.com
 ::1 velpdepsimplenconsde.tk
 ::1 www.velpdepsimplenconsde.tk
 ::1 velpenob.my.id
@@ -751400,6 +751404,8 @@
 ::1 www.watchcartoon.xyz
 ::1 watchchrono.fr
 ::1 www.watchchrono.fr
+::1 watchclock.de
+::1 www.watchclock.de
 ::1 watchcod-ca.shop
 ::1 www.watchcod-ca.shop
 ::1 watchcod-hr.shop
@@ -766872,8 +766878,6 @@
 ::1 www.wpsmart.info
 ::1 wpsoffice.fr
 ::1 www.wpsoffice.fr
-::1 wptbrkdn.shop
-::1 www.wptbrkdn.shop
 ::1 wptipmy.tokyo
 ::1 www.wptipmy.tokyo
 ::1 wpu8pj.cyou
@@ -775606,8 +775610,6 @@
 ::1 www.xilmtii.tokyo
 ::1 xilrha.tokyo
 ::1 www.xilrha.tokyo
-::1 xilszuws.shop
-::1 www.xilszuws.shop
 ::1 xiltmfj.bar
 ::1 www.xiltmfj.bar
 ::1 xilxichudi.cf
@@ -790556,8 +790558,6 @@
 ::1 www.yjc5hy.tokyo
 ::1 yjcizn.tokyo
 ::1 www.yjcizn.tokyo
-::1 yjcwmxhh.shop
-::1 www.yjcwmxhh.shop
 ::1 yjcwpj.rest
 ::1 www.yjcwpj.rest
 ::1 yjdmhq.bar
