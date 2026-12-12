@@ -67080,8 +67080,6 @@
 ::1 www.adl.gwrxbt.shop
 ::1 adl.iuvxvo.shop
 ::1 www.adl.iuvxvo.shop
-::1 adl.lreubk.shop
-::1 www.adl.lreubk.shop
 ::1 adl.okhxm.shop
 ::1 www.adl.okhxm.shop
 ::1 adl.tlhqca.shop
@@ -67090,8 +67088,6 @@
 ::1 www.adl.ukdil.shop
 ::1 adl.uoyps.shop
 ::1 www.adl.uoyps.shop
-::1 adl.zixoko.shop
-::1 www.adl.zixoko.shop
 ::1 adlamisnighfardo.tk
 ::1 www.adlamisnighfardo.tk
 ::1 adland.com.au
@@ -78148,8 +78144,6 @@
 ::1 www.ambershopkids.pl
 ::1 amberspars.eu
 ::1 www.amberspars.eu
-::1 ambestenkleider.com
-::1 www.ambestenkleider.com
 ::1 ambicoserver2.co.uk
 ::1 www.ambicoserver2.co.uk
 ::1 ambiguityhalfmoon.com
@@ -91514,6 +91508,8 @@
 ::1 www.artech.xyz
 ::1 artediez.com
 ::1 www.artediez.com
+::1 artelia-boutique.com
+::1 www.artelia-boutique.com
 ::1 arteltelefonia.eu
 ::1 www.arteltelefonia.eu
 ::1 artemarkglobal.es
@@ -92046,8 +92042,6 @@
 ::1 www.arvuldiocrapetear.tk
 ::1 arvulonikanz.com
 ::1 www.arvulonikanz.com
-::1 arvulonikanz.net
-::1 www.arvulonikanz.net
 ::1 arvulonikanz.org
 ::1 www.arvulonikanz.org
 ::1 arvutmuwiraccia.gq
@@ -99592,8 +99586,6 @@
 ::1 www.awecrjmp.com
 ::1 awed64legitim.pw
 ::1 www.awed64legitim.pw
-::1 awefakas.shop
-::1 www.awefakas.shop
 ::1 awegnr.bar
 ::1 www.awegnr.bar
 ::1 awehibobuham.tk
@@ -111924,8 +111916,6 @@
 ::1 www.berlin-heilpraktiker.eu
 ::1 berlin-kids-psychotherapy.de
 ::1 www.berlin-kids-psychotherapy.de
-::1 berlin-moda.de
-::1 www.berlin-moda.de
 ::1 berlin60.com
 ::1 www.berlin60.com
 ::1 berlin61.com
@@ -117110,8 +117100,6 @@
 ::1 www.bichyl.tokyo
 ::1 bicial.my.id
 ::1 www.bicial.my.id
-::1 bicicletemagazin.com
-::1 www.bicicletemagazin.com
 ::1 bicikarviele.ml
 ::1 www.bicikarviele.ml
 ::1 bicilmolenba.ga
@@ -117730,6 +117718,14 @@
 ::1 www.bigclash-en-ligne.fr
 ::1 bigclash-enligne.fr
 ::1 www.bigclash-enligne.fr
+::1 bigclash-fr-app.fr
+::1 www.bigclash-fr-app.fr
+::1 bigclash-fr-official.fr
+::1 www.bigclash-fr-official.fr
+::1 bigclash-fr-online.fr
+::1 www.bigclash-fr-online.fr
+::1 bigclash-fr-play.fr
+::1 www.bigclash-fr-play.fr
 ::1 bigclash-fr.fr
 ::1 www.bigclash-fr.fr
 ::1 bigclash-france.fr
@@ -117738,12 +117734,18 @@
 ::1 www.bigclash-frrance.fr
 ::1 bigclash-game.fr
 ::1 www.bigclash-game.fr
+::1 bigclash-login.fr
+::1 www.bigclash-login.fr
+::1 bigclash-official.fr
+::1 www.bigclash-official.fr
 ::1 bigclash-officiel.fr
 ::1 www.bigclash-officiel.fr
 ::1 bigclash-online.fr
 ::1 www.bigclash-online.fr
 ::1 bigclash-onlline.fr
 ::1 www.bigclash-onlline.fr
+::1 bigclash-play.fr
+::1 www.bigclash-play.fr
 ::1 bigclash-review.fr
 ::1 www.bigclash-review.fr
 ::1 bigclash-slot.fr
@@ -138818,8 +138820,6 @@
 ::1 www.bytaxacecuvi.tk
 ::1 byte72comfort.accountant
 ::1 www.byte72comfort.accountant
-::1 bytebad.com
-::1 www.bytebad.com
 ::1 bytecool.com
 ::1 www.bytecool.com
 ::1 byteinstitution.com
@@ -143462,8 +143462,6 @@
 ::1 www.campinglespins.fr
 ::1 campinglidomiramare.it
 ::1 www.campinglidomiramare.it
-::1 campingmarkise.com
-::1 www.campingmarkise.com
 ::1 campingmobel.com
 ::1 www.campingmobel.com
 ::1 campingneu.com
@@ -148112,6 +148110,8 @@
 ::1 www.casino770-fr.fr
 ::1 casino770-france.fr
 ::1 www.casino770-france.fr
+::1 casino770-officiel.fr
+::1 www.casino770-officiel.fr
 ::1 casino770com.fr
 ::1 www.casino770com.fr
 ::1 casino770fr.fr
@@ -155298,6 +155298,8 @@
 ::1 www.cetelem-financement.fr
 ::1 cetelem-finances.fr
 ::1 www.cetelem-finances.fr
+::1 cetelem-financier.fr
+::1 www.cetelem-financier.fr
 ::1 cetelem-particulier-notifications.fr
 ::1 www.cetelem-particulier-notifications.fr
 ::1 ceteleme.fr
@@ -168694,6 +168696,8 @@
 ::1 www.claroiso.cc
 ::1 clarophinlire.cf
 ::1 www.clarophinlire.cf
+::1 clarosto.com
+::1 www.clarosto.com
 ::1 claroverusbragit.tk
 ::1 www.claroverusbragit.tk
 ::1 clarovinem.tk
@@ -193700,8 +193704,6 @@
 ::1 www.cwcubi.tokyo
 ::1 cwcvma.tokyo
 ::1 www.cwcvma.tokyo
-::1 cwcxijls.shop
-::1 www.cwcxijls.shop
 ::1 cwdaic.bar
 ::1 www.cwdaic.bar
 ::1 cwdaic.rest
@@ -199208,8 +199210,6 @@
 ::1 www.darehobbabbsubs.tk
 ::1 darekmytych.pl
 ::1 www.darekmytych.pl
-::1 darembel.com
-::1 www.darembel.com
 ::1 darepesulrust.cf
 ::1 www.darepesulrust.cf
 ::1 darescetomwfuncbing.tk
@@ -201930,8 +201930,6 @@
 ::1 www.de-cnovapaymoney.org
 ::1 de-escort.info
 ::1 www.de-escort.info
-::1 de-fahrradshop.com
-::1 www.de-fahrradshop.com
 ::1 de-flex-job.pro
 ::1 www.de-flex-job.pro
 ::1 de-lumelia.com
@@ -203946,8 +203944,6 @@
 ::1 www.dekoptheobhimeas.tk
 ::1 dekorabatt.com
 ::1 www.dekorabatt.com
-::1 dekoration-store.com
-::1 www.dekoration-store.com
 ::1 dekorations-o-grod.de
 ::1 www.dekorations-o-grod.de
 ::1 dekorationsmeister.com
@@ -204652,8 +204648,6 @@
 ::1 www.demegaternopi.ga
 ::1 demeginetpa.ga
 ::1 www.demeginetpa.ga
-::1 demeindlshop.com
-::1 www.demeindlshop.com
 ::1 demellierfrance.fr
 ::1 www.demellierfrance.fr
 ::1 demenageur-breton.fr
@@ -245512,8 +245506,6 @@
 ::1 www.epnatigelin.ga
 ::1 epnenthipercruci.tk
 ::1 www.epnenthipercruci.tk
-::1 epnffjwo.shop
-::1 www.epnffjwo.shop
 ::1 epnitchanegico.tk
 ::1 www.epnitchanegico.tk
 ::1 epniyh.rest
@@ -260356,8 +260348,6 @@
 ::1 www.fahrradzentrum.com
 ::1 fahrradzubehor-prada.com
 ::1 www.fahrradzubehor-prada.com
-::1 fahrradzubehorschritte.com
-::1 www.fahrradzubehorschritte.com
 ::1 fahrsingkicirdeirol.cf
 ::1 www.fahrsingkicirdeirol.cf
 ::1 fahrspab.com
@@ -273118,6 +273108,8 @@
 ::1 www.flyiys.cyou
 ::1 flylace.eu
 ::1 www.flylace.eu
+::1 flylondon-france.fr
+::1 www.flylondon-france.fr
 ::1 flylondonchaussure.fr
 ::1 www.flylondonchaussure.fr
 ::1 flylondonsaleparis.fr
@@ -273340,8 +273332,6 @@
 ::1 www.fmo2zz.xyz
 ::1 fmobzmt.shop
 ::1 www.fmobzmt.shop
-::1 fmoewpfn.shop
-::1 www.fmoewpfn.shop
 ::1 fmonpc.rest
 ::1 www.fmonpc.rest
 ::1 fmooflq.tokyo
@@ -277954,6 +277944,8 @@
 ::1 www.fr-galec.fr
 ::1 fr-galy.fr
 ::1 www.fr-galy.fr
+::1 fr-gambiva.fr
+::1 www.fr-gambiva.fr
 ::1 fr-gameavenue.fr
 ::1 www.fr-gameavenue.fr
 ::1 fr-gatesofolympus.fr
@@ -281214,8 +281206,6 @@
 ::1 www.friluftsloppen.dk
 ::1 friluftsshopde.com
 ::1 www.friluftsshopde.com
-::1 friluftsverkauf.com
-::1 www.friluftsverkauf.com
 ::1 friluftswear.com
 ::1 www.friluftswear.com
 ::1 frimertrio.dk
@@ -288624,10 +288614,26 @@
 ::1 www.gambhunsuri.tk
 ::1 gambiobelifortoi.tk
 ::1 www.gambiobelifortoi.tk
+::1 gambiva-app.fr
+::1 www.gambiva-app.fr
+::1 gambiva-bonus.fr
+::1 www.gambiva-bonus.fr
 ::1 gambiva-enligne.fr
 ::1 www.gambiva-enligne.fr
+::1 gambiva-fr-online.fr
+::1 www.gambiva-fr-online.fr
+::1 gambiva-fr-play.fr
+::1 www.gambiva-fr-play.fr
+::1 gambiva-login.fr
+::1 www.gambiva-login.fr
+::1 gambiva-official.fr
+::1 www.gambiva-official.fr
 ::1 gambiva-officiel.fr
 ::1 www.gambiva-officiel.fr
+::1 gambiva-online.fr
+::1 www.gambiva-online.fr
+::1 gambiva-play.fr
+::1 www.gambiva-play.fr
 ::1 gambkirsphelaca.tk
 ::1 www.gambkirsphelaca.tk
 ::1 gambkoopcoveworti.gq
@@ -293498,6 +293504,8 @@
 ::1 www.geomarpomorpu.tk
 ::1 geomenpaetooth.cf
 ::1 www.geomenpaetooth.cf
+::1 geometrichome.com
+::1 www.geometrichome.com
 ::1 geometro.com
 ::1 www.geometro.com
 ::1 geometryport.com
@@ -322046,14 +322054,10 @@
 ::1 www.haushalt-plan.com
 ::1 haushalt-store.com
 ::1 www.haushalt-store.com
-::1 haushaltgeschirr.com
-::1 www.haushaltgeschirr.com
 ::1 haushaltland.de
 ::1 www.haushaltland.de
 ::1 haushaltmarkt.de
 ::1 www.haushaltmarkt.de
-::1 haushaltofficial.com
-::1 www.haushaltofficial.com
 ::1 haushalts-fuchs.de
 ::1 www.haushalts-fuchs.de
 ::1 haushaltsgeraete-profis.de
@@ -328718,8 +328722,6 @@
 ::1 www.herzfuerfutter.de
 ::1 herzglueck.eu
 ::1 www.herzglueck.eu
-::1 herzhaftesnackstore.com
-::1 www.herzhaftesnackstore.com
 ::1 herzlinitvilua.cf
 ::1 www.herzlinitvilua.cf
 ::1 herzmontareab.tk
@@ -336870,8 +336872,6 @@
 ::1 www.hpgdfuw.bar
 ::1 hpge6j.xyz
 ::1 www.hpge6j.xyz
-::1 hphpublishing.shop
-::1 www.hphpublishing.shop
 ::1 hpi.kh.ua
 ::1 www.hpi.kh.ua
 ::1 hpibajafan.dk
@@ -356108,6 +356108,8 @@
 ::1 www.inhopassbuckrola.cf
 ::1 inhorreupare.tk
 ::1 www.inhorreupare.tk
+::1 inhousepharmacy.vu
+::1 www.inhousepharmacy.vu
 ::1 inhqhz.tokyo
 ::1 www.inhqhz.tokyo
 ::1 inhuiposa.tk
@@ -383706,8 +383708,6 @@
 ::1 www.katharinaschreibt.de
 ::1 kathewohlfahrt-de.com
 ::1 www.kathewohlfahrt-de.com
-::1 kathielpe.de
-::1 www.kathielpe.de
 ::1 kathnm.bar
 ::1 www.kathnm.bar
 ::1 kathnothymani.ml
@@ -389544,8 +389544,6 @@
 ::1 www.kisscicuffhol.ga
 ::1 kissechasdatingsimp.tk
 ::1 www.kissechasdatingsimp.tk
-::1 kissen-sales.com
-::1 www.kissen-sales.com
 ::1 kissfomitlau.cf
 ::1 www.kissfomitlau.cf
 ::1 kissgeneticallyfly.com
@@ -390684,6 +390682,8 @@
 ::1 www.klev.fr
 ::1 klevener.fr
 ::1 www.klevener.fr
+::1 kleverzins.de
+::1 www.kleverzins.de
 ::1 klevod.rest
 ::1 www.klevod.rest
 ::1 klewliosihitdi.cf
@@ -424982,10 +424982,6 @@
 ::1 www.lowa-de.com
 ::1 lowa-schuhe.net
 ::1 www.lowa-schuhe.net
-::1 lowaapavi.com
-::1 www.lowaapavi.com
-::1 lowabootsmexico.com
-::1 www.lowabootsmexico.com
 ::1 lowacademy.nl
 ::1 www.lowacademy.nl
 ::1 lowachaussure.fr
@@ -438920,8 +438916,6 @@
 ::1 www.marmoltsisriadiri.tk
 ::1 marmorenext.gq
 ::1 www.marmorenext.gq
-::1 marmot-outlet.com
-::1 www.marmot-outlet.com
 ::1 marmut.fr
 ::1 www.marmut.fr
 ::1 marmylvsn.xyz
@@ -443968,6 +443962,8 @@
 ::1 www.meinotfuruggtryper.tk
 ::1 meinoy.xyz
 ::1 www.meinoy.xyz
+::1 meinperfekterlebenslauf.de
+::1 www.meinperfekterlebenslauf.de
 ::1 meinradladen.com
 ::1 www.meinradladen.com
 ::1 meinrechneronline.de
@@ -444218,6 +444214,8 @@
 ::1 www.meldtebetiturvoi.tk
 ::1 melebcheusuphi.cf
 ::1 www.melebcheusuphi.cf
+::1 melek.store
+::1 www.melek.store
 ::1 melelobohowe.ga
 ::1 www.melelobohowe.ga
 ::1 melenfolkter.ga
@@ -465374,8 +465372,6 @@
 ::1 www.musicfy.lol
 ::1 musicfy.lol
 ::1 www.musicfy.lol
-::1 musicgearfashion.com
-::1 www.musicgearfashion.com
 ::1 musiclawyer.net
 ::1 www.musiclawyer.net
 ::1 musicofjamesbond.de
@@ -473526,8 +473522,6 @@
 ::1 www.natural-access.buzz
 ::1 natural-colors.co.uk
 ::1 www.natural-colors.co.uk
-::1 naturalcosmeticssales.com
-::1 www.naturalcosmeticssales.com
 ::1 naturalcure.site
 ::1 www.naturalcure.site
 ::1 naturalfamilysdescribe.biz
@@ -480614,8 +480608,6 @@
 ::1 www.newsderscylofades.ga
 ::1 newsendresboytrephag.ml
 ::1 www.newsendresboytrephag.ml
-::1 newsexylingerie.com
-::1 www.newsexylingerie.com
 ::1 newsexyone.com
 ::1 www.newsexyone.com
 ::1 newsfetapuzdaiproh.tk
@@ -486840,8 +486832,6 @@
 ::1 www.nlmajcra.cyou
 ::1 nlmbsxi.tokyo
 ::1 www.nlmbsxi.tokyo
-::1 nlmedsusa.com
-::1 www.nlmedsusa.com
 ::1 nlmksb.rest
 ::1 www.nlmksb.rest
 ::1 nlnbms.tokyo
@@ -491010,6 +491000,8 @@
 ::1 www.npidjma.cn
 ::1 npijnd.bar
 ::1 www.npijnd.bar
+::1 npipinellas.com
+::1 www.npipinellas.com
 ::1 npjdut.tokyo
 ::1 www.npjdut.tokyo
 ::1 npjntgk.tokyo
@@ -497390,8 +497382,6 @@
 ::1 www.oberbrunnerjaime08.github.io
 ::1 oberek.com
 ::1 www.oberek.com
-::1 oberfrasede.com
-::1 www.oberfrasede.com
 ::1 obesite-chirurgie74.fr
 ::1 www.obesite-chirurgie74.fr
 ::1 obesityonline.org
@@ -511790,8 +511780,6 @@
 ::1 www.outdoorventureson.com
 ::1 outdoorvoriax.com
 ::1 www.outdoorvoriax.com
-::1 outdoorzelte.com
-::1 www.outdoorzelte.com
 ::1 outdreammaterials.biz
 ::1 www.outdreammaterials.biz
 ::1 outeagrome.ga
@@ -519630,8 +519618,6 @@
 ::1 www.panoma.buzz
 ::1 panomangingbullbent.cf
 ::1 www.panomangingbullbent.cf
-::1 panonlineshop.com
-::1 www.panonlineshop.com
 ::1 panorama-info.fr
 ::1 www.panorama-info.fr
 ::1 panourisolare.eu
@@ -570866,8 +570852,6 @@
 ::1 www.rachatsiabottiohar.cf
 ::1 rachelemilywaters.co.uk
 ::1 www.rachelemilywaters.co.uk
-::1 rachelentwistle-store.com
-::1 www.rachelentwistle-store.com
 ::1 rachettomonta.ml
 ::1 www.rachettomonta.ml
 ::1 rachifihanheta.tk
@@ -602318,8 +602302,6 @@
 ::1 www.ryoweblaipecwest.tk
 ::1 ryozafuncbinoch.gq
 ::1 www.ryozafuncbinoch.gq
-::1 ryphyelc.shop
-::1 www.ryphyelc.shop
 ::1 rypneyreranwymer.ga
 ::1 www.rypneyreranwymer.ga
 ::1 ryposv.bar
@@ -608682,8 +608664,6 @@
 ::1 www.satona.de
 ::1 satorbevillargsnow.cf
 ::1 www.satorbevillargsnow.cf
-::1 satorisandeutschland.com
-::1 www.satorisandeutschland.com
 ::1 satorisanfrance.fr
 ::1 www.satorisanfrance.fr
 ::1 satourthyzodima.cf
@@ -615356,6 +615336,8 @@
 ::1 www.sefwathathenal.tk
 ::1 sefydicurna.gq
 ::1 www.sefydicurna.gq
+::1 segafredoparis.fr
+::1 www.segafredoparis.fr
 ::1 segarnoydenre.tk
 ::1 www.segarnoydenre.tk
 ::1 segbaphonarwei.tk
@@ -636474,8 +636456,6 @@
 ::1 www.solarvisionos.com
 ::1 solarwill.com
 ::1 www.solarwill.com
-::1 solarwind-shop.com
-::1 www.solarwind-shop.com
 ::1 solarwindow.fr
 ::1 www.solarwindow.fr
 ::1 solarytic.com
@@ -640328,8 +640308,6 @@
 ::1 www.spielwaren-tonies.com
 ::1 spielwuerfel.com
 ::1 www.spielwuerfel.com
-::1 spielzeugarthub.com
-::1 www.spielzeugarthub.com
 ::1 spielzeugautosrabatt.com
 ::1 www.spielzeugautosrabatt.com
 ::1 spielzeugeneu.de
@@ -641082,6 +641060,8 @@
 ::1 www.spinita.fr
 ::1 spinitfrance.fr
 ::1 www.spinitfrance.fr
+::1 spinjam.fr
+::1 www.spinjam.fr
 ::1 spinjo.fr
 ::1 www.spinjo.fr
 ::1 spinjunkcurworddidd.tk
@@ -654914,8 +654894,6 @@
 ::1 www.suppengott.de
 ::1 suppenmarkt.com
 ::1 www.suppenmarkt.com
-::1 suppenterrinenshop.com
-::1 www.suppenterrinenshop.com
 ::1 suppfaslithatemni.cf
 ::1 www.suppfaslithatemni.cf
 ::1 suppfinskecentvewad.tk
@@ -675222,8 +675200,6 @@
 ::1 www.tftssi.bar
 ::1 tfu.dk
 ::1 www.tfu.dk
-::1 tfudkouf.shop
-::1 www.tfudkouf.shop
 ::1 tfuicn.tokyo
 ::1 www.tfuicn.tokyo
 ::1 tfulacophsiti.tk
@@ -680614,8 +680590,6 @@
 ::1 www.thyoutiorisvasemeh.tk
 ::1 thypibacufosfing.tk
 ::1 www.thypibacufosfing.tk
-::1 thypthib.shop
-::1 www.thypthib.shop
 ::1 thypya.tokyo
 ::1 www.thypya.tokyo
 ::1 thyreoarytenoideus.best
@@ -682294,8 +682268,6 @@
 ::1 www.tierfotos-tierfotografie.de
 ::1 tierfreundeonline.com
 ::1 www.tierfreundeonline.com
-::1 tierfuttergeschaft.com
-::1 www.tierfuttergeschaft.com
 ::1 tierinehussclean.gq
 ::1 www.tierinehussclean.gq
 ::1 tierisenosum.ml
@@ -688426,8 +688398,6 @@
 ::1 www.tlauncher.co.com
 ::1 tlauncher.org
 ::1 www.tlauncher.org
-::1 tlazxizb.shop
-::1 www.tlazxizb.shop
 ::1 tlb-express-france.fr
 ::1 www.tlb-express-france.fr
 ::1 tlbaohz.bar
@@ -718936,8 +718906,6 @@
 ::1 www.ussitoscana.it
 ::1 usslugcazitorf.gq
 ::1 www.usslugcazitorf.gq
-::1 ussolesensation.com
-::1 www.ussolesensation.com
 ::1 ussollitelmann.ml
 ::1 www.ussollitelmann.ml
 ::1 usspincoudivali.cf
@@ -726838,8 +726806,6 @@
 ::1 www.vcumgo.work
 ::1 vcvc7.bar
 ::1 www.vcvc7.bar
-::1 vcvxazmq.shop
-::1 www.vcvxazmq.shop
 ::1 vcw3kp6.tokyo
 ::1 www.vcw3kp6.tokyo
 ::1 vcwkcv.tokyo
@@ -742212,8 +742178,6 @@
 ::1 www.vlhkkbx.bar
 ::1 vlhqir.bar
 ::1 www.vlhqir.bar
-::1 vliestapeten.com
-::1 www.vliestapeten.com
 ::1 vligi6s.cyou
 ::1 www.vligi6s.cyou
 ::1 vlikelseohuajacktap.cf
@@ -743076,12 +743040,8 @@
 ::1 www.vogel.im
 ::1 vogeler-technik.de
 ::1 www.vogeler-technik.de
-::1 vogelfutterde.com
-::1 www.vogelfutterde.com
 ::1 vogelfutterhausde.com
 ::1 www.vogelfutterhausde.com
-::1 vogelpflege.com
-::1 www.vogelpflege.com
 ::1 vogels.xyz
 ::1 www.vogels.xyz
 ::1 vogelsangmeetshoyer.de
@@ -749852,8 +749812,6 @@
 ::1 www.wanderbikes.com
 ::1 wandernshop.com
 ::1 www.wandernshop.com
-::1 wanderrucksackede.com
-::1 www.wanderrucksackede.com
 ::1 wanderstiefeldeal.com
 ::1 www.wanderstiefeldeal.com
 ::1 wandnafibedsver.tk
@@ -763902,8 +763860,6 @@
 ::1 www.wohlzarentersgasu.tk
 ::1 wohnchantzuwel.web.app
 ::1 www.wohnchantzuwel.web.app
-::1 wohndekode.com
-::1 www.wohndekode.com
 ::1 wohnelektro.com
 ::1 www.wohnelektro.com
 ::1 wohngartenshop.de
@@ -779620,8 +779576,6 @@
 ::1 www.xperrowhororant.tk
 ::1 xpertmarket.com
 ::1 www.xpertmarket.com
-::1 xperttrekking.com
-::1 www.xperttrekking.com
 ::1 xpezey.cyou
 ::1 www.xpezey.cyou
 ::1 xpfafvu.tokyo
@@ -783772,8 +783726,6 @@
 ::1 www.xzgyisheng.com
 ::1 xzhgtb.bar
 ::1 www.xzhgtb.bar
-::1 xzhkgryy.shop
-::1 www.xzhkgryy.shop
 ::1 xzhnurd.tokyo
 ::1 www.xzhnurd.tokyo
 ::1 xzhnxa.tokyo
@@ -792104,8 +792056,6 @@
 ::1 www.yobtaub.bar
 ::1 yocker.com
 ::1 www.yocker.com
-::1 yocsjlor.shop
-::1 www.yocsjlor.shop
 ::1 yodaddiofrozenyogurt.com
 ::1 www.yodaddiofrozenyogurt.com
 ::1 yodayo.com
@@ -810972,6 +810922,8 @@
 ::1 www.zyoonut.tokyo
 ::1 zyp6wk.cyou
 ::1 www.zyp6wk.cyou
+::1 zyphorbit.at
+::1 www.zyphorbit.at
 ::1 zypkpg.shop
 ::1 www.zypkpg.shop
 ::1 zypnereaccoces.ml
