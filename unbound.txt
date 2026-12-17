@@ -64626,6 +64626,7 @@ local-zone: "bpaurabanquepopulaire.fr" always_refuse
 local-zone: "bpauwhw.tokyo" always_refuse
 local-zone: "bpb.jp" always_refuse
 local-zone: "bpb0yge.tokyo" always_refuse
+local-zone: "bpbanquepopulaires.fr" always_refuse
 local-zone: "bpbfc-banque-centrale.fr" always_refuse
 local-zone: "bpbhqsb.rest" always_refuse
 local-zone: "bpbjfa.rest" always_refuse
@@ -73761,6 +73762,7 @@ local-zone: "casino-nixbet-fr.fr" always_refuse
 local-zone: "casino-olympe.fr" always_refuse
 local-zone: "casino-pampago.fr" always_refuse
 local-zone: "casino-park.fr" always_refuse
+local-zone: "casino-paysafecard-fr.fr" always_refuse
 local-zone: "casino-peaches-fr.fr" always_refuse
 local-zone: "casino-peaches-france.fr" always_refuse
 local-zone: "casino-peaches.fr" always_refuse
@@ -73902,6 +73904,7 @@ local-zone: "casinoandfriends.fr" always_refuse
 local-zone: "casinoantibes.fr" always_refuse
 local-zone: "casinoaphrodite.fr" always_refuse
 local-zone: "casinoas.fr" always_refuse
+local-zone: "casinoavecpaysafecard.fr" always_refuse
 local-zone: "casinoazurfr.fr" always_refuse
 local-zone: "casinobanque.fr" always_refuse
 local-zone: "casinobanzai.fr" always_refuse
@@ -87360,6 +87363,7 @@ local-zone: "colojimcada.ga" always_refuse
 local-zone: "colokpools.com" always_refuse
 local-zone: "colombiaservers.info" always_refuse
 local-zone: "colombiawebs.club" always_refuse
+local-zone: "colombooutlet.fr" always_refuse
 local-zone: "colonexpenditure.com" always_refuse
 local-zone: "colonialknight.com" always_refuse
 local-zone: "colonizephosphateplanets.com" always_refuse
@@ -129663,6 +129667,7 @@ local-zone: "facturation-chronopost.fr" always_refuse
 local-zone: "facturation-client.fr" always_refuse
 local-zone: "facturation-doc-wetransfer.fr" always_refuse
 local-zone: "facturation-impayer.fr" always_refuse
+local-zone: "facturation-leclerc.fr" always_refuse
 local-zone: "facturation-leroymerlin.fr" always_refuse
 local-zone: "facturation-litige.fr" always_refuse
 local-zone: "facturation-mensuelle.fr" always_refuse
@@ -138539,6 +138544,7 @@ local-zone: "fr-bayard.fr" always_refuse
 local-zone: "fr-bdm.fr" always_refuse
 local-zone: "fr-berger-levrault.fr" always_refuse
 local-zone: "fr-bergeratmonnoyeur.fr" always_refuse
+local-zone: "fr-betify.fr" always_refuse
 local-zone: "fr-betonred.fr" always_refuse
 local-zone: "fr-betzino.fr" always_refuse
 local-zone: "fr-bigclash.fr" always_refuse
@@ -139498,6 +139504,7 @@ local-zone: "frazarer.tk" always_refuse
 local-zone: "frazpolrunona.ml" always_refuse
 local-zone: "frbeja.bar" always_refuse
 local-zone: "frbetclicenligne.fr" always_refuse
+local-zone: "frbetify.fr" always_refuse
 local-zone: "frbetzino.fr" always_refuse
 local-zone: "frbg5j.tokyo" always_refuse
 local-zone: "frbkarate.dk" always_refuse
@@ -140399,6 +140406,7 @@ local-zone: "frlizaro.fr" always_refuse
 local-zone: "frlshax.xyz" always_refuse
 local-zone: "frlxbh.tokyo" always_refuse
 local-zone: "frmafia.fr" always_refuse
+local-zone: "frmagicalspin.fr" always_refuse
 local-zone: "frmaillotfoot.fr" always_refuse
 local-zone: "frmalina.fr" always_refuse
 local-zone: "frmedialive.fr" always_refuse
@@ -216675,6 +216683,7 @@ local-zone: "magicaldefinition.xyz" always_refuse
 local-zone: "magicallyspecification.com" always_refuse
 local-zone: "magicalspin-app.fr" always_refuse
 local-zone: "magicalspin-bonus.fr" always_refuse
+local-zone: "magicalspin-casino-france.fr" always_refuse
 local-zone: "magicalspin-com.fr" always_refuse
 local-zone: "magicalspin-en-ligne.fr" always_refuse
 local-zone: "magicalspin-enligne.fr" always_refuse
@@ -216684,7 +216693,9 @@ local-zone: "magicalspin-jeux.fr" always_refuse
 local-zone: "magicalspin-mobile.fr" always_refuse
 local-zone: "magicalspin-online.fr" always_refuse
 local-zone: "magicalspin24.fr" always_refuse
+local-zone: "magicalspincasino.fr" always_refuse
 local-zone: "magicalspincasino1.fr" always_refuse
+local-zone: "magicalspincasinofrance.fr" always_refuse
 local-zone: "magicalspincasinos.fr" always_refuse
 local-zone: "magicalspinfr.fr" always_refuse
 local-zone: "magicalspinfrance.fr" always_refuse
@@ -260872,6 +260883,7 @@ local-zone: "paxitabjires.tk" always_refuse
 local-zone: "paxqde.tokyo" always_refuse
 local-zone: "paxridusthatco.ga" always_refuse
 local-zone: "pay-actualizar.com" always_refuse
+local-zone: "pay-annulation.fr" always_refuse
 local-zone: "pay-blablacar.fr" always_refuse
 local-zone: "pay-cybertek.fr" always_refuse
 local-zone: "pay-dsp2.fr" always_refuse
@@ -261357,6 +261369,7 @@ local-zone: "pb910g.cyou" always_refuse
 local-zone: "pb9q7p.cyou" always_refuse
 local-zone: "pbafhx.shop" always_refuse
 local-zone: "pbalhgr.bar" always_refuse
+local-zone: "pbanquepopulaires.fr" always_refuse
 local-zone: "pbasar.rest" always_refuse
 local-zone: "pbasiu.bar" always_refuse
 local-zone: "pbayao.rest" always_refuse
@@ -267388,8 +267401,11 @@ local-zone: "playerthingaskthing.rest" always_refuse
 local-zone: "playeryearshighs.biz" always_refuse
 local-zone: "playfaircode.at" always_refuse
 local-zone: "playfast-online.de" always_refuse
+local-zone: "playffina.fr" always_refuse
 local-zone: "playfina-casino.fr" always_refuse
+local-zone: "playfina-france.fr" always_refuse
 local-zone: "playfinacasino.fr" always_refuse
+local-zone: "playfinafr.fr" always_refuse
 local-zone: "playform.ai" always_refuse
 local-zone: "playform.io" always_refuse
 local-zone: "playgamingheaven77.top" always_refuse
@@ -326922,6 +326938,7 @@ local-zone: "support-upr.fr" always_refuse
 local-zone: "support-ups.fr" always_refuse
 local-zone: "support-validation-securisation.fr" always_refuse
 local-zone: "support-verify.fr" always_refuse
+local-zone: "support-virement-france.fr" always_refuse
 local-zone: "support-vital.fr" always_refuse
 local-zone: "support-vitale.fr" always_refuse
 local-zone: "support-vitaleameli.fr" always_refuse
@@ -364219,6 +364236,7 @@ local-zone: "verticalcoder.com" always_refuse
 local-zone: "verticale-blog.it" always_refuse
 local-zone: "vertice-store.fr" always_refuse
 local-zone: "vertie311.github.io" always_refuse
+local-zone: "vertigo-outlet.fr" always_refuse
 local-zone: "vertiopersepar.tk" always_refuse
 local-zone: "vertisectoge.tk" always_refuse
 local-zone: "vertisobovatact.tk" always_refuse
