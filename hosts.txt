@@ -108574,8 +108574,6 @@
 0.0.0.0 www.bdftoq.tokyo
 0.0.0.0 bdgbky.tokyo
 0.0.0.0 www.bdgbky.tokyo
-0.0.0.0 bdgetsju.shop
-0.0.0.0 www.bdgetsju.shop
 0.0.0.0 bdgfcuk.bar
 0.0.0.0 www.bdgfcuk.bar
 0.0.0.0 bdgjcp.com
@@ -112670,6 +112668,8 @@
 0.0.0.0 www.best-official-app.com
 0.0.0.0 best-online-profits3.com
 0.0.0.0 www.best-online-profits3.com
+0.0.0.0 best-onlinedeal.club
+0.0.0.0 www.best-onlinedeal.club
 0.0.0.0 best-pdf.com
 0.0.0.0 www.best-pdf.com
 0.0.0.0 best-pharmacy.to
@@ -126398,6 +126398,8 @@
 0.0.0.0 www.boegriditaldee.ga
 0.0.0.0 boeh70.cyou
 0.0.0.0 www.boeh70.cyou
+0.0.0.0 boekerrabatt.com
+0.0.0.0 www.boekerrabatt.com
 0.0.0.0 boelgecamp.dk
 0.0.0.0 www.boelgecamp.dk
 0.0.0.0 boelifotnaakingwist.tk
@@ -132070,8 +132072,6 @@
 0.0.0.0 www.brightlyappliance.com
 0.0.0.0 brightsch.xyz
 0.0.0.0 www.brightsch.xyz
-0.0.0.0 brightsidesavings.com
-0.0.0.0 www.brightsidesavings.com
 0.0.0.0 brightstargold.buzz
 0.0.0.0 www.brightstargold.buzz
 0.0.0.0 brightwayv.com
@@ -134022,8 +134022,6 @@
 0.0.0.0 www.bsolcix.tokyo
 0.0.0.0 bsolconsbradil.cf
 0.0.0.0 www.bsolconsbradil.cf
-0.0.0.0 bsonlineshophk.com
-0.0.0.0 www.bsonlineshophk.com
 0.0.0.0 bsorut.bar
 0.0.0.0 www.bsorut.bar
 0.0.0.0 bsosr.rest
@@ -149778,8 +149776,6 @@
 0.0.0.0 www.casumoenligne.fr
 0.0.0.0 casunnecage.gq
 0.0.0.0 www.casunnecage.gq
-0.0.0.0 casupermk.best
-0.0.0.0 www.casupermk.best
 0.0.0.0 casupleparcont.ml
 0.0.0.0 www.casupleparcont.ml
 0.0.0.0 casupowel.tk
@@ -267134,6 +267130,8 @@
 0.0.0.0 www.fidelite-mcdonalds.fr
 0.0.0.0 fidelitefree.fr
 0.0.0.0 www.fidelitefree.fr
+0.0.0.0 fideltylife.com
+0.0.0.0 www.fideltylife.com
 0.0.0.0 fidemihlotumi.tk
 0.0.0.0 www.fidemihlotumi.tk
 0.0.0.0 fidepakowssibro.tk
@@ -312814,6 +312812,8 @@
 0.0.0.0 www.guterkauf.com.de
 0.0.0.0 gutes-angebot.net
 0.0.0.0 www.gutes-angebot.net
+0.0.0.0 gutes-holz.com
+0.0.0.0 www.gutes-holz.com
 0.0.0.0 gutfuerunsalle.de
 0.0.0.0 www.gutfuerunsalle.de
 0.0.0.0 gutfvercefinsand.ml
@@ -327054,8 +327054,6 @@
 0.0.0.0 www.heizoel24.shop
 0.0.0.0 heizoel24h.de
 0.0.0.0 www.heizoel24h.de
-0.0.0.0 heizoelblitz.de
-0.0.0.0 www.heizoelblitz.de
 0.0.0.0 heizoelbp.de
 0.0.0.0 www.heizoelbp.de
 0.0.0.0 heizoeldeal.de
@@ -328048,8 +328046,6 @@
 0.0.0.0 www.hephosymtvocas.tk
 0.0.0.0 hepiwhacpayvi.tk
 0.0.0.0 www.hepiwhacpayvi.tk
-0.0.0.0 hepldhvp82znjgv.shop
-0.0.0.0 www.hepldhvp82znjgv.shop
 0.0.0.0 hepper.best
 0.0.0.0 www.hepper.best
 0.0.0.0 heppqt.tokyo
@@ -375326,6 +375322,8 @@
 0.0.0.0 www.jokestoyou.buzz
 0.0.0.0 joketimes.net
 0.0.0.0 www.joketimes.net
+0.0.0.0 joketland.com
+0.0.0.0 www.joketland.com
 0.0.0.0 jokettlannd.com
 0.0.0.0 www.jokettlannd.com
 0.0.0.0 jokftu.tokyo
@@ -385064,6 +385062,8 @@
 0.0.0.0 www.keep2share.fr
 0.0.0.0 keepass.com
 0.0.0.0 www.keepass.com
+0.0.0.0 keepass.com.au
+0.0.0.0 www.keepass.com.au
 0.0.0.0 keepass.de
 0.0.0.0 www.keepass.de
 0.0.0.0 keepass.es
@@ -385072,6 +385072,10 @@
 0.0.0.0 www.keepass.fr
 0.0.0.0 keepass.it
 0.0.0.0 www.keepass.it
+0.0.0.0 keepassdb.com
+0.0.0.0 www.keepassdb.com
+0.0.0.0 keepasssync.com
+0.0.0.0 www.keepasssync.com
 0.0.0.0 keepassxc.com
 0.0.0.0 www.keepassxc.com
 0.0.0.0 keepassxc.fr
@@ -390444,6 +390448,8 @@
 0.0.0.0 www.klehdeoplucballsi.ga
 0.0.0.0 kleider.pw
 0.0.0.0 www.kleider.pw
+0.0.0.0 kleidungangebote.com
+0.0.0.0 www.kleidungangebote.com
 0.0.0.0 kleidungfrilufts.com
 0.0.0.0 www.kleidungfrilufts.com
 0.0.0.0 klein-shop.de
@@ -423406,8 +423412,6 @@
 0.0.0.0 www.loootalkorearcamas.tk
 0.0.0.0 loop-earplugsschweiz.com
 0.0.0.0 www.loop-earplugsschweiz.com
-0.0.0.0 loopearplugs.at
-0.0.0.0 www.loopearplugs.at
 0.0.0.0 looplet.best
 0.0.0.0 www.looplet.best
 0.0.0.0 loopolresourtitas.cf
@@ -434300,6 +434304,8 @@
 0.0.0.0 www.magisk.info
 0.0.0.0 magisk.me
 0.0.0.0 www.magisk.me
+0.0.0.0 magiskapk.net
+0.0.0.0 www.magiskapk.net
 0.0.0.0 magiskapp.com
 0.0.0.0 www.magiskapp.com
 0.0.0.0 magiskcn.com
@@ -441946,8 +441952,6 @@
 0.0.0.0 www.mdbiwl.rest
 0.0.0.0 mdcbbs.cn
 0.0.0.0 www.mdcbbs.cn
-0.0.0.0 mdcequipamentos.com
-0.0.0.0 www.mdcequipamentos.com
 0.0.0.0 mdckvi.bar
 0.0.0.0 www.mdckvi.bar
 0.0.0.0 mdcrg.tokyo
@@ -443782,8 +443786,6 @@
 0.0.0.0 www.meinotfuruggtryper.tk
 0.0.0.0 meinoy.xyz
 0.0.0.0 www.meinoy.xyz
-0.0.0.0 meinperfekterlebenslauf.de
-0.0.0.0 www.meinperfekterlebenslauf.de
 0.0.0.0 meinradladen.com
 0.0.0.0 www.meinradladen.com
 0.0.0.0 meinrechneronline.de
@@ -463742,6 +463744,8 @@
 0.0.0.0 www.mtntg0.shop
 0.0.0.0 mtntsy.tokyo
 0.0.0.0 www.mtntsy.tokyo
+0.0.0.0 mto-service.com
+0.0.0.0 www.mto-service.com
 0.0.0.0 mtol3c1.cyou
 0.0.0.0 www.mtol3c1.cyou
 0.0.0.0 mtosoth.bar
@@ -480740,6 +480744,8 @@
 0.0.0.0 www.newzzusa.com
 0.0.0.0 nex-prime.fr
 0.0.0.0 www.nex-prime.fr
+0.0.0.0 nex-um.com
+0.0.0.0 www.nex-um.com
 0.0.0.0 nexaoutlethub24.shop
 0.0.0.0 www.nexaoutlethub24.shop
 0.0.0.0 nexaticbegiche.gq
@@ -508042,6 +508048,8 @@
 0.0.0.0 www.orbykt.bar
 0.0.0.0 orc0sv.xyz
 0.0.0.0 www.orc0sv.xyz
+0.0.0.0 orca-slicerr.com
+0.0.0.0 www.orca-slicerr.com
 0.0.0.0 orca.in.net
 0.0.0.0 www.orca.in.net
 0.0.0.0 orcacasino.fr
@@ -520674,8 +520682,6 @@
 0.0.0.0 www.partflutesenmoz.tk
 0.0.0.0 partfoodsthingheats.biz
 0.0.0.0 www.partfoodsthingheats.biz
-0.0.0.0 partfuchs.com
-0.0.0.0 www.partfuchs.com
 0.0.0.0 partfunknutmidef.tk
 0.0.0.0 www.partfunknutmidef.tk
 0.0.0.0 partga.com
@@ -599948,6 +599954,8 @@
 0.0.0.0 www.rufundudamet.tk
 0.0.0.0 rufus.tools
 0.0.0.0 www.rufus.tools
+0.0.0.0 rufuse.com
+0.0.0.0 www.rufuse.com
 0.0.0.0 rufzl8.cyou
 0.0.0.0 www.rufzl8.cyou
 0.0.0.0 rugametegcote.cf
@@ -608992,8 +609000,6 @@
 0.0.0.0 www.saviezvousque.net
 0.0.0.0 savingadvice.net
 0.0.0.0 www.savingadvice.net
-0.0.0.0 savingstsunami.com
-0.0.0.0 www.savingstsunami.com
 0.0.0.0 saviri.xyz
 0.0.0.0 www.saviri.xyz
 0.0.0.0 savisusn.xyz
@@ -617180,8 +617186,6 @@
 0.0.0.0 www.sepiyt.tokyo
 0.0.0.0 sepjacourca.tk
 0.0.0.0 www.sepjacourca.tk
-0.0.0.0 sepkicks.com
-0.0.0.0 www.sepkicks.com
 0.0.0.0 seplingvercachandthest.tk
 0.0.0.0 www.seplingvercachandthest.tk
 0.0.0.0 seplisfawntor.info
@@ -654032,6 +654036,8 @@
 0.0.0.0 www.sunretimas.gq
 0.0.0.0 sunringcura.tk
 0.0.0.0 www.sunringcura.tk
+0.0.0.0 sunrisefundlimited.com
+0.0.0.0 www.sunrisefundlimited.com
 0.0.0.0 sunriselake.cf
 0.0.0.0 www.sunriselake.cf
 0.0.0.0 sunrisemedicalsas.fr
@@ -657716,6 +657722,8 @@
 0.0.0.0 www.swiss4win-casino.fr
 0.0.0.0 swissalpha.io
 0.0.0.0 www.swissalpha.io
+0.0.0.0 swissborg.com-prime.app
+0.0.0.0 www.swissborg.com-prime.app
 0.0.0.0 swisscorummanagement.com
 0.0.0.0 www.swisscorummanagement.com
 0.0.0.0 swisse-pro.fr
@@ -676816,8 +676824,6 @@
 0.0.0.0 www.theeschenkerijroodkerk.nl
 0.0.0.0 theeuros.eu
 0.0.0.0 www.theeuros.eu
-0.0.0.0 theexplorerco.com
-0.0.0.0 www.theexplorerco.com
 0.0.0.0 theexpressnewstoday.com
 0.0.0.0 www.theexpressnewstoday.com
 0.0.0.0 thefactsdec.com
@@ -778534,6 +778540,8 @@
 0.0.0.0 www.xnup6.tokyo
 0.0.0.0 xnup7zj.tokyo
 0.0.0.0 www.xnup7zj.tokyo
+0.0.0.0 xnvest.com
+0.0.0.0 www.xnvest.com
 0.0.0.0 xnw3v1.cyou
 0.0.0.0 www.xnw3v1.cyou
 0.0.0.0 xnw90v.tokyo
