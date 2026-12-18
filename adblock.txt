@@ -52737,6 +52737,7 @@
 ||banpipetrinase.cf^$document
 ||banpleculop.cf^$document
 ||banpodan.ml^$document
+||banprestofr.fr^$document
 ||banptihiribrusp.cf^$document
 ||banq2france.fr^$document
 ||banqepopulaire.fr^$document
@@ -57102,6 +57103,7 @@
 ||betbrightcasino.fr^$document
 ||betbuchanighrangai.cf^$document
 ||betbuffoon-cas1no.fr^$document
+||betbuffoon.fr^$document
 ||betbuyturliolisu.tk^$document
 ||betcabaret.fr^$document
 ||betcalawture.gq^$document
@@ -64164,6 +64166,7 @@
 ||bothuveabcho.tk^$document
 ||botibacneterc.tk^$document
 ||botictaskmulato.tk^$document
+||botigachaussures.fr^$document
 ||botilbudet-norden.dk^$document
 ||botim.xyz^$document
 ||botiv.xyz^$document
@@ -72962,6 +72965,7 @@
 ||carrefour-banque-service.fr^$document
 ||carrefour-club.fr^$document
 ||carrefour-conexion.fr^$document
+||carrefour-conformite.fr^$document
 ||carrefour-connexion-clients.fr^$document
 ||carrefour-distribution.fr^$document
 ||carrefour-finance.fr^$document
@@ -74762,8 +74766,15 @@
 ||cassert-financement.fr^$document
 ||cassileachtipiving.ml^$document
 ||cassimpforwiver.ga^$document
+||cassino-en-ligne-fr.fr^$document
+||cassino-en-ligne-france.fr^$document
+||cassino-en-ligne.fr^$document
+||cassino-en-lignefr.fr^$document
 ||cassino-en-lignes-fr.fr^$document
+||cassino-en-lignes-france.fr^$document
 ||cassino-en-lignes.fr^$document
+||cassino-en-lignesfr.fr^$document
+||cassino-enlignes-fr.fr^$document
 ||cassino-extra-fr.fr^$document
 ||cassino-extra-france.fr^$document
 ||cassino-extrafr.fr^$document
@@ -74771,12 +74782,28 @@
 ||cassino-extras-france.fr^$document
 ||cassino-extrasfr.fr^$document
 ||cassino770.fr^$document
+||cassinoen-ligne-fr.fr^$document
+||cassinoen-ligne-france.fr^$document
+||cassinoen-ligne.fr^$document
+||cassinoen-lignefr.fr^$document
+||cassinoen-lignes-fr.fr^$document
+||cassinoen-lignes-france.fr^$document
 ||cassinoen-lignes.fr^$document
+||cassinoen-lignesfr.fr^$document
+||cassinoenligne-fr.fr^$document
+||cassinoenligne-france.fr^$document
+||cassinoenligne.fr^$document
+||cassinoenlignefr.fr^$document
 ||cassinoenlignes-fr.fr^$document
 ||cassinoenlignes-france.fr^$document
+||cassinoenlignes.fr^$document
+||cassinoenlignesfr.fr^$document
 ||cassinoextras-fr.fr^$document
 ||cassinoextras-france.fr^$document
 ||cassinoextrasfr.fr^$document
+||cassinos-en-ligne.fr^$document
+||cassinos-en-lignes.fr^$document
+||cassinos-enligne.fr^$document
 ||cassiopiashain.xyz^$document
 ||cassiostimlearnli.gq^$document
 ||cassock45infamou.red^$document
@@ -108262,6 +108289,7 @@
 ||disturbancetrappeddug.com^$document
 ||disturbedaccruesurfaces.com^$document
 ||disturbedprogramstable.com^$document
+||disturbia-fr.fr^$document
 ||disturbiafrance.fr^$document
 ||disturbialimentariviterbo.it^$document
 ||disturbingdeacondirect.com^$document
@@ -151424,6 +151452,7 @@
 ||golden-pandar.fr^$document
 ||golden-pandas.fr^$document
 ||golden-pass.fr^$document
+||golden-paw-hold-win.fr^$document
 ||golden-penny-x1000-super-wheel.fr^$document
 ||golden-play.fr^$document
 ||golden-star-casino.fr^$document
@@ -185569,6 +185598,8 @@
 ||jeton-rouge-france.fr^$document
 ||jeton-rouge-online.fr^$document
 ||jeton-rouge-play.fr^$document
+||jeton-rougecassino.fr^$document
+||jeton-rougecassinos.fr^$document
 ||jeton-rougefr.fr^$document
 ||jeton-rouges-fr.fr^$document
 ||jeton-rouges-france.fr^$document
@@ -185578,6 +185609,8 @@
 ||jetone.org^$document
 ||jetonrouge-app.fr^$document
 ||jetonrouge-bonus.fr^$document
+||jetonrouge-cassino.fr^$document
+||jetonrouge-cassinos.fr^$document
 ||jetonrouge-enligne.fr^$document
 ||jetonrouge-fr.fr^$document
 ||jetonrouge-login.fr^$document
@@ -185675,6 +185708,7 @@
 ||jeuxvideo-live.com^$document
 ||jeuxvideo.com^$document
 ||jevalidemonnina.fr^$document
+||jevendsmesculottes.fr^$document
 ||jevermoligntentsand.tk^$document
 ||jeveux.bar^$document
 ||jevgllf.tokyo^$document
@@ -191430,6 +191464,7 @@
 ||kangmile.cn^$document
 ||kangmomonilivo.ml^$document
 ||kangnorthwinfmolan.tk^$document
+||kangol-france.fr^$document
 ||kangolfrance.fr^$document
 ||kangpenncrocdergprof.cf^$document
 ||kangping.xyz^$document
@@ -212299,6 +212334,7 @@
 ||louvelec-electricite.fr^$document
 ||louvignies-quesnoy.fr^$document
 ||louvre-espaces-client.fr^$document
+||louvre-titkets.fr^$document
 ||louvrebook.web.app^$document
 ||louvremuseum.paris^$document
 ||louvretickets.fr^$document
@@ -252356,6 +252392,9 @@
 ||onlinecasinositeindia.com^$document
 ||onlinecasinoslasvegas.com^$document
 ||onlinecasinosohneverifizierung.de^$document
+||onlinecassino-fr.fr^$document
+||onlinecassino-france.fr^$document
+||onlinecassinos-fr.fr^$document
 ||onlineciti.com^$document
 ||onlineclassesfortrading.buzz^$document
 ||onlinecollegesforaccounting.buzz^$document
@@ -255906,6 +255945,7 @@
 ||outletlab.fr^$document
 ||outletlux.fr^$document
 ||outletmaglieshop.fr^$document
+||outletmakeup.fr^$document
 ||outletmiumiu.fr^$document
 ||outletnike.fr^$document
 ||outletpace.fr^$document
@@ -283547,6 +283587,8 @@
 ||quitrucrehaheart.ml^$document
 ||quitruserer.tk^$document
 ||quitus-ants.fr^$document
+||quitus-interieurgouv.fr^$document
+||quitusfiscal-ants.fr^$document
 ||quitwicarpeiprod.tk^$document
 ||quivapforttoti.ga^$document
 ||quivejemoroc.tk^$document
@@ -292142,6 +292184,7 @@
 ||reservation-vehicule-acheteurlbc.fr^$document
 ||reservation-vehiculelbc.fr^$document
 ||reservation-vehicules-acheteurs.fr^$document
+||reservationbouygues.fr^$document
 ||reservations-oui-car.fr^$document
 ||reserveamerica.co^$document
 ||reservecertitude.com^$document

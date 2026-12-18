@@ -52616,6 +52616,7 @@ local-zone: "banpickkorawert.tk" always_refuse
 local-zone: "banpipetrinase.cf" always_refuse
 local-zone: "banpleculop.cf" always_refuse
 local-zone: "banpodan.ml" always_refuse
+local-zone: "banprestofr.fr" always_refuse
 local-zone: "banptihiribrusp.cf" always_refuse
 local-zone: "banq2france.fr" always_refuse
 local-zone: "banqepopulaire.fr" always_refuse
@@ -56974,6 +56975,7 @@ local-zone: "betbraincasino.fr" always_refuse
 local-zone: "betbrightcasino.fr" always_refuse
 local-zone: "betbuchanighrangai.cf" always_refuse
 local-zone: "betbuffoon-cas1no.fr" always_refuse
+local-zone: "betbuffoon.fr" always_refuse
 local-zone: "betbuyturliolisu.tk" always_refuse
 local-zone: "betcabaret.fr" always_refuse
 local-zone: "betcalawture.gq" always_refuse
@@ -64029,6 +64031,7 @@ local-zone: "bothsstudysagains.buzz" always_refuse
 local-zone: "bothuveabcho.tk" always_refuse
 local-zone: "botibacneterc.tk" always_refuse
 local-zone: "botictaskmulato.tk" always_refuse
+local-zone: "botigachaussures.fr" always_refuse
 local-zone: "botilbudet-norden.dk" always_refuse
 local-zone: "botim.xyz" always_refuse
 local-zone: "botiv.xyz" always_refuse
@@ -72821,6 +72824,7 @@ local-zone: "carrefour-banque-paris.fr" always_refuse
 local-zone: "carrefour-banque-service.fr" always_refuse
 local-zone: "carrefour-club.fr" always_refuse
 local-zone: "carrefour-conexion.fr" always_refuse
+local-zone: "carrefour-conformite.fr" always_refuse
 local-zone: "carrefour-connexion-clients.fr" always_refuse
 local-zone: "carrefour-distribution.fr" always_refuse
 local-zone: "carrefour-finance.fr" always_refuse
@@ -74620,8 +74624,15 @@ local-zone: "cassefortisicure.it" always_refuse
 local-zone: "cassert-financement.fr" always_refuse
 local-zone: "cassileachtipiving.ml" always_refuse
 local-zone: "cassimpforwiver.ga" always_refuse
+local-zone: "cassino-en-ligne-fr.fr" always_refuse
+local-zone: "cassino-en-ligne-france.fr" always_refuse
+local-zone: "cassino-en-ligne.fr" always_refuse
+local-zone: "cassino-en-lignefr.fr" always_refuse
 local-zone: "cassino-en-lignes-fr.fr" always_refuse
+local-zone: "cassino-en-lignes-france.fr" always_refuse
 local-zone: "cassino-en-lignes.fr" always_refuse
+local-zone: "cassino-en-lignesfr.fr" always_refuse
+local-zone: "cassino-enlignes-fr.fr" always_refuse
 local-zone: "cassino-extra-fr.fr" always_refuse
 local-zone: "cassino-extra-france.fr" always_refuse
 local-zone: "cassino-extrafr.fr" always_refuse
@@ -74629,12 +74640,28 @@ local-zone: "cassino-extras-fr.fr" always_refuse
 local-zone: "cassino-extras-france.fr" always_refuse
 local-zone: "cassino-extrasfr.fr" always_refuse
 local-zone: "cassino770.fr" always_refuse
+local-zone: "cassinoen-ligne-fr.fr" always_refuse
+local-zone: "cassinoen-ligne-france.fr" always_refuse
+local-zone: "cassinoen-ligne.fr" always_refuse
+local-zone: "cassinoen-lignefr.fr" always_refuse
+local-zone: "cassinoen-lignes-fr.fr" always_refuse
+local-zone: "cassinoen-lignes-france.fr" always_refuse
 local-zone: "cassinoen-lignes.fr" always_refuse
+local-zone: "cassinoen-lignesfr.fr" always_refuse
+local-zone: "cassinoenligne-fr.fr" always_refuse
+local-zone: "cassinoenligne-france.fr" always_refuse
+local-zone: "cassinoenligne.fr" always_refuse
+local-zone: "cassinoenlignefr.fr" always_refuse
 local-zone: "cassinoenlignes-fr.fr" always_refuse
 local-zone: "cassinoenlignes-france.fr" always_refuse
+local-zone: "cassinoenlignes.fr" always_refuse
+local-zone: "cassinoenlignesfr.fr" always_refuse
 local-zone: "cassinoextras-fr.fr" always_refuse
 local-zone: "cassinoextras-france.fr" always_refuse
 local-zone: "cassinoextrasfr.fr" always_refuse
+local-zone: "cassinos-en-ligne.fr" always_refuse
+local-zone: "cassinos-en-lignes.fr" always_refuse
+local-zone: "cassinos-enligne.fr" always_refuse
 local-zone: "cassiopiashain.xyz" always_refuse
 local-zone: "cassiostimlearnli.gq" always_refuse
 local-zone: "cassock45infamou.red" always_refuse
@@ -108032,6 +108059,7 @@ local-zone: "disturbancesuggestcumbersome.com" always_refuse
 local-zone: "disturbancetrappeddug.com" always_refuse
 local-zone: "disturbedaccruesurfaces.com" always_refuse
 local-zone: "disturbedprogramstable.com" always_refuse
+local-zone: "disturbia-fr.fr" always_refuse
 local-zone: "disturbiafrance.fr" always_refuse
 local-zone: "disturbialimentariviterbo.it" always_refuse
 local-zone: "disturbingdeacondirect.com" always_refuse
@@ -151115,6 +151143,7 @@ local-zone: "golden-pandacasino.fr" always_refuse
 local-zone: "golden-pandar.fr" always_refuse
 local-zone: "golden-pandas.fr" always_refuse
 local-zone: "golden-pass.fr" always_refuse
+local-zone: "golden-paw-hold-win.fr" always_refuse
 local-zone: "golden-penny-x1000-super-wheel.fr" always_refuse
 local-zone: "golden-play.fr" always_refuse
 local-zone: "golden-star-casino.fr" always_refuse
@@ -185204,6 +185233,8 @@ local-zone: "jeton-rouge-fr.fr" always_refuse
 local-zone: "jeton-rouge-france.fr" always_refuse
 local-zone: "jeton-rouge-online.fr" always_refuse
 local-zone: "jeton-rouge-play.fr" always_refuse
+local-zone: "jeton-rougecassino.fr" always_refuse
+local-zone: "jeton-rougecassinos.fr" always_refuse
 local-zone: "jeton-rougefr.fr" always_refuse
 local-zone: "jeton-rouges-fr.fr" always_refuse
 local-zone: "jeton-rouges-france.fr" always_refuse
@@ -185213,6 +185244,8 @@ local-zone: "jeton-rougex.fr" always_refuse
 local-zone: "jetone.org" always_refuse
 local-zone: "jetonrouge-app.fr" always_refuse
 local-zone: "jetonrouge-bonus.fr" always_refuse
+local-zone: "jetonrouge-cassino.fr" always_refuse
+local-zone: "jetonrouge-cassinos.fr" always_refuse
 local-zone: "jetonrouge-enligne.fr" always_refuse
 local-zone: "jetonrouge-fr.fr" always_refuse
 local-zone: "jetonrouge-login.fr" always_refuse
@@ -185310,6 +185343,7 @@ local-zone: "jeuxpourtous.org" always_refuse
 local-zone: "jeuxvideo-live.com" always_refuse
 local-zone: "jeuxvideo.com" always_refuse
 local-zone: "jevalidemonnina.fr" always_refuse
+local-zone: "jevendsmesculottes.fr" always_refuse
 local-zone: "jevermoligntentsand.tk" always_refuse
 local-zone: "jeveux.bar" always_refuse
 local-zone: "jevgllf.tokyo" always_refuse
@@ -191055,6 +191089,7 @@ local-zone: "kangkunsbogoogce.ml" always_refuse
 local-zone: "kangmile.cn" always_refuse
 local-zone: "kangmomonilivo.ml" always_refuse
 local-zone: "kangnorthwinfmolan.tk" always_refuse
+local-zone: "kangol-france.fr" always_refuse
 local-zone: "kangolfrance.fr" always_refuse
 local-zone: "kangpenncrocdergprof.cf" always_refuse
 local-zone: "kangping.xyz" always_refuse
@@ -211896,6 +211931,7 @@ local-zone: "louvedetoi.fr" always_refuse
 local-zone: "louvelec-electricite.fr" always_refuse
 local-zone: "louvignies-quesnoy.fr" always_refuse
 local-zone: "louvre-espaces-client.fr" always_refuse
+local-zone: "louvre-titkets.fr" always_refuse
 local-zone: "louvrebook.web.app" always_refuse
 local-zone: "louvremuseum.paris" always_refuse
 local-zone: "louvretickets.fr" always_refuse
@@ -251885,6 +251921,9 @@ local-zone: "onlinecasinoplay.icu" always_refuse
 local-zone: "onlinecasinositeindia.com" always_refuse
 local-zone: "onlinecasinoslasvegas.com" always_refuse
 local-zone: "onlinecasinosohneverifizierung.de" always_refuse
+local-zone: "onlinecassino-fr.fr" always_refuse
+local-zone: "onlinecassino-france.fr" always_refuse
+local-zone: "onlinecassinos-fr.fr" always_refuse
 local-zone: "onlineciti.com" always_refuse
 local-zone: "onlineclassesfortrading.buzz" always_refuse
 local-zone: "onlinecollegesforaccounting.buzz" always_refuse
@@ -255418,6 +255457,7 @@ local-zone: "outletjonak.fr" always_refuse
 local-zone: "outletlab.fr" always_refuse
 local-zone: "outletlux.fr" always_refuse
 local-zone: "outletmaglieshop.fr" always_refuse
+local-zone: "outletmakeup.fr" always_refuse
 local-zone: "outletmiumiu.fr" always_refuse
 local-zone: "outletnike.fr" always_refuse
 local-zone: "outletpace.fr" always_refuse
@@ -282965,6 +283005,8 @@ local-zone: "quitrospegecelif.ml" always_refuse
 local-zone: "quitrucrehaheart.ml" always_refuse
 local-zone: "quitruserer.tk" always_refuse
 local-zone: "quitus-ants.fr" always_refuse
+local-zone: "quitus-interieurgouv.fr" always_refuse
+local-zone: "quitusfiscal-ants.fr" always_refuse
 local-zone: "quitwicarpeiprod.tk" always_refuse
 local-zone: "quivapforttoti.ga" always_refuse
 local-zone: "quivejemoroc.tk" always_refuse
@@ -291548,6 +291590,7 @@ local-zone: "reservation-vehicule-acheteur-lbc.fr" always_refuse
 local-zone: "reservation-vehicule-acheteurlbc.fr" always_refuse
 local-zone: "reservation-vehiculelbc.fr" always_refuse
 local-zone: "reservation-vehicules-acheteurs.fr" always_refuse
+local-zone: "reservationbouygues.fr" always_refuse
 local-zone: "reservations-oui-car.fr" always_refuse
 local-zone: "reserveamerica.co" always_refuse
 local-zone: "reservecertitude.com" always_refuse

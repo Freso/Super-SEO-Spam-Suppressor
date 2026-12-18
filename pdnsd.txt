@@ -52616,6 +52616,7 @@ neg {name=banpickkorawert.tk; types=domain;}
 neg {name=banpipetrinase.cf; types=domain;}
 neg {name=banpleculop.cf; types=domain;}
 neg {name=banpodan.ml; types=domain;}
+neg {name=banprestofr.fr; types=domain;}
 neg {name=banptihiribrusp.cf; types=domain;}
 neg {name=banq2france.fr; types=domain;}
 neg {name=banqepopulaire.fr; types=domain;}
@@ -56974,6 +56975,7 @@ neg {name=betbraincasino.fr; types=domain;}
 neg {name=betbrightcasino.fr; types=domain;}
 neg {name=betbuchanighrangai.cf; types=domain;}
 neg {name=betbuffoon-cas1no.fr; types=domain;}
+neg {name=betbuffoon.fr; types=domain;}
 neg {name=betbuyturliolisu.tk; types=domain;}
 neg {name=betcabaret.fr; types=domain;}
 neg {name=betcalawture.gq; types=domain;}
@@ -64029,6 +64031,7 @@ neg {name=bothsstudysagains.buzz; types=domain;}
 neg {name=bothuveabcho.tk; types=domain;}
 neg {name=botibacneterc.tk; types=domain;}
 neg {name=botictaskmulato.tk; types=domain;}
+neg {name=botigachaussures.fr; types=domain;}
 neg {name=botilbudet-norden.dk; types=domain;}
 neg {name=botim.xyz; types=domain;}
 neg {name=botiv.xyz; types=domain;}
@@ -72821,6 +72824,7 @@ neg {name=carrefour-banque-paris.fr; types=domain;}
 neg {name=carrefour-banque-service.fr; types=domain;}
 neg {name=carrefour-club.fr; types=domain;}
 neg {name=carrefour-conexion.fr; types=domain;}
+neg {name=carrefour-conformite.fr; types=domain;}
 neg {name=carrefour-connexion-clients.fr; types=domain;}
 neg {name=carrefour-distribution.fr; types=domain;}
 neg {name=carrefour-finance.fr; types=domain;}
@@ -74620,8 +74624,15 @@ neg {name=cassefortisicure.it; types=domain;}
 neg {name=cassert-financement.fr; types=domain;}
 neg {name=cassileachtipiving.ml; types=domain;}
 neg {name=cassimpforwiver.ga; types=domain;}
+neg {name=cassino-en-ligne-fr.fr; types=domain;}
+neg {name=cassino-en-ligne-france.fr; types=domain;}
+neg {name=cassino-en-ligne.fr; types=domain;}
+neg {name=cassino-en-lignefr.fr; types=domain;}
 neg {name=cassino-en-lignes-fr.fr; types=domain;}
+neg {name=cassino-en-lignes-france.fr; types=domain;}
 neg {name=cassino-en-lignes.fr; types=domain;}
+neg {name=cassino-en-lignesfr.fr; types=domain;}
+neg {name=cassino-enlignes-fr.fr; types=domain;}
 neg {name=cassino-extra-fr.fr; types=domain;}
 neg {name=cassino-extra-france.fr; types=domain;}
 neg {name=cassino-extrafr.fr; types=domain;}
@@ -74629,12 +74640,28 @@ neg {name=cassino-extras-fr.fr; types=domain;}
 neg {name=cassino-extras-france.fr; types=domain;}
 neg {name=cassino-extrasfr.fr; types=domain;}
 neg {name=cassino770.fr; types=domain;}
+neg {name=cassinoen-ligne-fr.fr; types=domain;}
+neg {name=cassinoen-ligne-france.fr; types=domain;}
+neg {name=cassinoen-ligne.fr; types=domain;}
+neg {name=cassinoen-lignefr.fr; types=domain;}
+neg {name=cassinoen-lignes-fr.fr; types=domain;}
+neg {name=cassinoen-lignes-france.fr; types=domain;}
 neg {name=cassinoen-lignes.fr; types=domain;}
+neg {name=cassinoen-lignesfr.fr; types=domain;}
+neg {name=cassinoenligne-fr.fr; types=domain;}
+neg {name=cassinoenligne-france.fr; types=domain;}
+neg {name=cassinoenligne.fr; types=domain;}
+neg {name=cassinoenlignefr.fr; types=domain;}
 neg {name=cassinoenlignes-fr.fr; types=domain;}
 neg {name=cassinoenlignes-france.fr; types=domain;}
+neg {name=cassinoenlignes.fr; types=domain;}
+neg {name=cassinoenlignesfr.fr; types=domain;}
 neg {name=cassinoextras-fr.fr; types=domain;}
 neg {name=cassinoextras-france.fr; types=domain;}
 neg {name=cassinoextrasfr.fr; types=domain;}
+neg {name=cassinos-en-ligne.fr; types=domain;}
+neg {name=cassinos-en-lignes.fr; types=domain;}
+neg {name=cassinos-enligne.fr; types=domain;}
 neg {name=cassiopiashain.xyz; types=domain;}
 neg {name=cassiostimlearnli.gq; types=domain;}
 neg {name=cassock45infamou.red; types=domain;}
@@ -108032,6 +108059,7 @@ neg {name=disturbancesuggestcumbersome.com; types=domain;}
 neg {name=disturbancetrappeddug.com; types=domain;}
 neg {name=disturbedaccruesurfaces.com; types=domain;}
 neg {name=disturbedprogramstable.com; types=domain;}
+neg {name=disturbia-fr.fr; types=domain;}
 neg {name=disturbiafrance.fr; types=domain;}
 neg {name=disturbialimentariviterbo.it; types=domain;}
 neg {name=disturbingdeacondirect.com; types=domain;}
@@ -151115,6 +151143,7 @@ neg {name=golden-pandacasino.fr; types=domain;}
 neg {name=golden-pandar.fr; types=domain;}
 neg {name=golden-pandas.fr; types=domain;}
 neg {name=golden-pass.fr; types=domain;}
+neg {name=golden-paw-hold-win.fr; types=domain;}
 neg {name=golden-penny-x1000-super-wheel.fr; types=domain;}
 neg {name=golden-play.fr; types=domain;}
 neg {name=golden-star-casino.fr; types=domain;}
@@ -185204,6 +185233,8 @@ neg {name=jeton-rouge-fr.fr; types=domain;}
 neg {name=jeton-rouge-france.fr; types=domain;}
 neg {name=jeton-rouge-online.fr; types=domain;}
 neg {name=jeton-rouge-play.fr; types=domain;}
+neg {name=jeton-rougecassino.fr; types=domain;}
+neg {name=jeton-rougecassinos.fr; types=domain;}
 neg {name=jeton-rougefr.fr; types=domain;}
 neg {name=jeton-rouges-fr.fr; types=domain;}
 neg {name=jeton-rouges-france.fr; types=domain;}
@@ -185213,6 +185244,8 @@ neg {name=jeton-rougex.fr; types=domain;}
 neg {name=jetone.org; types=domain;}
 neg {name=jetonrouge-app.fr; types=domain;}
 neg {name=jetonrouge-bonus.fr; types=domain;}
+neg {name=jetonrouge-cassino.fr; types=domain;}
+neg {name=jetonrouge-cassinos.fr; types=domain;}
 neg {name=jetonrouge-enligne.fr; types=domain;}
 neg {name=jetonrouge-fr.fr; types=domain;}
 neg {name=jetonrouge-login.fr; types=domain;}
@@ -185310,6 +185343,7 @@ neg {name=jeuxpourtous.org; types=domain;}
 neg {name=jeuxvideo-live.com; types=domain;}
 neg {name=jeuxvideo.com; types=domain;}
 neg {name=jevalidemonnina.fr; types=domain;}
+neg {name=jevendsmesculottes.fr; types=domain;}
 neg {name=jevermoligntentsand.tk; types=domain;}
 neg {name=jeveux.bar; types=domain;}
 neg {name=jevgllf.tokyo; types=domain;}
@@ -191055,6 +191089,7 @@ neg {name=kangkunsbogoogce.ml; types=domain;}
 neg {name=kangmile.cn; types=domain;}
 neg {name=kangmomonilivo.ml; types=domain;}
 neg {name=kangnorthwinfmolan.tk; types=domain;}
+neg {name=kangol-france.fr; types=domain;}
 neg {name=kangolfrance.fr; types=domain;}
 neg {name=kangpenncrocdergprof.cf; types=domain;}
 neg {name=kangping.xyz; types=domain;}
@@ -211896,6 +211931,7 @@ neg {name=louvedetoi.fr; types=domain;}
 neg {name=louvelec-electricite.fr; types=domain;}
 neg {name=louvignies-quesnoy.fr; types=domain;}
 neg {name=louvre-espaces-client.fr; types=domain;}
+neg {name=louvre-titkets.fr; types=domain;}
 neg {name=louvrebook.web.app; types=domain;}
 neg {name=louvremuseum.paris; types=domain;}
 neg {name=louvretickets.fr; types=domain;}
@@ -251885,6 +251921,9 @@ neg {name=onlinecasinoplay.icu; types=domain;}
 neg {name=onlinecasinositeindia.com; types=domain;}
 neg {name=onlinecasinoslasvegas.com; types=domain;}
 neg {name=onlinecasinosohneverifizierung.de; types=domain;}
+neg {name=onlinecassino-fr.fr; types=domain;}
+neg {name=onlinecassino-france.fr; types=domain;}
+neg {name=onlinecassinos-fr.fr; types=domain;}
 neg {name=onlineciti.com; types=domain;}
 neg {name=onlineclassesfortrading.buzz; types=domain;}
 neg {name=onlinecollegesforaccounting.buzz; types=domain;}
@@ -255418,6 +255457,7 @@ neg {name=outletjonak.fr; types=domain;}
 neg {name=outletlab.fr; types=domain;}
 neg {name=outletlux.fr; types=domain;}
 neg {name=outletmaglieshop.fr; types=domain;}
+neg {name=outletmakeup.fr; types=domain;}
 neg {name=outletmiumiu.fr; types=domain;}
 neg {name=outletnike.fr; types=domain;}
 neg {name=outletpace.fr; types=domain;}
@@ -282965,6 +283005,8 @@ neg {name=quitrospegecelif.ml; types=domain;}
 neg {name=quitrucrehaheart.ml; types=domain;}
 neg {name=quitruserer.tk; types=domain;}
 neg {name=quitus-ants.fr; types=domain;}
+neg {name=quitus-interieurgouv.fr; types=domain;}
+neg {name=quitusfiscal-ants.fr; types=domain;}
 neg {name=quitwicarpeiprod.tk; types=domain;}
 neg {name=quivapforttoti.ga; types=domain;}
 neg {name=quivejemoroc.tk; types=domain;}
@@ -291548,6 +291590,7 @@ neg {name=reservation-vehicule-acheteur-lbc.fr; types=domain;}
 neg {name=reservation-vehicule-acheteurlbc.fr; types=domain;}
 neg {name=reservation-vehiculelbc.fr; types=domain;}
 neg {name=reservation-vehicules-acheteurs.fr; types=domain;}
+neg {name=reservationbouygues.fr; types=domain;}
 neg {name=reservations-oui-car.fr; types=domain;}
 neg {name=reserveamerica.co; types=domain;}
 neg {name=reservecertitude.com; types=domain;}
