@@ -98858,6 +98858,8 @@
 ::1 www.avene-fr.fr
 ::1 avenefr.fr
 ::1 www.avenefr.fr
+::1 avenefrance.fr
+::1 www.avenefrance.fr
 ::1 avenes.at
 ::1 www.avenes.at
 ::1 avenexco.com
@@ -102936,6 +102938,10 @@
 ::1 www.backflattabcore.cf
 ::1 backfoottama.tk
 ::1 www.backfoottama.tk
+::1 backformen-onsale.com
+::1 www.backformen-onsale.com
+::1 backformen-shop.com
+::1 www.backformen-shop.com
 ::1 backforwebsgetu.ga
 ::1 www.backforwebsgetu.ga
 ::1 backfreefisulit.tk
@@ -115448,6 +115454,8 @@
 ::1 www.betwin360.fr
 ::1 betwin360casino.fr
 ::1 www.betwin360casino.fr
+::1 betwinner-casino.fr
+::1 www.betwinner-casino.fr
 ::1 betwinner-ua.com
 ::1 www.betwinner-ua.com
 ::1 betwinner-ukraine.com
@@ -115742,6 +115750,8 @@
 ::1 www.beyyhj.bar
 ::1 bezavedilen.tk
 ::1 www.bezavedilen.tk
+::1 beze.co
+::1 www.beze.co
 ::1 bezhao1p13.com
 ::1 www.bezhao1p13.com
 ::1 beziehungspersoenlichkeit.de
@@ -140784,6 +140794,8 @@
 ::1 www.caashed.fr
 ::1 caasino777.fr
 ::1 www.caasino777.fr
+::1 caasinostars.fr
+::1 www.caasinostars.fr
 ::1 caasinozer-fr.fr
 ::1 www.caasinozer-fr.fr
 ::1 caasinozer.fr
@@ -140796,6 +140808,8 @@
 ::1 www.caayrvd.tokyo
 ::1 caazeus.fr
 ::1 www.caazeus.fr
+::1 cab-outlet.fr
+::1 www.cab-outlet.fr
 ::1 cab4xko.tokyo
 ::1 www.cab4xko.tokyo
 ::1 cabaconciapros.ga
@@ -147548,6 +147562,8 @@
 ::1 www.casino-betsio.fr
 ::1 casino-betting-news.fr
 ::1 www.casino-betting-news.fr
+::1 casino-betwinner.fr
+::1 www.casino-betwinner.fr
 ::1 casino-bety.fr
 ::1 www.casino-bety.fr
 ::1 casino-betzino.fr
@@ -147568,6 +147584,8 @@
 ::1 www.casino-captainjack.fr
 ::1 casino-casea.fr
 ::1 www.casino-casea.fr
+::1 casino-casinia.fr
+::1 www.casino-casinia.fr
 ::1 casino-casinoextra.fr
 ::1 www.casino-casinoextra.fr
 ::1 casino-casinolab.fr
@@ -147590,6 +147608,8 @@
 ::1 www.casino-clic.fr
 ::1 casino-coin.fr
 ::1 www.casino-coin.fr
+::1 casino-cosmobet.fr
+::1 www.casino-cosmobet.fr
 ::1 casino-crazyking.fr
 ::1 www.casino-crazyking.fr
 ::1 casino-cresus-enligne.fr
@@ -147798,6 +147818,8 @@
 ::1 www.casino-mega-dice.fr
 ::1 casino-megawin.fr
 ::1 www.casino-megawin.fr
+::1 casino-melbet.fr
+::1 www.casino-melbet.fr
 ::1 casino-millioner-fr.fr
 ::1 www.casino-millioner-fr.fr
 ::1 casino-millioner.fr
@@ -147956,6 +147978,8 @@
 ::1 www.casino-sweepstakes-france.fr
 ::1 casino-tenbet.fr
 ::1 www.casino-tenbet.fr
+::1 casino-tenobet.fr
+::1 www.casino-tenobet.fr
 ::1 casino-thor.fr
 ::1 www.casino-thor.fr
 ::1 casino-thorfortune.fr
@@ -170164,6 +170188,8 @@
 ::1 www.climannerwealth.tk
 ::1 climantreesawro.tk
 ::1 www.climantreesawro.tk
+::1 climaoutletonline.fr
+::1 www.climaoutletonline.fr
 ::1 climas.online
 ::1 www.climas.online
 ::1 climascrusvermi.gq
@@ -178776,8 +178802,14 @@
 ::1 www.conforme-interieurgouv.fr
 ::1 conformite-ants.fr
 ::1 www.conformite-ants.fr
+::1 conformite-auchan.fr
+::1 www.conformite-auchan.fr
 ::1 conformite-boursorama.fr
 ::1 www.conformite-boursorama.fr
+::1 conformite-carrefour.fr
+::1 www.conformite-carrefour.fr
+::1 conformite-eleclerc.fr
+::1 www.conformite-eleclerc.fr
 ::1 conformite-fortuneo.fr
 ::1 www.conformite-fortuneo.fr
 ::1 conformite-interieurgouv.fr
@@ -182718,6 +182750,8 @@
 ::1 www.coolzino-online.fr
 ::1 coolzino3.fr
 ::1 www.coolzino3.fr
+::1 coolzino8.fr
+::1 www.coolzino8.fr
 ::1 coolzinocasina.fr
 ::1 www.coolzinocasina.fr
 ::1 coolzinocasino-fr.fr
@@ -182740,6 +182774,8 @@
 ::1 www.coolzinofrance-fr.fr
 ::1 coolzinofrance.fr
 ::1 www.coolzinofrance.fr
+::1 coolzinoplay-fr.fr
+::1 www.coolzinoplay-fr.fr
 ::1 coolzinos.fr
 ::1 www.coolzinos.fr
 ::1 coolzinoscasino.fr
@@ -184088,6 +184124,8 @@
 ::1 www.cosmobet-casino.fr
 ::1 cosmobet-casinos.fr
 ::1 www.cosmobet-casinos.fr
+::1 cosmobet-online.fr
+::1 www.cosmobet-online.fr
 ::1 cosmographix.it
 ::1 www.cosmographix.it
 ::1 cosmolovonisar.ml
@@ -223058,6 +223096,8 @@
 ::1 www.dragonia-mobile.fr
 ::1 dragonia-slots.fr
 ::1 www.dragonia-slots.fr
+::1 dragonia9.fr
+::1 www.dragonia9.fr
 ::1 dragoniacasino-enligne.fr
 ::1 www.dragoniacasino-enligne.fr
 ::1 dragoniacasino-fr.fr
@@ -223068,6 +223108,10 @@
 ::1 www.dragoniacasinos.fr
 ::1 dragoniaofficial.fr
 ::1 www.dragoniaofficial.fr
+::1 dragoniaplay-fr.fr
+::1 www.dragoniaplay-fr.fr
+::1 dragoniaplay.fr
+::1 www.dragoniaplay.fr
 ::1 dragonmining.pw
 ::1 www.dragonmining.pw
 ::1 dragonmoneyfr.fr
@@ -253194,6 +253238,10 @@
 ::1 www.eurofasthostmwge52zq.biz
 ::1 eurofinsmesanalyses.fr
 ::1 www.eurofinsmesanalyses.fr
+::1 eurofortune-fr.fr
+::1 www.eurofortune-fr.fr
+::1 eurofortune6.fr
+::1 www.eurofortune6.fr
 ::1 euroglycoarrays.eu
 ::1 www.euroglycoarrays.eu
 ::1 euroholz.store
@@ -269530,6 +269578,8 @@
 ::1 www.fiscalusing.com
 ::1 fiscgouv.fr
 ::1 www.fiscgouv.fr
+::1 fischenladen.com
+::1 www.fischenladen.com
 ::1 fischenmarken.com
 ::1 www.fischenmarken.com
 ::1 fischerfashion.com
@@ -278094,6 +278144,8 @@
 ::1 www.fr-mafia.fr
 ::1 fr-mafiacasino-telecharger.fr
 ::1 www.fr-mafiacasino-telecharger.fr
+::1 fr-magicalspincasino.fr
+::1 www.fr-magicalspincasino.fr
 ::1 fr-magius.fr
 ::1 www.fr-magius.fr
 ::1 fr-maincare-solutions.fr
@@ -317978,6 +318030,8 @@
 ::1 www.handsnowanivun.tk
 ::1 handsnowconriris.ga
 ::1 www.handsnowconriris.ga
+::1 handsoapstore.com
+::1 www.handsoapstore.com
 ::1 handsoconkingroc.ga
 ::1 www.handsoconkingroc.ga
 ::1 handsoftcalricyra.cf
@@ -422078,6 +422132,8 @@
 ::1 www.loewedeutschland.de
 ::1 loewefr.fr
 ::1 www.loewefr.fr
+::1 loewefrance.fr
+::1 www.loewefrance.fr
 ::1 loeweparis.fr
 ::1 www.loeweparis.fr
 ::1 loewereplica.re
@@ -444156,6 +444212,8 @@
 ::1 www.melbeololice.gq
 ::1 melbet-casino.fr
 ::1 www.melbet-casino.fr
+::1 melbet-online.fr
+::1 www.melbet-online.fr
 ::1 melbet.cd
 ::1 www.melbet.cd
 ::1 melbetcasino.fr
@@ -467876,8 +467934,6 @@
 ::1 www.myh999000.com
 ::1 myhaikou.cn
 ::1 www.myhaikou.cn
-::1 myhanna.de
-::1 www.myhanna.de
 ::1 myharciarawsndol.tk
 ::1 www.myharciarawsndol.tk
 ::1 myhbc.com
@@ -505076,6 +505132,8 @@
 ::1 www.only-spin.fr
 ::1 only-spins-casino-fr.fr
 ::1 www.only-spins-casino-fr.fr
+::1 only-spins-fr.fr
+::1 www.only-spins-fr.fr
 ::1 only-spinss.fr
 ::1 www.only-spinss.fr
 ::1 only2leaked.co
@@ -505226,6 +505284,8 @@
 ::1 www.onlyspincasino.fr
 ::1 onlyspins-casino-fr.fr
 ::1 www.onlyspins-casino-fr.fr
+::1 onlyspins-casino.fr
+::1 www.onlyspins-casino.fr
 ::1 onlyspins-casinos.fr
 ::1 www.onlyspins-casinos.fr
 ::1 onlyspins-en-ligne.fr
@@ -535916,6 +535976,14 @@
 ::1 www.play-amo-casino.fr
 ::1 play-amocasino.fr
 ::1 www.play-amocasino.fr
+::1 play-arlequin.fr
+::1 www.play-arlequin.fr
+::1 play-betify.fr
+::1 www.play-betify.fr
+::1 play-cashed.fr
+::1 www.play-cashed.fr
+::1 play-casinia.fr
+::1 www.play-casinia.fr
 ::1 play-corgibet.fr
 ::1 www.play-corgibet.fr
 ::1 play-fina.fr
@@ -535942,6 +536010,8 @@
 ::1 www.play-one-prime.fr
 ::1 play-pods.com
 ::1 www.play-pods.com
+::1 play-posido.fr
+::1 www.play-posido.fr
 ::1 play-prime.fr
 ::1 www.play-prime.fr
 ::1 play-regal-france.fr
@@ -536824,6 +536894,8 @@
 ::1 www.plinko-casinoenligne.fr
 ::1 plinko-demo.fr
 ::1 www.plinko-demo.fr
+::1 plinko-game-fr.fr
+::1 www.plinko-game-fr.fr
 ::1 plinko-jeuxenligne.fr
 ::1 www.plinko-jeuxenligne.fr
 ::1 plinko-prediction.fr
@@ -606896,6 +606968,8 @@
 ::1 www.sancvenlisoli.cf
 ::1 sandager-sandager.dk
 ::1 www.sandager-sandager.dk
+::1 sandales-enfant.fr
+::1 www.sandales-enfant.fr
 ::1 sandales-outlet.fr
 ::1 www.sandales-outlet.fr
 ::1 sandalesaltwater.fr
@@ -650830,6 +650904,8 @@
 ::1 www.stugexderneubest.cf
 ::1 stugqd.tokyo
 ::1 www.stugqd.tokyo
+::1 stuhleangebote.com
+::1 www.stuhleangebote.com
 ::1 stuhleshop.com
 ::1 www.stuhleshop.com
 ::1 stuhlgaeng.de
@@ -671124,10 +671200,18 @@
 ::1 www.temticentloc.gq
 ::1 temtifootkellstig.cf
 ::1 www.temtifootkellstig.cf
+::1 temu-aide.fr
+::1 www.temu-aide.fr
+::1 temu-help.fr
+::1 www.temu-help.fr
 ::1 temu-nouvelle.fr
 ::1 www.temu-nouvelle.fr
+::1 temu-partenariat.fr
+::1 www.temu-partenariat.fr
 ::1 temu-seller.fr
 ::1 www.temu-seller.fr
+::1 temu-vendeurs.fr
+::1 www.temu-vendeurs.fr
 ::1 temu.pm
 ::1 www.temu.pm
 ::1 temu.re
@@ -693376,6 +693460,8 @@
 ::1 www.toyrpi.rest
 ::1 toyrube.com
 ::1 www.toyrube.com
+::1 toyrush.fr
+::1 www.toyrush.fr
 ::1 toys007.com
 ::1 www.toys007.com
 ::1 toysahoy.com
@@ -699078,6 +699164,8 @@
 ::1 www.trivfulforthquawimblect.tk
 ::1 trivgo.co.uk
 ::1 www.trivgo.co.uk
+::1 trivio-handel.de
+::1 www.trivio-handel.de
 ::1 trivnetelewan.tk
 ::1 www.trivnetelewan.tk
 ::1 trivpakerpprecun.cf
@@ -755742,6 +755830,8 @@
 ::1 www.werkzeugefurprofis.com
 ::1 werkzeugeholz.de
 ::1 www.werkzeugeholz.de
+::1 werkzeugerasenmaher.de
+::1 www.werkzeugerasenmaher.de
 ::1 werkzeugheld24.de
 ::1 www.werkzeugheld24.de
 ::1 werkzeugkammer.com

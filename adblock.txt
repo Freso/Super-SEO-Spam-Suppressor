@@ -49431,6 +49431,7 @@
 ||avendresalouer.fr^$document
 ||avene-fr.fr^$document
 ||avenefr.fr^$document
+||avenefrance.fr^$document
 ||avenes.at^$document
 ||avenexco.com^$document
 ||avenging.best^$document
@@ -51470,6 +51471,8 @@
 ||backfiripanali.ga^$document
 ||backflattabcore.cf^$document
 ||backfoottama.tk^$document
+||backformen-onsale.com^$document
+||backformen-shop.com^$document
 ||backforwebsgetu.ga^$document
 ||backfreefisulit.tk^$document
 ||backfumosaraca.cf^$document
@@ -57726,6 +57729,7 @@
 ||betwin-casino.fr^$document
 ||betwin360.fr^$document
 ||betwin360casino.fr^$document
+||betwinner-casino.fr^$document
 ||betwinner-ua.com^$document
 ||betwinner-ukraine.com^$document
 ||betwinnercasino.fr^$document
@@ -57873,6 +57877,7 @@
 ||beyswapsubte.cf^$document
 ||beyyhj.bar^$document
 ||bezavedilen.tk^$document
+||beze.co^$document
 ||bezhao1p13.com^$document
 ||beziehungspersoenlichkeit.de^$document
 ||bezirkslandfrauen-fmtk.de^$document
@@ -70394,12 +70399,14 @@
 ||caanland.my.id^$document
 ||caashed.fr^$document
 ||caasino777.fr^$document
+||caasinostars.fr^$document
 ||caasinozer-fr.fr^$document
 ||caasinozer.fr^$document
 ||caasqk.tokyo^$document
 ||caatlantiquevendee.fr^$document
 ||caayrvd.tokyo^$document
 ||caazeus.fr^$document
+||cab-outlet.fr^$document
 ||cab4xko.tokyo^$document
 ||cabaconciapros.ga^$document
 ||cabaia-france.fr^$document
@@ -73776,6 +73783,7 @@
 ||casino-betriviera.fr^$document
 ||casino-betsio.fr^$document
 ||casino-betting-news.fr^$document
+||casino-betwinner.fr^$document
 ||casino-bety.fr^$document
 ||casino-betzino.fr^$document
 ||casino-blitz.fr^$document
@@ -73786,6 +73794,7 @@
 ||casino-candyspinz.fr^$document
 ||casino-captainjack.fr^$document
 ||casino-casea.fr^$document
+||casino-casinia.fr^$document
 ||casino-casinoextra.fr^$document
 ||casino-casinolab.fr^$document
 ||casino-casinozer-fr.fr^$document
@@ -73797,6 +73806,7 @@
 ||casino-classic.fr^$document
 ||casino-clic.fr^$document
 ||casino-coin.fr^$document
+||casino-cosmobet.fr^$document
 ||casino-crazyking.fr^$document
 ||casino-cresus-enligne.fr^$document
 ||casino-crownplay.fr^$document
@@ -73901,6 +73911,7 @@
 ||casino-manga.fr^$document
 ||casino-mega-dice.fr^$document
 ||casino-megawin.fr^$document
+||casino-melbet.fr^$document
 ||casino-millioner-fr.fr^$document
 ||casino-millioner.fr^$document
 ||casino-millionz-france.fr^$document
@@ -73980,6 +73991,7 @@
 ||casino-superspin.fr^$document
 ||casino-sweepstakes-france.fr^$document
 ||casino-tenbet.fr^$document
+||casino-tenobet.fr^$document
 ||casino-thor.fr^$document
 ||casino-thorfortune.fr^$document
 ||casino-tikitaka.fr^$document
@@ -85084,6 +85096,7 @@
 ||climanernired.cf^$document
 ||climannerwealth.tk^$document
 ||climantreesawro.tk^$document
+||climaoutletonline.fr^$document
 ||climas.online^$document
 ||climascrusvermi.gq^$document
 ||climatecontrolengineering.com^$document
@@ -89390,7 +89403,10 @@
 ||conformcashier.com^$document
 ||conforme-interieurgouv.fr^$document
 ||conformite-ants.fr^$document
+||conformite-auchan.fr^$document
 ||conformite-boursorama.fr^$document
+||conformite-carrefour.fr^$document
+||conformite-eleclerc.fr^$document
 ||conformite-fortuneo.fr^$document
 ||conformite-interieurgouv.fr^$document
 ||conformite-lbp.fr^$document
@@ -91361,6 +91377,7 @@
 ||coolzino-france-fr.fr^$document
 ||coolzino-online.fr^$document
 ||coolzino3.fr^$document
+||coolzino8.fr^$document
 ||coolzinocasina.fr^$document
 ||coolzinocasino-fr.fr^$document
 ||coolzinocasino1.fr^$document
@@ -91372,6 +91389,7 @@
 ||coolzinofr1.fr^$document
 ||coolzinofrance-fr.fr^$document
 ||coolzinofrance.fr^$document
+||coolzinoplay-fr.fr^$document
 ||coolzinos.fr^$document
 ||coolzinoscasino.fr^$document
 ||coolzy.com^$document
@@ -92046,6 +92064,7 @@
 ||cosmo96decreas.kim^$document
 ||cosmobet-casino.fr^$document
 ||cosmobet-casinos.fr^$document
+||cosmobet-online.fr^$document
 ||cosmographix.it^$document
 ||cosmolovonisar.ml^$document
 ||cosmopolian.fr^$document
@@ -111531,11 +111550,14 @@
 ||dragonia-game.fr^$document
 ||dragonia-mobile.fr^$document
 ||dragonia-slots.fr^$document
+||dragonia9.fr^$document
 ||dragoniacasino-enligne.fr^$document
 ||dragoniacasino-fr.fr^$document
 ||dragoniacasino.fr^$document
 ||dragoniacasinos.fr^$document
 ||dragoniaofficial.fr^$document
+||dragoniaplay-fr.fr^$document
+||dragoniaplay.fr^$document
 ||dragonmining.pw^$document
 ||dragonmoneyfr.fr^$document
 ||dragonmoneys.fr^$document
@@ -126599,6 +126621,8 @@
 ||eurofasthost0c2mrwaa.biz^$document
 ||eurofasthostmwge52zq.biz^$document
 ||eurofinsmesanalyses.fr^$document
+||eurofortune-fr.fr^$document
+||eurofortune6.fr^$document
 ||euroglycoarrays.eu^$document
 ||euroholz.store^$document
 ||euroidol.fr^$document
@@ -134767,6 +134791,7 @@
 ||fisbsardegna.org^$document
 ||fiscalusing.com^$document
 ||fiscgouv.fr^$document
+||fischenladen.com^$document
 ||fischenmarken.com^$document
 ||fischerfashion.com^$document
 ||fischestwallpathea.gq^$document
@@ -139049,6 +139074,7 @@
 ||fr-madnix.fr^$document
 ||fr-mafia.fr^$document
 ||fr-mafiacasino-telecharger.fr^$document
+||fr-magicalspincasino.fr^$document
 ||fr-magius.fr^$document
 ||fr-maincare-solutions.fr^$document
 ||fr-malina.fr^$document
@@ -158991,6 +159017,7 @@
 ||handsmyselfslearn.biz^$document
 ||handsnowanivun.tk^$document
 ||handsnowconriris.ga^$document
+||handsoapstore.com^$document
 ||handsoconkingroc.ga^$document
 ||handsoftcalricyra.cf^$document
 ||handsortcountdeckchi.ml^$document
@@ -211041,6 +211068,7 @@
 ||loewe.co.at^$document
 ||loewedeutschland.de^$document
 ||loewefr.fr^$document
+||loewefrance.fr^$document
 ||loeweparis.fr^$document
 ||loewereplica.re^$document
 ||lof.my.id^$document
@@ -222080,6 +222108,7 @@
 ||melbcosmupeplubus.ml^$document
 ||melbeololice.gq^$document
 ||melbet-casino.fr^$document
+||melbet-online.fr^$document
 ||melbet.cd^$document
 ||melbetcasino.fr^$document
 ||melbets.fr^$document
@@ -233940,7 +233969,6 @@
 ||myh984543.com^$document
 ||myh999000.com^$document
 ||myhaikou.cn^$document
-||myhanna.de^$document
 ||myharciarawsndol.tk^$document
 ||myhbc.com^$document
 ||myhbyz.cyou^$document
@@ -252540,6 +252568,7 @@
 ||only-shoes.fr^$document
 ||only-spin.fr^$document
 ||only-spins-casino-fr.fr^$document
+||only-spins-fr.fr^$document
 ||only-spinss.fr^$document
 ||only2leaked.co^$document
 ||only4leaked.co^$document
@@ -252615,6 +252644,7 @@
 ||onlyspin1.fr^$document
 ||onlyspincasino.fr^$document
 ||onlyspins-casino-fr.fr^$document
+||onlyspins-casino.fr^$document
 ||onlyspins-casinos.fr^$document
 ||onlyspins-en-ligne.fr^$document
 ||onlyspins-enligne.fr^$document
@@ -267960,6 +267990,10 @@
 ||plaxesmacano.ga^$document
 ||play-amo-casino.fr^$document
 ||play-amocasino.fr^$document
+||play-arlequin.fr^$document
+||play-betify.fr^$document
+||play-cashed.fr^$document
+||play-casinia.fr^$document
 ||play-corgibet.fr^$document
 ||play-fina.fr^$document
 ||play-fivezerosix-online.com^$document
@@ -267973,6 +268007,7 @@
 ||play-magneticslots.fr^$document
 ||play-one-prime.fr^$document
 ||play-pods.com^$document
+||play-posido.fr^$document
 ||play-prime.fr^$document
 ||play-regal-france.fr^$document
 ||play-regalcasino.fr^$document
@@ -268414,6 +268449,7 @@
 ||plinko-bonuscasino.fr^$document
 ||plinko-casinoenligne.fr^$document
 ||plinko-demo.fr^$document
+||plinko-game-fr.fr^$document
 ||plinko-jeuxenligne.fr^$document
 ||plinko-prediction.fr^$document
 ||plinkobonus.fr^$document
@@ -303450,6 +303486,7 @@
 ||sanctusquithicriduck.tk^$document
 ||sancvenlisoli.cf^$document
 ||sandager-sandager.dk^$document
+||sandales-enfant.fr^$document
 ||sandales-outlet.fr^$document
 ||sandalesaltwater.fr^$document
 ||sandalesetrobes.fr^$document
@@ -325417,6 +325454,7 @@
 ||stugdunnistcomte.tk^$document
 ||stugexderneubest.cf^$document
 ||stugqd.tokyo^$document
+||stuhleangebote.com^$document
 ||stuhleshop.com^$document
 ||stuhlgaeng.de^$document
 ||stuhrlingfrance.fr^$document
@@ -335564,8 +335602,12 @@
 ||temticarhoafulrei.tk^$document
 ||temticentloc.gq^$document
 ||temtifootkellstig.cf^$document
+||temu-aide.fr^$document
+||temu-help.fr^$document
 ||temu-nouvelle.fr^$document
+||temu-partenariat.fr^$document
 ||temu-seller.fr^$document
+||temu-vendeurs.fr^$document
 ||temu.pm^$document
 ||temu.re^$document
 ||temu.tf^$document
@@ -346690,6 +346732,7 @@
 ||toyropubdi.gq^$document
 ||toyrpi.rest^$document
 ||toyrube.com^$document
+||toyrush.fr^$document
 ||toys007.com^$document
 ||toysahoy.com^$document
 ||toysale.xyz^$document
@@ -349541,6 +349584,7 @@
 ||trivellicelli.cf^$document
 ||trivfulforthquawimblect.tk^$document
 ||trivgo.co.uk^$document
+||trivio-handel.de^$document
 ||trivnetelewan.tk^$document
 ||trivpakerpprecun.cf^$document
 ||trivraderblenrai.tk^$document
@@ -377873,6 +377917,7 @@
 ||werkzeugebillig.com^$document
 ||werkzeugefurprofis.com^$document
 ||werkzeugeholz.de^$document
+||werkzeugerasenmaher.de^$document
 ||werkzeugheld24.de^$document
 ||werkzeugkammer.com^$document
 ||werkzeugland.com^$document
