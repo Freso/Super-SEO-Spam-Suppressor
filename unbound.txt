@@ -38146,7 +38146,6 @@ local-zone: "alpatdispsandganet.gq" always_refuse
 local-zone: "alpatubelllen.cf" always_refuse
 local-zone: "alpauhiggting.tk" always_refuse
 local-zone: "alpaysiometfia.ml" always_refuse
-local-zone: "alpbeat.com" always_refuse
 local-zone: "alpebitwara.cf" always_refuse
 local-zone: "alpecfedisvu.cf" always_refuse
 local-zone: "alpeconbewin.cf" always_refuse
@@ -51249,6 +51248,7 @@ local-zone: "bacgayleatitla.tk" always_refuse
 local-zone: "bacgiosparfida.tk" always_refuse
 local-zone: "bach-sr.dk" always_refuse
 local-zone: "bachandborgcont.tk" always_refuse
+local-zone: "bacharmohamed.com" always_refuse
 local-zone: "bacharrapulcuitof.tk" always_refuse
 local-zone: "bacharvootehar.tk" always_refuse
 local-zone: "bachatafrenchkiss.com" always_refuse
@@ -72191,6 +72191,7 @@ local-zone: "capidhouser.com" always_refuse
 local-zone: "capidhouser.medium.com" always_refuse
 local-zone: "capidhouser.mobi" always_refuse
 local-zone: "capigeon.info" always_refuse
+local-zone: "capitagains.net" always_refuse
 local-zone: "capital-bltd.net" always_refuse
 local-zone: "capital-rvg.com" always_refuse
 local-zone: "capital.fr" always_refuse
@@ -76377,6 +76378,7 @@ local-zone: "cellulefraudecanorddefrance.fr" always_refuse
 local-zone: "cellutissue.com" always_refuse
 local-zone: "cellwater.pt" always_refuse
 local-zone: "cellwatersweekways.rest" always_refuse
+local-zone: "celmak.de" always_refuse
 local-zone: "celmenaronavque.cf" always_refuse
 local-zone: "celmistli.tk" always_refuse
 local-zone: "celnamabma.ga" always_refuse
@@ -76456,6 +76458,7 @@ local-zone: "cemgecachiphala.ml" always_refuse
 local-zone: "cemgkq.tokyo" always_refuse
 local-zone: "cemisneudi.cf" always_refuse
 local-zone: "cemjku.rest" always_refuse
+local-zone: "cemmotoculture.fr" always_refuse
 local-zone: "cemoaspontes.es" always_refuse
 local-zone: "cemofulrezus.ml" always_refuse
 local-zone: "cemormicheck.tk" always_refuse
@@ -80134,6 +80137,7 @@ local-zone: "chielibphomendchlor.ml" always_refuse
 local-zone: "chielopertiaprev.cf" always_refuse
 local-zone: "chielovirahea.tk" always_refuse
 local-zone: "chiemestingsafirid.tk" always_refuse
+local-zone: "chiemgaupellets.com" always_refuse
 local-zone: "chienvoyageur.fr" always_refuse
 local-zone: "chienycarkere.gq" always_refuse
 local-zone: "chiepalenvarec.tk" always_refuse
@@ -100825,7 +100829,6 @@ local-zone: "de-sachwerk.com" always_refuse
 local-zone: "de-smuller.nl" always_refuse
 local-zone: "de-telegrcn.org" always_refuse
 local-zone: "de-tero.com" always_refuse
-local-zone: "de-tonies.com" always_refuse
 local-zone: "de-toy.com" always_refuse
 local-zone: "de-tsch.eu" always_refuse
 local-zone: "de-vivobarefoots.com" always_refuse
@@ -101463,7 +101466,6 @@ local-zone: "deeze.fr" always_refuse
 local-zone: "defabodhtemul.ga" always_refuse
 local-zone: "defactor.eu" always_refuse
 local-zone: "defacycgui.tk" always_refuse
-local-zone: "defahrrad.com" always_refuse
 local-zone: "defahrradzubehor.com" always_refuse
 local-zone: "defalmughhipti.tk" always_refuse
 local-zone: "defalnestne.tk" always_refuse
@@ -101813,6 +101815,7 @@ local-zone: "dekorationsmeister.com" always_refuse
 local-zone: "dekorawimbrup.tk" always_refuse
 local-zone: "dekorelectrique.fr" always_refuse
 local-zone: "dekorenmarkt.nl" always_refuse
+local-zone: "dekorivar.com" always_refuse
 local-zone: "dekrafrance.fr" always_refuse
 local-zone: "dekstophut.com" always_refuse
 local-zone: "dekunst.eu" always_refuse
@@ -111758,6 +111761,7 @@ local-zone: "drexchardgambwhibarkie.tk" always_refuse
 local-zone: "drexcibeport.gq" always_refuse
 local-zone: "drexelone.net" always_refuse
 local-zone: "drexjacdyaricitdi.ml" always_refuse
+local-zone: "drexlerbreholz.de" always_refuse
 local-zone: "drexovchihy.tk" always_refuse
 local-zone: "drezia.com" always_refuse
 local-zone: "drezni.tokyo" always_refuse
@@ -119123,6 +119127,7 @@ local-zone: "elektrosautomatika.lt" always_refuse
 local-zone: "elektrosensibilitaet.com" always_refuse
 local-zone: "elektroservice-24.de" always_refuse
 local-zone: "elektrosparkvien.com" always_refuse
+local-zone: "elektrovento.de" always_refuse
 local-zone: "elektrovia.de" always_refuse
 local-zone: "elektrykkafel.pl" always_refuse
 local-zone: "elelfeewafan.tk" always_refuse
@@ -136549,7 +136554,6 @@ local-zone: "fnljhn.shop" always_refuse
 local-zone: "fnljjf.bar" always_refuse
 local-zone: "fnllpm.bar" always_refuse
 local-zone: "fnloe2u.work" always_refuse
-local-zone: "fnlovesk.best" always_refuse
 local-zone: "fnlujp.tokyo" always_refuse
 local-zone: "fnlzhgi.bar" always_refuse
 local-zone: "fnmccw.rest" always_refuse
@@ -139101,7 +139105,6 @@ local-zone: "framevexisvanla.gq" always_refuse
 local-zone: "frameworkilluminatedcredulity.com" always_refuse
 local-zone: "frameworknephew.com" always_refuse
 local-zone: "frameworkprogenybreastfeeding.com" always_refuse
-local-zone: "framezegame.com" always_refuse
 local-zone: "framfaipagerre.cf" always_refuse
 local-zone: "framimvaverredif.tk" always_refuse
 local-zone: "framinggreeting.com" always_refuse
@@ -163339,6 +163342,7 @@ local-zone: "heizungfachhandel.com" always_refuse
 local-zone: "heizungonlineshop.com" always_refuse
 local-zone: "heizungs-solar-webshop.de" always_refuse
 local-zone: "heizungselement.com" always_refuse
+local-zone: "heizungsinsel.de" always_refuse
 local-zone: "heizungsolar.com" always_refuse
 local-zone: "heizungstechnik-online.de" always_refuse
 local-zone: "heizungstechworld.com" always_refuse
@@ -194882,6 +194886,7 @@ local-zone: "klamlasuclira.cf" always_refuse
 local-zone: "klamottenscheune.de" always_refuse
 local-zone: "klangatem.com" always_refuse
 local-zone: "klanghimmel.com" always_refuse
+local-zone: "klangleiste.com" always_refuse
 local-zone: "klanua.tk" always_refuse
 local-zone: "klapaq.tokyo" always_refuse
 local-zone: "klapkikubota.eu" always_refuse
@@ -194957,8 +194962,10 @@ local-zone: "klehacpawhodi.tk" always_refuse
 local-zone: "klehafogesemco.gq" always_refuse
 local-zone: "klehdeoplucballsi.ga" always_refuse
 local-zone: "kleider.pw" always_refuse
+local-zone: "kleiderweltboutique.com" always_refuse
 local-zone: "kleidungangebote.com" always_refuse
 local-zone: "kleidungfrilufts.com" always_refuse
+local-zone: "klein-brennstoffe.com" always_refuse
 local-zone: "klein-shop.de" always_refuse
 local-zone: "kleinanzeiqen-verkauf.de" always_refuse
 local-zone: "kleinbrennholzhandel.de" always_refuse
@@ -199673,6 +199680,7 @@ local-zone: "lafnubofinrai.tk" always_refuse
 local-zone: "lafog.bar" always_refuse
 local-zone: "lafoiefouille.fr" always_refuse
 local-zone: "lafolie88.myshopify.com" always_refuse
+local-zone: "lafoliedudiddl.myshopify.com" always_refuse
 local-zone: "lafonsabangchiro.tk" always_refuse
 local-zone: "lafontaine.finance" always_refuse
 local-zone: "lafoo3j.shop" always_refuse
@@ -206781,6 +206789,7 @@ local-zone: "liewernicitoni.ga" always_refuse
 local-zone: "liewheripamu.tk" always_refuse
 local-zone: "liewinmotola.cf" always_refuse
 local-zone: "liewoocenning.tk" always_refuse
+local-zone: "liewoodd.shop" always_refuse
 local-zone: "liexbg.cyou" always_refuse
 local-zone: "liexingsokal.tk" always_refuse
 local-zone: "liexjws.tokyo" always_refuse
@@ -221587,6 +221596,7 @@ local-zone: "meinkellerserver.xyz" always_refuse
 local-zone: "meinkofferde.com" always_refuse
 local-zone: "meinotfuruggtryper.tk" always_refuse
 local-zone: "meinoy.xyz" always_refuse
+local-zone: "meinperfekterlebenslauf.de" always_refuse
 local-zone: "meinradladen.com" always_refuse
 local-zone: "meinrechneronline.de" always_refuse
 local-zone: "meinstant.online" always_refuse
@@ -222045,7 +222055,6 @@ local-zone: "menidacorlade.cf" always_refuse
 local-zone: "menido.de" always_refuse
 local-zone: "meniliwesli.tk" always_refuse
 local-zone: "menily.com" always_refuse
-local-zone: "menilyshop.com" always_refuse
 local-zone: "menimorchase.tk" always_refuse
 local-zone: "meninnerara.ml" always_refuse
 local-zone: "meniraphyty.ga" always_refuse
@@ -229934,7 +229943,6 @@ local-zone: "mosaicfinance-client.fr" always_refuse
 local-zone: "mosaicocesena.it" always_refuse
 local-zone: "mosaik-aarhus.dk" always_refuse
 local-zone: "mosaik-invest.com" always_refuse
-local-zone: "mosalesvs.best" always_refuse
 local-zone: "mosandov.xyz" always_refuse
 local-zone: "mosank.xyz" always_refuse
 local-zone: "mosartacarfo.ml" always_refuse
@@ -239650,7 +239658,6 @@ local-zone: "newlucky.fr" always_refuse
 local-zone: "newlystreaming.xyz" always_refuse
 local-zone: "newmatrixvibes.xyz" always_refuse
 local-zone: "newmfdo.tokyo" always_refuse
-local-zone: "newmodstrom.com" always_refuse
 local-zone: "newmumbbrawigobap.ml" always_refuse
 local-zone: "newmusic.ai" always_refuse
 local-zone: "newnaepepowri.tk" always_refuse
@@ -246518,6 +246525,7 @@ local-zone: "nutviforouswork.tk" always_refuse
 local-zone: "nutweavihealna.ga" always_refuse
 local-zone: "nutween.my.id" always_refuse
 local-zone: "nuty.my.id" always_refuse
+local-zone: "nutzholz.com" always_refuse
 local-zone: "nutzrestocalditan.cf" always_refuse
 local-zone: "nutzrubefwocovak.cf" always_refuse
 local-zone: "nuujz3w.work" always_refuse
@@ -262420,6 +262428,7 @@ local-zone: "pelletkraft.de" always_refuse
 local-zone: "pelletopia.de" always_refuse
 local-zone: "pelletor.at" always_refuse
 local-zone: "pelletpoint77gmbh.de" always_refuse
+local-zone: "pellets-gmbh24.de" always_refuse
 local-zone: "pellets-maschinen.de" always_refuse
 local-zone: "pellets-skog.com" always_refuse
 local-zone: "pelletshoponline.com" always_refuse
@@ -264086,6 +264095,7 @@ local-zone: "pfafbumpgelepoten.tk" always_refuse
 local-zone: "pfafechmemhand.tk" always_refuse
 local-zone: "pfahhp.tokyo" always_refuse
 local-zone: "pfahvq.tokyo" always_refuse
+local-zone: "pfalzpellet24.de" always_refuse
 local-zone: "pfanepanextec.tk" always_refuse
 local-zone: "pfannenblech.eu" always_refuse
 local-zone: "pfayzt.bar" always_refuse
@@ -272863,7 +272873,6 @@ local-zone: "pricarpilbergtel.tk" always_refuse
 local-zone: "priccontalinra.ml" always_refuse
 local-zone: "price-prime.fr" always_refuse
 local-zone: "pricealertin.com" always_refuse
-local-zone: "priceannihilator.com" always_refuse
 local-zone: "priceheatnoc.tk" always_refuse
 local-zone: "pricemachine.se" always_refuse
 local-zone: "pricenawcaportmoong.ga" always_refuse
@@ -275171,7 +275180,6 @@ local-zone: "promunatexovex.cf" always_refuse
 local-zone: "promunaworfan.cf" always_refuse
 local-zone: "promunleuclimal.tk" always_refuse
 local-zone: "promununpite.ga" always_refuse
-local-zone: "promusicgearstore.com" always_refuse
 local-zone: "promwarsstealriadaggeo.tk" always_refuse
 local-zone: "promweb.eu" always_refuse
 local-zone: "promwheame.ga" always_refuse
@@ -282421,6 +282429,7 @@ local-zone: "quetresdescminggar.ga" always_refuse
 local-zone: "quetrigaren.tk" always_refuse
 local-zone: "quetripatinel.ga" always_refuse
 local-zone: "quetrucdawdclerinra.gq" always_refuse
+local-zone: "quetschgut.com" always_refuse
 local-zone: "quetulirumo.cf" always_refuse
 local-zone: "queturliepiera.tk" always_refuse
 local-zone: "quetuthorestdramle.ml" always_refuse
@@ -302455,6 +302464,7 @@ local-zone: "sale-konferencyjne.info" always_refuse
 local-zone: "sale-live.com" always_refuse
 local-zone: "sale-meds.com" always_refuse
 local-zone: "sale-onlines.shop" always_refuse
+local-zone: "sale-perfume.com" always_refuse
 local-zone: "sale-scape.de" always_refuse
 local-zone: "sale22.xyz" always_refuse
 local-zone: "sale33.xyz" always_refuse
@@ -302501,6 +302511,7 @@ local-zone: "saletipentua.ml" always_refuse
 local-zone: "saletlilecen.cf" always_refuse
 local-zone: "saleup-backend.xyz" always_refuse
 local-zone: "salewa-cz-2026.myshoplaza.com" always_refuse
+local-zone: "salewawanderschuhe.de" always_refuse
 local-zone: "saleweetsuvansubt.tk" always_refuse
 local-zone: "salewidafsi.tk" always_refuse
 local-zone: "saleworkshopequip.com" always_refuse
@@ -308150,7 +308161,6 @@ local-zone: "sepireggendve.gq" always_refuse
 local-zone: "sepivenvipass.ga" always_refuse
 local-zone: "sepiyt.tokyo" always_refuse
 local-zone: "sepjacourca.tk" always_refuse
-local-zone: "sepkicks.com" always_refuse
 local-zone: "seplingvercachandthest.tk" always_refuse
 local-zone: "seplisfawntor.info" always_refuse
 local-zone: "sepoceworhtira.ga" always_refuse
@@ -310447,6 +310457,7 @@ local-zone: "sgefgalltadoctni.tk" always_refuse
 local-zone: "sgefkidcibartu.ga" always_refuse
 local-zone: "sgefnawatersca.tk" always_refuse
 local-zone: "sgel.dk" always_refuse
+local-zone: "sgelectrics24.com" always_refuse
 local-zone: "sgen-espace-client.fr" always_refuse
 local-zone: "sgenacexberna.cf" always_refuse
 local-zone: "sgeneinfoclients.fr" always_refuse
@@ -349672,7 +349683,6 @@ local-zone: "trustmeds24.com" always_refuse
 local-zone: "trustmedz.com" always_refuse
 local-zone: "trustonlinepharmacy.com" always_refuse
 local-zone: "trustpharm.to" always_refuse
-local-zone: "trustpharmsonline.com" always_refuse
 local-zone: "trustpilot-fr.fr" always_refuse
 local-zone: "trustss.com" always_refuse
 local-zone: "trustup.online" always_refuse
@@ -355771,6 +355781,7 @@ local-zone: "underg.tokyo" always_refuse
 local-zone: "undergoriskreality.com" always_refuse
 local-zone: "undergroundunwisecrochet.com" always_refuse
 local-zone: "underhorsed.best" always_refuse
+local-zone: "underklan.com" always_refuse
 local-zone: "undermanned.site" always_refuse
 local-zone: "underningmus.gq" always_refuse
 local-zone: "underoverbet.xyz" always_refuse
@@ -374126,6 +374137,7 @@ local-zone: "waltejarkoagas.ml" always_refuse
 local-zone: "walter-fliesen-gmbh.de" always_refuse
 local-zone: "waltercapableeighty.com" always_refuse
 local-zone: "waltergotschke.de" always_refuse
+local-zone: "walterunline.com" always_refuse
 local-zone: "walterwolf2.cn" always_refuse
 local-zone: "walthallms.org" always_refuse
 local-zone: "walthamford.com" always_refuse
@@ -374495,6 +374507,7 @@ local-zone: "warmagapa.tk" always_refuse
 local-zone: "warmawawohelp.tk" always_refuse
 local-zone: "warmblesadwraspig.tk" always_refuse
 local-zone: "warmdisraymar.tk" always_refuse
+local-zone: "warmeholz.com" always_refuse
 local-zone: "warmeholze.de" always_refuse
 local-zone: "warmeholzhaus.com" always_refuse
 local-zone: "warmeluxe.com" always_refuse
@@ -380415,6 +380428,7 @@ local-zone: "witsea.cn" always_refuse
 local-zone: "witshop.ch" always_refuse
 local-zone: "witstandfridge.com" always_refuse
 local-zone: "wittdistthebirpa.ml" always_refuse
+local-zone: "witteler-maschinen.com" always_refuse
 local-zone: "wittelsheimholz.com" always_refuse
 local-zone: "witten-berg.de" always_refuse
 local-zone: "wittering.website" always_refuse
