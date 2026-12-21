@@ -31024,6 +31024,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.abonnement-sfr.fr/*
 *://*.abonnement-smartersiptv.fr/*
 *://*.abonnement-smartoneiptv.fr/*
+*://*.abonnement-status.fr/*
 *://*.abonnement-support.fr/*
 *://*.abonnement-suspension.fr/*
 *://*.abonnement-verif.fr/*
@@ -39522,6 +39523,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ameli-regularisation.fr/*
 *://*.ameli-regularisations.fr/*
 *://*.ameli-relance.fr/*
+*://*.ameli-remb.fr/*
 *://*.ameli-remboursement-en-attente.fr/*
 *://*.ameli-remboursement.fr/*
 *://*.ameli-remplacement.fr/*
@@ -61414,7 +61416,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.blatwerguhatchslov.ml/*
 *://*.blaudonau.de/*
 *://*.blauer-engel-koeln.de/*
-*://*.blaunexus.inc/*
 *://*.blaupause-leipzig.shop/*
 *://*.blayshopart.dk/*
 *://*.blazabpleasre.tk/*
@@ -65223,6 +65224,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.brakwh.tokyo/*
 *://*.bralanim.xyz/*
 *://*.braldartsentpackdevo.ml/*
+*://*.bralettesstore.com/*
 *://*.bralinesidpec.ml/*
 *://*.bralnesseds.com/*
 *://*.bralpartgambvalome.ga/*
@@ -65763,6 +65765,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.brennholzhaus.com/*
 *://*.brennholzhaus.de/*
 *://*.brennholzhochwald-de.com/*
+*://*.brennholzhof-marktzeuln.de/*
 *://*.brennholzkamin.de/*
 *://*.brennholzkontorscharf.de/*
 *://*.brennholzmeister.de/*
@@ -134233,6 +134236,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.finances-publique.fr/*
 *://*.finances-verbalisations.fr/*
 *://*.financesgouv.fr/*
+*://*.financesgouvunity.fr/*
 *://*.financesky.cn/*
 *://*.financespublique.fr/*
 *://*.financetime.xyz/*
@@ -145983,6 +145987,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.gebetszeiten.fr/*
 *://*.gebevotisphi.ga/*
 *://*.gebfjt.tokyo/*
+*://*.gebiedgakusei.fr/*
 *://*.gebigswilxibe.cf/*
 *://*.gebigswilxibe.ml/*
 *://*.gebinharpkneepir.gq/*
@@ -154425,6 +154430,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.grillale.com/*
 *://*.grillantalya-detmold.de/*
 *://*.grillausrustung.com/*
+*://*.grillen-shop.com/*
 *://*.grillent.com/*
 *://*.grillfleisch-spezialist.de/*
 *://*.grillflix.de/*
@@ -163576,7 +163582,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.heiz-oel24.com/*
 *://*.heiz-partner24.de/*
 *://*.heizara.de/*
-*://*.heizbedarf24.com/*
 *://*.heizco.de/*
 *://*.heizdirekt.de/*
 *://*.heizela.de/*
@@ -293221,7 +293226,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.revibatic.ga/*
 *://*.review-prime.fr/*
 *://*.reviewpunt.nl/*
-*://*.reviews.shopelectro.shop/*
 *://*.reviewtrustedonline.com/*
 *://*.revifessiotrol.tk/*
 *://*.revilnineril.gq/*
@@ -321201,6 +321205,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.sportazacasinofr.fr/*
 *://*.sportazacasinofrance.fr/*
 *://*.sportazacasinos.fr/*
+*://*.sportbagsshop.com/*
 *://*.sportbet-casino.fr/*
 *://*.sportbetcasino.fr/*
 *://*.sportbible.com/*
@@ -327302,6 +327307,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.super-profitsplus.com/*
 *://*.super-slots-cazino.ru/*
 *://*.super-tester.de/*
+*://*.super-u-cooperative.fr/*
 *://*.super-u-perdis.fr/*
 *://*.super-u-u.fr/*
 *://*.super-u.yt/*
@@ -392711,7 +392717,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.yalinag.xyz/*
 *://*.yalksh.tokyo/*
 *://*.yalmljo.tokyo/*
-*://*.yalovakameragunespaneli.com/*
 *://*.yalta.agency/*
 *://*.yamaha-one25.de/*
 *://*.yamari.info/*
