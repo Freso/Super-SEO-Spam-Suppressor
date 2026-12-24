@@ -7883,7 +7883,6 @@
 ||24-fahrradladen.com^$document
 ||24-modellstore.com^$document
 ||24-na-7.ru^$document
-||24-pharm.com^$document
 ||24-rabat.pl^$document
 ||24027bi.cyou^$document
 ||2404981.com^$document
@@ -46455,7 +46454,6 @@
 ||asics-outlet-france.fr^$document
 ||asics-outlet.fr^$document
 ||asics-outletfrance.fr^$document
-||asics-sale.de^$document
 ||asics-soldes.fr^$document
 ||asics-store.fr^$document
 ||asicscipohungary.com^$document
@@ -53756,7 +53754,6 @@
 ||bausolewate.cf^$document
 ||bausourdestlormaras.ml^$document
 ||baustellenbedarfrabatt.com^$document
-||baustoffe-sales.com^$document
 ||baustoffekaufen.com^$document
 ||baustoffestore.com^$document
 ||baustoffstore.com^$document
@@ -65741,7 +65738,6 @@
 ||brenner-berlin.com^$document
 ||brennholz-anhaenger.de^$document
 ||brennholz-brennstoff.com^$document
-||brennholz-emsland.de^$document
 ||brennholz-forstservice-gilbert.de^$document
 ||brennholz-friedrich.com^$document
 ||brennholz-hans.de^$document
@@ -72346,6 +72342,7 @@
 ||capitalcourtage.com^$document
 ||capitaldealwarquestions.bar^$document
 ||capitaledelagalaxie.com^$document
+||capitalexpressmetatrade.net^$document
 ||capitalfrance.fr^$document
 ||capitalgiftsoutlet.com^$document
 ||capitalonei.com^$document
@@ -84820,6 +84817,7 @@
 ||clevelamov.gq^$document
 ||clevelenan.ml^$document
 ||clevencrapfieprofnas.tk^$document
+||clever-power.de^$document
 ||clever-sport.eu^$document
 ||clever-style.de^$document
 ||cleverbite.es^$document
@@ -101350,7 +101348,6 @@
 ||decalosedes.tk^$document
 ||decanessfighsu.ga^$document
 ||decanetgui.ml^$document
-||decantersale.com^$document
 ||decants.fr^$document
 ||decapage-gommage.fr^$document
 ||decarb.xyz^$document
@@ -127412,6 +127409,7 @@
 ||ewi2r.bar^$document
 ||ewi3llf.tokyo^$document
 ||ewige-stadt-rom.info^$document
+||ewigerbund.org^$document
 ||ewihfuu.cn^$document
 ||ewihymytyb.ml^$document
 ||ewimalpopti.cf^$document
@@ -131019,7 +131017,6 @@
 ||fashiongirl24.de^$document
 ||fashioninsider.news^$document
 ||fashionjewelry.fr^$document
-||fashionlink.store^$document
 ||fashionlooks.xyz^$document
 ||fashionmax.news^$document
 ||fashionnew.it^$document
@@ -161116,6 +161113,7 @@
 ||haustechnik.deals^$document
 ||haustechnikmeine.de^$document
 ||haustetekbomotnoo.tk^$document
+||haustieralles.com^$document
 ||haustierbedarfshop.com^$document
 ||hausture.com^$document
 ||hausundwerkzeuge.store^$document
@@ -190122,6 +190120,7 @@
 ||jyvycmoozeessugra.xyz^$document
 ||jywlife.com^$document
 ||jywvwe.rest^$document
+||jywym.com^$document
 ||jywz2w.cyou^$document
 ||jyx766d.cn^$document
 ||jyxmbv.tokyo^$document
@@ -191697,6 +191696,7 @@
 ||karabukemlak.com^$document
 ||karachoursco.tk^$document
 ||karadenizteknikinsaat.com^$document
+||karaffen-de.com^$document
 ||karafiat.xyz^$document
 ||karakoseturgut.rest^$document
 ||karaleenmagno.xyz^$document
@@ -208351,7 +208351,6 @@
 ||linklihyvamor.tk^$document
 ||linklisfasi.tk^$document
 ||linklispaati.ga^$document
-||linklock.glycdolt.shop^$document
 ||linklowetapa.tk^$document
 ||linkmansyreberquai.tk^$document
 ||linkmarabidep.cf^$document
@@ -219393,7 +219392,6 @@
 ||market-research-now.com^$document
 ||market.cedarbourne.com^$document
 ||market.darrowmere.com^$document
-||market.fieldcrofton.com^$document
 ||market.galeririva.com^$document
 ||market.glenleigha.com^$document
 ||market.livaxxen.org^$document
@@ -221665,6 +221663,7 @@
 ||medxmowoticrie.tk^$document
 ||medxsowefurphiu.tk^$document
 ||medycalre.tk^$document
+||medymarkt.live^$document
 ||mee-telegram.com^$document
 ||meebmaistalfunne.cf^$document
 ||meeeherranosampdi.tk^$document
@@ -244755,6 +244754,7 @@
 ||noresuthehed.ga^$document
 ||noretechbego.gq^$document
 ||noretion.my.id^$document
+||norevia-client.io^$document
 ||norevia.io^$document
 ||norevitherecong.tk^$document
 ||norewigsu.tk^$document
@@ -254804,7 +254804,6 @@
 ||ortom.my.id^$document
 ||ortopedska-amb.si^$document
 ||ortovox-eu.shop^$document
-||ortovoxs.de^$document
 ||ortradcongistgeld.cf^$document
 ||ortragen.my.id^$document
 ||ortranercarfiro.tk^$document
@@ -287564,7 +287563,6 @@
 ||ravcuzybititi.tk^$document
 ||raven-industries.buzz^$document
 ||ravenburger.fr^$document
-||ravenciax.shop^$document
 ||ravenholm.dk^$document
 ||ravenloumo.tk^$document
 ||ravenna-sexysexytime.space^$document
@@ -305555,6 +305553,7 @@
 ||scheherasade.eu^$document
 ||scheinder.fr^$document
 ||scheinen.xyz^$document
+||scheitholz.store^$document
 ||schelahstalolzie.cf^$document
 ||schelassochecri.tk^$document
 ||schelconocsi.tk^$document
@@ -311105,6 +311104,7 @@
 ||sgefkidcibartu.ga^$document
 ||sgefnawatersca.tk^$document
 ||sgel.dk^$document
+||sgelectrics.de^$document
 ||sgelectrics24.com^$document
 ||sgen-espace-client.fr^$document
 ||sgenacexberna.cf^$document
@@ -311507,7 +311507,6 @@
 ||shinagawa-ch.com^$document
 ||shine-on-wheels.be^$document
 ||shineconductive.com^$document
-||shinehomedecor.com^$document
 ||shinelab.ee^$document
 ||shinelampenshop.com^$document
 ||shingirl.de^$document
@@ -318375,7 +318374,6 @@
 ||solidarite-transport.fr^$document
 ||solidaritysalt.com^$document
 ||solidewaren.com^$document
-||solidinvest.co^$document
 ||solidityprogramminglaguageexperts.buzz^$document
 ||solidmediagroup.dk^$document
 ||solidrockdating.site^$document
@@ -328418,6 +328416,7 @@
 ||suvasegalrockchinf.tk^$document
 ||suvatie.xyz^$document
 ||suvcztc.bar^$document
+||suveneoutlet.com^$document
 ||suveravi.cf^$document
 ||suverbehorkindre.cf^$document
 ||suvesut.xyz^$document
@@ -337906,7 +337905,6 @@
 ||th.hmong.wiki^$document
 ||th0eamc.tokyo^$document
 ||th0euy7.tokyo^$document
-||th0manns0und.shop^$document
 ||th1ixea.work^$document
 ||th1k16.cyou^$document
 ||th1sro.cyou^$document
@@ -350422,6 +350420,7 @@
 ||trustmedz.com^$document
 ||trustonlinepharmacy.com^$document
 ||trustpharm.to^$document
+||trustpharmsonline.com^$document
 ||trustpilot-fr.fr^$document
 ||trustss.com^$document
 ||trustup.online^$document
@@ -391677,7 +391676,6 @@
 ||xxxxclipblog.agency^$document
 ||xxxxcumwap.buzz^$document
 ||xxxxhereforum.buzz^$document
-||xxxxlutz.shop^$document
 ||xxxxnewsxcams.xyz^$document
 ||xxxxnxxhd.agency^$document
 ||xxxxredhorny.agency^$document
@@ -393593,7 +393591,6 @@
 ||yerkni.tokyo^$document
 ||yeruzj.cyou^$document
 ||yes-baby.ru^$document
-||yes-pharm.com^$document
 ||yes-pills.com^$document
 ||yesaw.xyz^$document
 ||yesbonus.site^$document
