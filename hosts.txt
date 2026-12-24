@@ -97582,6 +97582,8 @@
 0.0.0.0 www.aurtuit.xyz
 0.0.0.0 aurudium.com
 0.0.0.0 www.aurudium.com
+0.0.0.0 aurum-foundation.com
+0.0.0.0 www.aurum-foundation.com
 0.0.0.0 aurum.foundation
 0.0.0.0 www.aurum.foundation
 0.0.0.0 aurumrock.ru
@@ -102652,8 +102654,6 @@
 0.0.0.0 www.babysmoneyeyepeoples.bar
 0.0.0.0 babyssouthswait.biz
 0.0.0.0 www.babyssouthswait.biz
-0.0.0.0 babywarepromo.com
-0.0.0.0 www.babywarepromo.com
 0.0.0.0 babywearing.xyz
 0.0.0.0 www.babywearing.xyz
 0.0.0.0 bac-reunion.fr
@@ -114508,6 +114508,8 @@
 0.0.0.0 www.betify-casino-connexion.fr
 0.0.0.0 betify-casino-en-ligne.fr
 0.0.0.0 www.betify-casino-en-ligne.fr
+0.0.0.0 betify-casino-fiable.fr
+0.0.0.0 www.betify-casino-fiable.fr
 0.0.0.0 betify-casino-fr.fr
 0.0.0.0 www.betify-casino-fr.fr
 0.0.0.0 betify-casino-fra.fr
@@ -114574,6 +114576,8 @@
 0.0.0.0 www.betify-casinos.fr
 0.0.0.0 betify-casinos1.fr
 0.0.0.0 www.betify-casinos1.fr
+0.0.0.0 betify-connexion.fr
+0.0.0.0 www.betify-connexion.fr
 0.0.0.0 betify-download-apk.fr
 0.0.0.0 www.betify-download-apk.fr
 0.0.0.0 betify-download.fr
@@ -114624,6 +114628,8 @@
 0.0.0.0 www.betify-online.fr
 0.0.0.0 betify-paris.fr
 0.0.0.0 www.betify-paris.fr
+0.0.0.0 betify-ph.fr
+0.0.0.0 www.betify-ph.fr
 0.0.0.0 betify-play.fr
 0.0.0.0 www.betify-play.fr
 0.0.0.0 betify-pro.fr
@@ -114636,6 +114642,8 @@
 0.0.0.0 www.betify-sh.fr
 0.0.0.0 betify-sign-in.fr
 0.0.0.0 www.betify-sign-in.fr
+0.0.0.0 betify-site-officiel.fr
+0.0.0.0 www.betify-site-officiel.fr
 0.0.0.0 betify-site.fr
 0.0.0.0 www.betify-site.fr
 0.0.0.0 betify-slots.fr
@@ -114652,6 +114660,14 @@
 0.0.0.0 www.betify10sh.fr
 0.0.0.0 betify11.fr
 0.0.0.0 www.betify11.fr
+0.0.0.0 betify11sh.fr
+0.0.0.0 www.betify11sh.fr
+0.0.0.0 betify12.fr
+0.0.0.0 www.betify12.fr
+0.0.0.0 betify12sh.fr
+0.0.0.0 www.betify12sh.fr
+0.0.0.0 betify13sh.fr
+0.0.0.0 www.betify13sh.fr
 0.0.0.0 betify3.fr
 0.0.0.0 www.betify3.fr
 0.0.0.0 betify4.fr
@@ -114710,12 +114726,16 @@
 0.0.0.0 www.betifycasino-officiel.fr
 0.0.0.0 betifycasino-online.fr
 0.0.0.0 www.betifycasino-online.fr
+0.0.0.0 betifycasino10.fr
+0.0.0.0 www.betifycasino10.fr
 0.0.0.0 betifycasino11.fr
 0.0.0.0 www.betifycasino11.fr
 0.0.0.0 betifycasino3.fr
 0.0.0.0 www.betifycasino3.fr
 0.0.0.0 betifycasino4.fr
 0.0.0.0 www.betifycasino4.fr
+0.0.0.0 betifycasinoconnexion.fr
+0.0.0.0 www.betifycasinoconnexion.fr
 0.0.0.0 betifycasinoenligne.fr
 0.0.0.0 www.betifycasinoenligne.fr
 0.0.0.0 betifycasinofr.fr
@@ -114742,6 +114762,8 @@
 0.0.0.0 www.betifyconnexion11.fr
 0.0.0.0 betifyconnexion12.fr
 0.0.0.0 www.betifyconnexion12.fr
+0.0.0.0 betifyenligne.fr
+0.0.0.0 www.betifyenligne.fr
 0.0.0.0 betifyfiable.fr
 0.0.0.0 www.betifyfiable.fr
 0.0.0.0 betifyfr.fr
@@ -114756,6 +114778,10 @@
 0.0.0.0 www.betifyjeu.fr
 0.0.0.0 betifyjeux.fr
 0.0.0.0 www.betifyjeux.fr
+0.0.0.0 betifylegal.fr
+0.0.0.0 www.betifylegal.fr
+0.0.0.0 betifylive.fr
+0.0.0.0 www.betifylive.fr
 0.0.0.0 betifylogin.fr
 0.0.0.0 www.betifylogin.fr
 0.0.0.0 betifyofficial.fr
@@ -114764,6 +114790,8 @@
 0.0.0.0 www.betifyonline.fr
 0.0.0.0 betifyparis.fr
 0.0.0.0 www.betifyparis.fr
+0.0.0.0 betifyparissportif.fr
+0.0.0.0 www.betifyparissportif.fr
 0.0.0.0 betifyreview.fr
 0.0.0.0 www.betifyreview.fr
 0.0.0.0 betifys-casino.fr
@@ -114772,6 +114800,8 @@
 0.0.0.0 www.betifys-french.fr
 0.0.0.0 betifysh.fr
 0.0.0.0 www.betifysh.fr
+0.0.0.0 betifysiteofficiel.fr
+0.0.0.0 www.betifysiteofficiel.fr
 0.0.0.0 betigma-casino.fr
 0.0.0.0 www.betigma-casino.fr
 0.0.0.0 betigmacasino.fr
@@ -133530,8 +133560,6 @@
 0.0.0.0 www.brunaraclaren.ml
 0.0.0.0 brunarice-tomiles.si
 0.0.0.0 www.brunarice-tomiles.si
-0.0.0.0 brunateschuhewerksverkauf.de
-0.0.0.0 www.brunateschuhewerksverkauf.de
 0.0.0.0 brunatmecoperdia.gq
 0.0.0.0 www.brunatmecoperdia.gq
 0.0.0.0 brunawormerveer.nl
@@ -148602,6 +148630,8 @@
 0.0.0.0 www.casinolab-enligne.fr
 0.0.0.0 casinolab-france.fr
 0.0.0.0 www.casinolab-france.fr
+0.0.0.0 casinolab-frances.fr
+0.0.0.0 www.casinolab-frances.fr
 0.0.0.0 casinolab-officiel.fr
 0.0.0.0 www.casinolab-officiel.fr
 0.0.0.0 casinolab1.fr
@@ -149280,6 +149310,8 @@
 0.0.0.0 www.casinowildsino.fr
 0.0.0.0 casinowildsultan.fr
 0.0.0.0 www.casinowildsultan.fr
+0.0.0.0 casinowildsultanfrance.fr
+0.0.0.0 www.casinowildsultanfrance.fr
 0.0.0.0 casinowildzy.fr
 0.0.0.0 www.casinowildzy.fr
 0.0.0.0 casinowinamax.fr
@@ -173820,6 +173852,8 @@
 0.0.0.0 www.cofgt7.cyou
 0.0.0.0 cofgzx.tokyo
 0.0.0.0 www.cofgzx.tokyo
+0.0.0.0 cofidis-conso.fr
+0.0.0.0 www.cofidis-conso.fr
 0.0.0.0 cofidis-finances.fr
 0.0.0.0 www.cofidis-finances.fr
 0.0.0.0 cofidis-sa.fr
@@ -247670,8 +247704,6 @@
 0.0.0.0 www.erjlte.tokyo
 0.0.0.0 erjoperedisc.tk
 0.0.0.0 www.erjoperedisc.tk
-0.0.0.0 erjteroerp.xyz
-0.0.0.0 www.erjteroerp.xyz
 0.0.0.0 erjzczg.cyou
 0.0.0.0 www.erjzczg.cyou
 0.0.0.0 erka-woningontwerp.nl
@@ -268302,6 +268334,8 @@
 0.0.0.0 www.filtviminsbocom.ml
 0.0.0.0 filumenie.eu
 0.0.0.0 www.filumenie.eu
+0.0.0.0 filumi-officiel.fr
+0.0.0.0 www.filumi-officiel.fr
 0.0.0.0 filurambnickber.ml
 0.0.0.0 www.filurambnickber.ml
 0.0.0.0 filwestlourdabbprosduck.tk
@@ -268480,6 +268514,8 @@
 0.0.0.0 www.finances-public.fr
 0.0.0.0 finances-publique.fr
 0.0.0.0 www.finances-publique.fr
+0.0.0.0 finances-publiques-sie.fr
+0.0.0.0 www.finances-publiques-sie.fr
 0.0.0.0 finances-verbalisations.fr
 0.0.0.0 www.finances-verbalisations.fr
 0.0.0.0 financesgouv.fr
@@ -358614,6 +358650,8 @@
 0.0.0.0 www.instantpaylibencaissement.fr
 0.0.0.0 instantpoolquote.site
 0.0.0.0 www.instantpoolquote.site
+0.0.0.0 instantpot-france.fr
+0.0.0.0 www.instantpot-france.fr
 0.0.0.0 instants-casino.fr
 0.0.0.0 www.instants-casino.fr
 0.0.0.0 instantscasino.fr
@@ -419444,6 +419482,8 @@
 0.0.0.0 www.lizaro-online-casino.fr
 0.0.0.0 lizaro-online-fr.fr
 0.0.0.0 www.lizaro-online-fr.fr
+0.0.0.0 lizaro-online.fr
+0.0.0.0 www.lizaro-online.fr
 0.0.0.0 lizaro-play.fr
 0.0.0.0 www.lizaro-play.fr
 0.0.0.0 lizaroapp.fr
@@ -420712,8 +420752,6 @@
 0.0.0.0 www.lmfhyu.tokyo
 0.0.0.0 lmfjkou.tokyo
 0.0.0.0 www.lmfjkou.tokyo
-0.0.0.0 lmfmotoculture.com
-0.0.0.0 www.lmfmotoculture.com
 0.0.0.0 lmfuxfc.work
 0.0.0.0 www.lmfuxfc.work
 0.0.0.0 lmfwyb.bar
@@ -428182,6 +428220,8 @@
 0.0.0.0 www.lukzio.tokyo
 0.0.0.0 lulabcase.tk
 0.0.0.0 www.lulabcase.tk
+0.0.0.0 luladiffusion.com
+0.0.0.0 www.luladiffusion.com
 0.0.0.0 lulakichbie.tk
 0.0.0.0 www.lulakichbie.tk
 0.0.0.0 lulamdalidibedt.cf
@@ -439832,8 +439872,6 @@
 0.0.0.0 www.masscumcatinaro.ml
 0.0.0.0 massdorelandiasymp.ga
 0.0.0.0 www.massdorelandiasymp.ga
-0.0.0.0 massen.shop
-0.0.0.0 www.massen.shop
 0.0.0.0 masseovn-nord.dk
 0.0.0.0 www.masseovn-nord.dk
 0.0.0.0 masseriacaporosso.it
@@ -451494,6 +451532,8 @@
 0.0.0.0 www.ministeredesfinancesparis.fr
 0.0.0.0 ministereinterieur.fr
 0.0.0.0 www.ministereinterieur.fr
+0.0.0.0 ministerepublic.fr
+0.0.0.0 www.ministerepublic.fr
 0.0.0.0 ministerepublique.fr
 0.0.0.0 www.ministerepublique.fr
 0.0.0.0 ministre-affaire-etrangere.fr
@@ -536270,6 +536310,8 @@
 0.0.0.0 www.playingstrategy.site
 0.0.0.0 playingwithdickandjane.com
 0.0.0.0 www.playingwithdickandjane.com
+0.0.0.0 playio-casino.fr
+0.0.0.0 www.playio-casino.fr
 0.0.0.0 playio-fr.fr
 0.0.0.0 www.playio-fr.fr
 0.0.0.0 playio4.fr
@@ -540152,6 +540194,8 @@
 0.0.0.0 www.poncballnirotreapar.ga
 0.0.0.0 poncevibabbnocor.ga
 0.0.0.0 www.poncevibabbnocor.ga
+0.0.0.0 ponchos-homme.fr
+0.0.0.0 www.ponchos-homme.fr
 0.0.0.0 poncpeh.rest
 0.0.0.0 www.poncpeh.rest
 0.0.0.0 poncwattverquectur.tk
@@ -541702,6 +541746,8 @@
 0.0.0.0 www.portailopposition.fr
 0.0.0.0 portailorange.fr
 0.0.0.0 www.portailorange.fr
+0.0.0.0 portailoranglrar.fr
+0.0.0.0 www.portailoranglrar.fr
 0.0.0.0 portailpompiersparis.fr
 0.0.0.0 www.portailpompiersparis.fr
 0.0.0.0 portailpostale.fr
@@ -615386,6 +615432,8 @@
 0.0.0.0 www.seemno.re
 0.0.0.0 seemo-re.re
 0.0.0.0 www.seemo-re.re
+0.0.0.0 seemoe.re
+0.0.0.0 www.seemoe.re
 0.0.0.0 seemoo.re
 0.0.0.0 www.seemoo.re
 0.0.0.0 seemore-e.re
@@ -703248,6 +703296,8 @@
 0.0.0.0 www.turbowinsfrance.fr
 0.0.0.0 turbowinz-casino.fr
 0.0.0.0 www.turbowinz-casino.fr
+0.0.0.0 turbowinz-casinos.fr
+0.0.0.0 www.turbowinz-casinos.fr
 0.0.0.0 turbowinz-fr.fr
 0.0.0.0 www.turbowinz-fr.fr
 0.0.0.0 turbuitragavflatam.tk
@@ -723588,6 +723638,8 @@
 0.0.0.0 www.vansphurenisqui.tk
 0.0.0.0 vanspot.fr
 0.0.0.0 www.vanspot.fr
+0.0.0.0 vanss.de
+0.0.0.0 www.vanss.de
 0.0.0.0 vanss.fr
 0.0.0.0 www.vanss.fr
 0.0.0.0 vanssfrance.fr
@@ -759102,6 +759154,8 @@
 0.0.0.0 www.wildhub1.fr
 0.0.0.0 wildhunters.it
 0.0.0.0 www.wildhunters.it
+0.0.0.0 wildice.fr
+0.0.0.0 www.wildice.fr
 0.0.0.0 wildies-fr.fr
 0.0.0.0 www.wildies-fr.fr
 0.0.0.0 wildiescasino.fr
@@ -759334,6 +759388,8 @@
 0.0.0.0 www.wildzycasino-fr.fr
 0.0.0.0 wildzycasino.fr
 0.0.0.0 www.wildzycasino.fr
+0.0.0.0 wildzycasinoenligne.fr
+0.0.0.0 www.wildzycasinoenligne.fr
 0.0.0.0 wildzyfr.fr
 0.0.0.0 www.wildzyfr.fr
 0.0.0.0 wildzyofficiel.fr

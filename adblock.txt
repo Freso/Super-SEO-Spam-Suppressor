@@ -48793,6 +48793,7 @@
 ||aurorastore.pro^$document
 ||aurtuit.xyz^$document
 ||aurudium.com^$document
+||aurum-foundation.com^$document
 ||aurum.foundation^$document
 ||aurumrock.ru^$document
 ||aurvlerpie.pw^$document
@@ -51328,7 +51329,6 @@
 ||babysittinggates.com^$document
 ||babysmoneyeyepeoples.bar^$document
 ||babyssouthswait.biz^$document
-||babywarepromo.com^$document
 ||babywearing.xyz^$document
 ||bac-reunion.fr^$document
 ||bacadullycom.tk^$document
@@ -57256,6 +57256,7 @@
 ||betify-casino-club-france.fr^$document
 ||betify-casino-connexion.fr^$document
 ||betify-casino-en-ligne.fr^$document
+||betify-casino-fiable.fr^$document
 ||betify-casino-fr.fr^$document
 ||betify-casino-fra.fr^$document
 ||betify-casino-france.fr^$document
@@ -57289,6 +57290,7 @@
 ||betify-casinologin.fr^$document
 ||betify-casinos.fr^$document
 ||betify-casinos1.fr^$document
+||betify-connexion.fr^$document
 ||betify-download-apk.fr^$document
 ||betify-download.fr^$document
 ||betify-en-ligne.fr^$document
@@ -57314,12 +57316,14 @@
 ||betify-officiel3.fr^$document
 ||betify-online.fr^$document
 ||betify-paris.fr^$document
+||betify-ph.fr^$document
 ||betify-play.fr^$document
 ||betify-pro.fr^$document
 ||betify-promo.fr^$document
 ||betify-review.fr^$document
 ||betify-sh.fr^$document
 ||betify-sign-in.fr^$document
+||betify-site-officiel.fr^$document
 ||betify-site.fr^$document
 ||betify-slots.fr^$document
 ||betify-sport.fr^$document
@@ -57328,6 +57332,10 @@
 ||betify10.fr^$document
 ||betify10sh.fr^$document
 ||betify11.fr^$document
+||betify11sh.fr^$document
+||betify12.fr^$document
+||betify12sh.fr^$document
+||betify13sh.fr^$document
 ||betify3.fr^$document
 ||betify4.fr^$document
 ||betify5sh.fr^$document
@@ -57357,9 +57365,11 @@
 ||betifycasino-official.fr^$document
 ||betifycasino-officiel.fr^$document
 ||betifycasino-online.fr^$document
+||betifycasino10.fr^$document
 ||betifycasino11.fr^$document
 ||betifycasino3.fr^$document
 ||betifycasino4.fr^$document
+||betifycasinoconnexion.fr^$document
 ||betifycasinoenligne.fr^$document
 ||betifycasinofr.fr^$document
 ||betifycasinofrance.fr^$document
@@ -57373,6 +57383,7 @@
 ||betifycasinos1.fr^$document
 ||betifyconnexion11.fr^$document
 ||betifyconnexion12.fr^$document
+||betifyenligne.fr^$document
 ||betifyfiable.fr^$document
 ||betifyfr.fr^$document
 ||betifyfrancecasino.fr^$document
@@ -57380,14 +57391,18 @@
 ||betifygame.fr^$document
 ||betifyjeu.fr^$document
 ||betifyjeux.fr^$document
+||betifylegal.fr^$document
+||betifylive.fr^$document
 ||betifylogin.fr^$document
 ||betifyofficial.fr^$document
 ||betifyonline.fr^$document
 ||betifyparis.fr^$document
+||betifyparissportif.fr^$document
 ||betifyreview.fr^$document
 ||betifys-casino.fr^$document
 ||betifys-french.fr^$document
 ||betifysh.fr^$document
+||betifysiteofficiel.fr^$document
 ||betigma-casino.fr^$document
 ||betigmacasino.fr^$document
 ||betika.live^$document
@@ -66767,7 +66782,6 @@
 ||brunanthimistcy.gq^$document
 ||brunaraclaren.ml^$document
 ||brunarice-tomiles.si^$document
-||brunateschuhewerksverkauf.de^$document
 ||brunatmecoperdia.gq^$document
 ||brunawormerveer.nl^$document
 ||brunceecopuza.ga^$document
@@ -74303,6 +74317,7 @@
 ||casinolab-en-ligne.fr^$document
 ||casinolab-enligne.fr^$document
 ||casinolab-france.fr^$document
+||casinolab-frances.fr^$document
 ||casinolab-officiel.fr^$document
 ||casinolab1.fr^$document
 ||casinolabavis.fr^$document
@@ -74642,6 +74657,7 @@
 ||casinowildrobin.fr^$document
 ||casinowildsino.fr^$document
 ||casinowildsultan.fr^$document
+||casinowildsultanfrance.fr^$document
 ||casinowildzy.fr^$document
 ||casinowinamax.fr^$document
 ||casinowinaura.fr^$document
@@ -86912,6 +86928,7 @@
 ||coffsimprevibooks.ga^$document
 ||cofgt7.cyou^$document
 ||cofgzx.tokyo^$document
+||cofidis-conso.fr^$document
 ||cofidis-finances.fr^$document
 ||cofidis-sa.fr^$document
 ||cofidix.fr^$document
@@ -123837,7 +123854,6 @@
 ||erjiinfo.com^$document
 ||erjlte.tokyo^$document
 ||erjoperedisc.tk^$document
-||erjteroerp.xyz^$document
 ||erjzczg.cyou^$document
 ||erka-woningontwerp.nl^$document
 ||erkafd.tokyo^$document
@@ -134153,6 +134169,7 @@
 ||filtucomtergbenta.ml^$document
 ||filtviminsbocom.ml^$document
 ||filumenie.eu^$document
+||filumi-officiel.fr^$document
 ||filurambnickber.ml^$document
 ||filwestlourdabbprosduck.tk^$document
 ||filzkunstwerkstatt.de^$document
@@ -134242,6 +134259,7 @@
 ||finances-gouv-info.fr^$document
 ||finances-public.fr^$document
 ||finances-publique.fr^$document
+||finances-publiques-sie.fr^$document
 ||finances-verbalisations.fr^$document
 ||financesgouv.fr^$document
 ||financesgouvunity.fr^$document
@@ -179309,6 +179327,7 @@
 ||instantns.info^$document
 ||instantpaylibencaissement.fr^$document
 ||instantpoolquote.site^$document
+||instantpot-france.fr^$document
 ||instants-casino.fr^$document
 ||instantscasino.fr^$document
 ||instantshingle.com^$document
@@ -209724,6 +209743,7 @@
 ||lizaro-offical.fr^$document
 ||lizaro-online-casino.fr^$document
 ||lizaro-online-fr.fr^$document
+||lizaro-online.fr^$document
 ||lizaro-play.fr^$document
 ||lizaroapp.fr^$document
 ||lizaroonline.fr^$document
@@ -210358,7 +210378,6 @@
 ||lmfhlm.tokyo^$document
 ||lmfhyu.tokyo^$document
 ||lmfjkou.tokyo^$document
-||lmfmotoculture.com^$document
 ||lmfuxfc.work^$document
 ||lmfwyb.bar^$document
 ||lmfxhf.tokyo^$document
@@ -214093,6 +214112,7 @@
 ||lukybx.rest^$document
 ||lukzio.tokyo^$document
 ||lulabcase.tk^$document
+||luladiffusion.com^$document
 ||lulakichbie.tk^$document
 ||lulamdalidibedt.cf^$document
 ||lulaslena.web.app^$document
@@ -219918,7 +219938,6 @@
 ||masscities.net^$document
 ||masscumcatinaro.ml^$document
 ||massdorelandiasymp.ga^$document
-||massen.shop^$document
 ||masseovn-nord.dk^$document
 ||masseriacaporosso.it^$document
 ||masseriacucuruzza.it^$document
@@ -225749,6 +225768,7 @@
 ||ministeredesfinances.fr^$document
 ||ministeredesfinancesparis.fr^$document
 ||ministereinterieur.fr^$document
+||ministerepublic.fr^$document
 ||ministerepublique.fr^$document
 ||ministre-affaire-etrangere.fr^$document
 ||ministre-justice.fr^$document
@@ -268137,6 +268157,7 @@
 ||playidcasino.fr^$document
 ||playingstrategy.site^$document
 ||playingwithdickandjane.com^$document
+||playio-casino.fr^$document
 ||playio-fr.fr^$document
 ||playio4.fr^$document
 ||playjonny-bet.fr^$document
@@ -270078,6 +270099,7 @@
 ||poncacitlys.cf^$document
 ||poncballnirotreapar.ga^$document
 ||poncevibabbnocor.ga^$document
+||ponchos-homme.fr^$document
 ||poncpeh.rest^$document
 ||poncwattverquectur.tk^$document
 ||pond-view.buzz^$document
@@ -270853,6 +270875,7 @@
 ||portailopposition-enligne.fr^$document
 ||portailopposition.fr^$document
 ||portailorange.fr^$document
+||portailoranglrar.fr^$document
 ||portailpompiersparis.fr^$document
 ||portailpostale.fr^$document
 ||portailprivelcl.fr^$document
@@ -307695,6 +307718,7 @@
 ||seemmo.re^$document
 ||seemno.re^$document
 ||seemo-re.re^$document
+||seemoe.re^$document
 ||seemoo.re^$document
 ||seemore-e.re^$document
 ||seemoree.re^$document
@@ -351626,6 +351650,7 @@
 ||turbowinsfr.fr^$document
 ||turbowinsfrance.fr^$document
 ||turbowinz-casino.fr^$document
+||turbowinz-casinos.fr^$document
 ||turbowinz-fr.fr^$document
 ||turbuitragavflatam.tk^$document
 ||turbulentoriginal.com^$document
@@ -361796,6 +361821,7 @@
 ||vansperloupehu.tk^$document
 ||vansphurenisqui.tk^$document
 ||vanspot.fr^$document
+||vanss.de^$document
 ||vanss.fr^$document
 ||vanssfrance.fr^$document
 ||vansshoesfrance.fr^$document
@@ -379553,6 +379579,7 @@
 ||wildhub-fr.fr^$document
 ||wildhub1.fr^$document
 ||wildhunters.it^$document
+||wildice.fr^$document
 ||wildies-fr.fr^$document
 ||wildiescasino.fr^$document
 ||wildinventionpictures.com^$document
@@ -379669,6 +379696,7 @@
 ||wildzy-france.fr^$document
 ||wildzycasino-fr.fr^$document
 ||wildzycasino.fr^$document
+||wildzycasinoenligne.fr^$document
 ||wildzyfr.fr^$document
 ||wildzyofficiel.fr^$document
 ||wilegl.bar^$document
