@@ -5506,8 +5506,6 @@
 ::1 www.1-coolzino.fr
 ::1 1-jj.xyz
 ::1 www.1-jj.xyz
-::1 1-rx-shop.com
-::1 www.1-rx-shop.com
 ::1 1-speaking.com
 ::1 www.1-speaking.com
 ::1 1-win.fr
@@ -25576,8 +25574,6 @@
 ::1 www.3r7xv77.work
 ::1 3r8oxgh.cyou
 ::1 www.3r8oxgh.cyou
-::1 3racingparts.com
-::1 www.3racingparts.com
 ::1 3ralegi.shop
 ::1 www.3ralegi.shop
 ::1 3rb7x2.cyou
@@ -66432,8 +66428,6 @@
 ::1 www.addimumocap.cf
 ::1 addingdetestable.com
 ::1 www.addingdetestable.com
-::1 addinno-kauf.de
-::1 www.addinno-kauf.de
 ::1 addisonhund.dk
 ::1 www.addisonhund.dk
 ::1 addisonlee.fr
@@ -68542,8 +68536,6 @@
 ::1 www.aewjwo.tokyo
 ::1 aewp.eu
 ::1 www.aewp.eu
-::1 aewr4rshrrn490l.shop
-::1 www.aewr4rshrrn490l.shop
 ::1 aewxkk.bar
 ::1 www.aewxkk.bar
 ::1 aexg2j.cyou
@@ -120866,8 +120858,6 @@
 ::1 www.bitcoin-xact.fr
 ::1 bitcoinblackfriday.com
 ::1 www.bitcoinblackfriday.com
-::1 bitcoineer.ai
-::1 www.bitcoineer.ai
 ::1 bitcoinera.app
 ::1 www.bitcoinera.app
 ::1 bitcoinera.com
@@ -131564,8 +131554,6 @@
 ::1 www.brennholzhof-marktzeuln.de
 ::1 brennholzkamin.de
 ::1 www.brennholzkamin.de
-::1 brennholzkontorscharf.de
-::1 www.brennholzkontorscharf.de
 ::1 brennholzmeister.de
 ::1 www.brennholzmeister.de
 ::1 brennholzmuscheid.com
@@ -134666,6 +134654,8 @@
 ::1 www.buchluzip.ga
 ::1 buchmessles.ga
 ::1 www.buchmessles.ga
+::1 buchnergmbh.com
+::1 www.buchnergmbh.com
 ::1 buchsfromepsaipe.cf
 ::1 www.buchsfromepsaipe.cf
 ::1 buchshiresubpubbprod.gq
@@ -254878,8 +254868,6 @@
 ::1 www.ewi3llf.tokyo
 ::1 ewige-stadt-rom.info
 ::1 www.ewige-stadt-rom.info
-::1 ewigerbund.org
-::1 www.ewigerbund.org
 ::1 ewihfuu.cn
 ::1 www.ewihfuu.cn
 ::1 ewihymytyb.ml
@@ -299874,6 +299862,8 @@
 ::1 www.glanosdesurdblog.tk
 ::1 glanunobbronal.ml
 ::1 www.glanunobbronal.ml
+::1 glanzlampen.com
+::1 www.glanzlampen.com
 ::1 glanzschuh.com
 ::1 www.glanzschuh.com
 ::1 glaphu.xyz
@@ -378374,8 +378364,6 @@
 ::1 www.julianti.web.app
 ::1 juliapostunternehmensberatung.de
 ::1 www.juliapostunternehmensberatung.de
-::1 julielektronik.de
-::1 www.julielektronik.de
 ::1 julien-outlet.fr
 ::1 www.julien-outlet.fr
 ::1 julienfabre.info
@@ -390060,8 +390048,6 @@
 ::1 www.kizikshoesparis.fr
 ::1 kizlzs.tokyo
 ::1 www.kizlzs.tokyo
-::1 kizndderstadttrend.com
-::1 www.kizndderstadttrend.com
 ::1 kizomba-berlinal.de
 ::1 www.kizomba-berlinal.de
 ::1 kizziem543.web.app
@@ -419102,8 +419088,6 @@
 ::1 www.livezfoot.fr
 ::1 livicy.xyz
 ::1 www.livicy.xyz
-::1 liviele.com
-::1 www.liviele.com
 ::1 livifisidisli.ga
 ::1 www.livifisidisli.ga
 ::1 livilcompfi.tk
@@ -449436,8 +449420,6 @@
 ::1 www.midasluckcasino.fr
 ::1 midasluckfr.fr
 ::1 www.midasluckfr.fr
-::1 midasmarkt.com
-::1 www.midasmarkt.com
 ::1 midasowe.pl
 ::1 www.midasowe.pl
 ::1 midax.website
@@ -494152,6 +494134,8 @@
 ::1 www.nutzrestocalditan.cf
 ::1 nutzrubefwocovak.cf
 ::1 www.nutzrubefwocovak.cf
+::1 nuubu.com
+::1 www.nuubu.com
 ::1 nuujz3w.work
 ::1 www.nuujz3w.work
 ::1 nuulh2.cyou
@@ -513846,8 +513830,6 @@
 ::1 www.owjmfbct.cyou
 ::1 owjmgw.work
 ::1 www.owjmgw.work
-::1 owjswdks.shop
-::1 www.owjswdks.shop
 ::1 owjsyp.cyou
 ::1 www.owjsyp.cyou
 ::1 owkjcqp.shop
@@ -540490,6 +540472,8 @@
 ::1 www.pooldealsus.com
 ::1 poole-emploi.fr
 ::1 www.poole-emploi.fr
+::1 poolfreunde.com
+::1 www.poolfreunde.com
 ::1 poolheaterpump.com
 ::1 www.poolheaterpump.com
 ::1 poolin.fr
@@ -550074,6 +550058,8 @@
 ::1 www.proer.my.id
 ::1 proestilo.eu
 ::1 www.proestilo.eu
+::1 prof-vet.com
+::1 www.prof-vet.com
 ::1 prof-zao.ru
 ::1 www.prof-zao.ru
 ::1 profabatex.tk
@@ -605814,6 +605800,8 @@
 ::1 www.sagelistphoba.ml
 ::1 sagema.biz
 ::1 www.sagema.biz
+::1 sagemaster.io
+::1 www.sagemaster.io
 ::1 sagerecipes.com
 ::1 www.sagerecipes.com
 ::1 sagethidapen.gq
@@ -608210,6 +608198,8 @@
 ::1 www.santolocode.de
 ::1 santony.nl
 ::1 www.santony.nl
+::1 santorinicasa.com
+::1 www.santorinicasa.com
 ::1 santoscurrency.com
 ::1 www.santoscurrency.com
 ::1 santosillusiveasset.com
@@ -626418,8 +626408,6 @@
 ::1 www.sinanipend.ml
 ::1 sinanphenannarth.gq
 ::1 www.sinanphenannarth.gq
-::1 sinarbrand.com
-::1 www.sinarbrand.com
 ::1 sinarepocagar.ml
 ::1 www.sinarepocagar.ml
 ::1 sinastciricor.cf
@@ -654174,6 +654162,8 @@
 ::1 www.summerdaydayjoin.biz
 ::1 summerfamilysmonth.bar
 ::1 www.summerfamilysmonth.bar
+::1 summerhill.co
+::1 www.summerhill.co
 ::1 summerroomrocks.buzz
 ::1 www.summerroomrocks.buzz
 ::1 summersandalsdeals.shop
@@ -658284,8 +658274,6 @@
 ::1 www.swiss4win-casino.fr
 ::1 swissalpha.io
 ::1 www.swissalpha.io
-::1 swissborg.com-prime.app
-::1 www.swissborg.com-prime.app
 ::1 swisscorummanagement.com
 ::1 www.swisscorummanagement.com
 ::1 swisse-pro.fr
@@ -676802,8 +676790,6 @@
 ::1 www.the-biggest-prize8.life
 ::1 the-biggest-prize9.life
 ::1 www.the-biggest-prize9.life
-::1 the-bitcoin-bank.com
-::1 www.the-bitcoin-bank.com
 ::1 the-car-glass.fr
 ::1 www.the-car-glass.fr
 ::1 the-cuties.com
@@ -689612,8 +689598,6 @@
 ::1 www.tnlfut.bar
 ::1 tnlink.in
 ::1 www.tnlink.in
-::1 tnlinvesting.co
-::1 www.tnlinvesting.co
 ::1 tnlunn.bar
 ::1 www.tnlunn.bar
 ::1 tnm7d.rest
@@ -719530,8 +719514,6 @@
 ::1 www.utilisateurs-prime.fr
 ::1 utilisation-prime.fr
 ::1 www.utilisation-prime.fr
-::1 utilitech-anhaenger.com
-::1 www.utilitech-anhaenger.com
 ::1 utility-guru-app.com
 ::1 www.utility-guru-app.com
 ::1 utility-tools-lab.github.io
@@ -732024,8 +732006,6 @@
 ::1 www.viagra-cialis-kamagra.sk
 ::1 viagra-en-pharmacie.com
 ::1 www.viagra-en-pharmacie.com
-::1 viagra-shop.cz
-::1 www.viagra-shop.cz
 ::1 viagraeshop.sk
 ::1 www.viagraeshop.sk
 ::1 viagramed.fr
@@ -769538,8 +769518,6 @@
 ::1 www.wwmjlx.tokyo
 ::1 wwmkfo.tokyo
 ::1 www.wwmkfo.tokyo
-::1 wwmode.de
-::1 www.wwmode.de
 ::1 wwmque.bar
 ::1 www.wwmque.bar
 ::1 wwmwvh.bar
@@ -779092,8 +779070,6 @@
 ::1 www.xnjuko.tokyo
 ::1 xnjvop.shop
 ::1 www.xnjvop.shop
-::1 xnjxhhys.shop
-::1 www.xnjxhhys.shop
 ::1 xnjxxz.tokyo
 ::1 www.xnjxxz.tokyo
 ::1 xnkiex.bar

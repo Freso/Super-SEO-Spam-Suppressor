@@ -5506,8 +5506,6 @@
 0.0.0.0 www.1-coolzino.fr
 0.0.0.0 1-jj.xyz
 0.0.0.0 www.1-jj.xyz
-0.0.0.0 1-rx-shop.com
-0.0.0.0 www.1-rx-shop.com
 0.0.0.0 1-speaking.com
 0.0.0.0 www.1-speaking.com
 0.0.0.0 1-win.fr
@@ -25576,8 +25574,6 @@
 0.0.0.0 www.3r7xv77.work
 0.0.0.0 3r8oxgh.cyou
 0.0.0.0 www.3r8oxgh.cyou
-0.0.0.0 3racingparts.com
-0.0.0.0 www.3racingparts.com
 0.0.0.0 3ralegi.shop
 0.0.0.0 www.3ralegi.shop
 0.0.0.0 3rb7x2.cyou
@@ -66432,8 +66428,6 @@
 0.0.0.0 www.addimumocap.cf
 0.0.0.0 addingdetestable.com
 0.0.0.0 www.addingdetestable.com
-0.0.0.0 addinno-kauf.de
-0.0.0.0 www.addinno-kauf.de
 0.0.0.0 addisonhund.dk
 0.0.0.0 www.addisonhund.dk
 0.0.0.0 addisonlee.fr
@@ -68542,8 +68536,6 @@
 0.0.0.0 www.aewjwo.tokyo
 0.0.0.0 aewp.eu
 0.0.0.0 www.aewp.eu
-0.0.0.0 aewr4rshrrn490l.shop
-0.0.0.0 www.aewr4rshrrn490l.shop
 0.0.0.0 aewxkk.bar
 0.0.0.0 www.aewxkk.bar
 0.0.0.0 aexg2j.cyou
@@ -120866,8 +120858,6 @@
 0.0.0.0 www.bitcoin-xact.fr
 0.0.0.0 bitcoinblackfriday.com
 0.0.0.0 www.bitcoinblackfriday.com
-0.0.0.0 bitcoineer.ai
-0.0.0.0 www.bitcoineer.ai
 0.0.0.0 bitcoinera.app
 0.0.0.0 www.bitcoinera.app
 0.0.0.0 bitcoinera.com
@@ -131564,8 +131554,6 @@
 0.0.0.0 www.brennholzhof-marktzeuln.de
 0.0.0.0 brennholzkamin.de
 0.0.0.0 www.brennholzkamin.de
-0.0.0.0 brennholzkontorscharf.de
-0.0.0.0 www.brennholzkontorscharf.de
 0.0.0.0 brennholzmeister.de
 0.0.0.0 www.brennholzmeister.de
 0.0.0.0 brennholzmuscheid.com
@@ -134666,6 +134654,8 @@
 0.0.0.0 www.buchluzip.ga
 0.0.0.0 buchmessles.ga
 0.0.0.0 www.buchmessles.ga
+0.0.0.0 buchnergmbh.com
+0.0.0.0 www.buchnergmbh.com
 0.0.0.0 buchsfromepsaipe.cf
 0.0.0.0 www.buchsfromepsaipe.cf
 0.0.0.0 buchshiresubpubbprod.gq
@@ -254878,8 +254868,6 @@
 0.0.0.0 www.ewi3llf.tokyo
 0.0.0.0 ewige-stadt-rom.info
 0.0.0.0 www.ewige-stadt-rom.info
-0.0.0.0 ewigerbund.org
-0.0.0.0 www.ewigerbund.org
 0.0.0.0 ewihfuu.cn
 0.0.0.0 www.ewihfuu.cn
 0.0.0.0 ewihymytyb.ml
@@ -299874,6 +299862,8 @@
 0.0.0.0 www.glanosdesurdblog.tk
 0.0.0.0 glanunobbronal.ml
 0.0.0.0 www.glanunobbronal.ml
+0.0.0.0 glanzlampen.com
+0.0.0.0 www.glanzlampen.com
 0.0.0.0 glanzschuh.com
 0.0.0.0 www.glanzschuh.com
 0.0.0.0 glaphu.xyz
@@ -378374,8 +378364,6 @@
 0.0.0.0 www.julianti.web.app
 0.0.0.0 juliapostunternehmensberatung.de
 0.0.0.0 www.juliapostunternehmensberatung.de
-0.0.0.0 julielektronik.de
-0.0.0.0 www.julielektronik.de
 0.0.0.0 julien-outlet.fr
 0.0.0.0 www.julien-outlet.fr
 0.0.0.0 julienfabre.info
@@ -390060,8 +390048,6 @@
 0.0.0.0 www.kizikshoesparis.fr
 0.0.0.0 kizlzs.tokyo
 0.0.0.0 www.kizlzs.tokyo
-0.0.0.0 kizndderstadttrend.com
-0.0.0.0 www.kizndderstadttrend.com
 0.0.0.0 kizomba-berlinal.de
 0.0.0.0 www.kizomba-berlinal.de
 0.0.0.0 kizziem543.web.app
@@ -419102,8 +419088,6 @@
 0.0.0.0 www.livezfoot.fr
 0.0.0.0 livicy.xyz
 0.0.0.0 www.livicy.xyz
-0.0.0.0 liviele.com
-0.0.0.0 www.liviele.com
 0.0.0.0 livifisidisli.ga
 0.0.0.0 www.livifisidisli.ga
 0.0.0.0 livilcompfi.tk
@@ -449436,8 +449420,6 @@
 0.0.0.0 www.midasluckcasino.fr
 0.0.0.0 midasluckfr.fr
 0.0.0.0 www.midasluckfr.fr
-0.0.0.0 midasmarkt.com
-0.0.0.0 www.midasmarkt.com
 0.0.0.0 midasowe.pl
 0.0.0.0 www.midasowe.pl
 0.0.0.0 midax.website
@@ -494152,6 +494134,8 @@
 0.0.0.0 www.nutzrestocalditan.cf
 0.0.0.0 nutzrubefwocovak.cf
 0.0.0.0 www.nutzrubefwocovak.cf
+0.0.0.0 nuubu.com
+0.0.0.0 www.nuubu.com
 0.0.0.0 nuujz3w.work
 0.0.0.0 www.nuujz3w.work
 0.0.0.0 nuulh2.cyou
@@ -513846,8 +513830,6 @@
 0.0.0.0 www.owjmfbct.cyou
 0.0.0.0 owjmgw.work
 0.0.0.0 www.owjmgw.work
-0.0.0.0 owjswdks.shop
-0.0.0.0 www.owjswdks.shop
 0.0.0.0 owjsyp.cyou
 0.0.0.0 www.owjsyp.cyou
 0.0.0.0 owkjcqp.shop
@@ -540490,6 +540472,8 @@
 0.0.0.0 www.pooldealsus.com
 0.0.0.0 poole-emploi.fr
 0.0.0.0 www.poole-emploi.fr
+0.0.0.0 poolfreunde.com
+0.0.0.0 www.poolfreunde.com
 0.0.0.0 poolheaterpump.com
 0.0.0.0 www.poolheaterpump.com
 0.0.0.0 poolin.fr
@@ -550074,6 +550058,8 @@
 0.0.0.0 www.proer.my.id
 0.0.0.0 proestilo.eu
 0.0.0.0 www.proestilo.eu
+0.0.0.0 prof-vet.com
+0.0.0.0 www.prof-vet.com
 0.0.0.0 prof-zao.ru
 0.0.0.0 www.prof-zao.ru
 0.0.0.0 profabatex.tk
@@ -605814,6 +605800,8 @@
 0.0.0.0 www.sagelistphoba.ml
 0.0.0.0 sagema.biz
 0.0.0.0 www.sagema.biz
+0.0.0.0 sagemaster.io
+0.0.0.0 www.sagemaster.io
 0.0.0.0 sagerecipes.com
 0.0.0.0 www.sagerecipes.com
 0.0.0.0 sagethidapen.gq
@@ -608210,6 +608198,8 @@
 0.0.0.0 www.santolocode.de
 0.0.0.0 santony.nl
 0.0.0.0 www.santony.nl
+0.0.0.0 santorinicasa.com
+0.0.0.0 www.santorinicasa.com
 0.0.0.0 santoscurrency.com
 0.0.0.0 www.santoscurrency.com
 0.0.0.0 santosillusiveasset.com
@@ -626418,8 +626408,6 @@
 0.0.0.0 www.sinanipend.ml
 0.0.0.0 sinanphenannarth.gq
 0.0.0.0 www.sinanphenannarth.gq
-0.0.0.0 sinarbrand.com
-0.0.0.0 www.sinarbrand.com
 0.0.0.0 sinarepocagar.ml
 0.0.0.0 www.sinarepocagar.ml
 0.0.0.0 sinastciricor.cf
@@ -654174,6 +654162,8 @@
 0.0.0.0 www.summerdaydayjoin.biz
 0.0.0.0 summerfamilysmonth.bar
 0.0.0.0 www.summerfamilysmonth.bar
+0.0.0.0 summerhill.co
+0.0.0.0 www.summerhill.co
 0.0.0.0 summerroomrocks.buzz
 0.0.0.0 www.summerroomrocks.buzz
 0.0.0.0 summersandalsdeals.shop
@@ -658284,8 +658274,6 @@
 0.0.0.0 www.swiss4win-casino.fr
 0.0.0.0 swissalpha.io
 0.0.0.0 www.swissalpha.io
-0.0.0.0 swissborg.com-prime.app
-0.0.0.0 www.swissborg.com-prime.app
 0.0.0.0 swisscorummanagement.com
 0.0.0.0 www.swisscorummanagement.com
 0.0.0.0 swisse-pro.fr
@@ -676802,8 +676790,6 @@
 0.0.0.0 www.the-biggest-prize8.life
 0.0.0.0 the-biggest-prize9.life
 0.0.0.0 www.the-biggest-prize9.life
-0.0.0.0 the-bitcoin-bank.com
-0.0.0.0 www.the-bitcoin-bank.com
 0.0.0.0 the-car-glass.fr
 0.0.0.0 www.the-car-glass.fr
 0.0.0.0 the-cuties.com
@@ -689612,8 +689598,6 @@
 0.0.0.0 www.tnlfut.bar
 0.0.0.0 tnlink.in
 0.0.0.0 www.tnlink.in
-0.0.0.0 tnlinvesting.co
-0.0.0.0 www.tnlinvesting.co
 0.0.0.0 tnlunn.bar
 0.0.0.0 www.tnlunn.bar
 0.0.0.0 tnm7d.rest
@@ -719530,8 +719514,6 @@
 0.0.0.0 www.utilisateurs-prime.fr
 0.0.0.0 utilisation-prime.fr
 0.0.0.0 www.utilisation-prime.fr
-0.0.0.0 utilitech-anhaenger.com
-0.0.0.0 www.utilitech-anhaenger.com
 0.0.0.0 utility-guru-app.com
 0.0.0.0 www.utility-guru-app.com
 0.0.0.0 utility-tools-lab.github.io
@@ -732024,8 +732006,6 @@
 0.0.0.0 www.viagra-cialis-kamagra.sk
 0.0.0.0 viagra-en-pharmacie.com
 0.0.0.0 www.viagra-en-pharmacie.com
-0.0.0.0 viagra-shop.cz
-0.0.0.0 www.viagra-shop.cz
 0.0.0.0 viagraeshop.sk
 0.0.0.0 www.viagraeshop.sk
 0.0.0.0 viagramed.fr
@@ -769538,8 +769518,6 @@
 0.0.0.0 www.wwmjlx.tokyo
 0.0.0.0 wwmkfo.tokyo
 0.0.0.0 www.wwmkfo.tokyo
-0.0.0.0 wwmode.de
-0.0.0.0 www.wwmode.de
 0.0.0.0 wwmque.bar
 0.0.0.0 www.wwmque.bar
 0.0.0.0 wwmwvh.bar
@@ -779092,8 +779070,6 @@
 0.0.0.0 www.xnjuko.tokyo
 0.0.0.0 xnjvop.shop
 0.0.0.0 www.xnjvop.shop
-0.0.0.0 xnjxhhys.shop
-0.0.0.0 www.xnjxhhys.shop
 0.0.0.0 xnjxxz.tokyo
 0.0.0.0 www.xnjxxz.tokyo
 0.0.0.0 xnkiex.bar
