@@ -54690,6 +54690,9 @@ local-zone: "beconabufboly.gq" always_refuse
 local-zone: "becongpostsig.tk" always_refuse
 local-zone: "beconnected.xyz" always_refuse
 local-zone: "becontdom.gq" always_refuse
+local-zone: "becoquin-app.fr" always_refuse
+local-zone: "becoquin-connexion.fr" always_refuse
+local-zone: "becoquin-france.fr" always_refuse
 local-zone: "becorlovasi.tk" always_refuse
 local-zone: "becourrepercia.ga" always_refuse
 local-zone: "becovesi.web.app" always_refuse
@@ -57093,6 +57096,7 @@ local-zone: "bethalls.fr" always_refuse
 local-zone: "bethehero.fr" always_refuse
 local-zone: "bethekutskaposhe.gq" always_refuse
 local-zone: "bethelroadsweepers.buzz" always_refuse
+local-zone: "bethere-app.fr" always_refuse
 local-zone: "bethesda.or.id" always_refuse
 local-zone: "bethinlepires.cf" always_refuse
 local-zone: "bethsapepelro.ga" always_refuse
@@ -71393,6 +71397,10 @@ local-zone: "cam2667top.co" always_refuse
 local-zone: "cam3400mov.xyz" always_refuse
 local-zone: "cam384hardcore.xyz" always_refuse
 local-zone: "cam388news.xyz" always_refuse
+local-zone: "cam4-francais.fr" always_refuse
+local-zone: "cam4-france.fr" always_refuse
+local-zone: "cam4-gratuit.fr" always_refuse
+local-zone: "cam4-live.fr" always_refuse
 local-zone: "cam418horny.xyz" always_refuse
 local-zone: "cam4327free.xyz" always_refuse
 local-zone: "cam485porn.xyz" always_refuse
@@ -78777,6 +78785,10 @@ local-zone: "chatterhospitalityhaze.com" always_refuse
 local-zone: "chatthephiseemo.tk" always_refuse
 local-zone: "chatting.pro" always_refuse
 local-zone: "chattraphetibo.ga" always_refuse
+local-zone: "chaturbate-francais.fr" always_refuse
+local-zone: "chaturbate-france.fr" always_refuse
+local-zone: "chaturbate-gratuit.fr" always_refuse
+local-zone: "chaturbate-live.fr" always_refuse
 local-zone: "chaturbate-porn.com" always_refuse
 local-zone: "chaturbate.re" always_refuse
 local-zone: "chatvanity.com" always_refuse
@@ -91117,6 +91129,7 @@ local-zone: "conzharslidisnaydist.tk" always_refuse
 local-zone: "conzileseldocktis.ga" always_refuse
 local-zone: "conzim.xyz" always_refuse
 local-zone: "conzopamoder.ga" always_refuse
+local-zone: "coo-meet.fr" always_refuse
 local-zone: "coo2ms5.cyou" always_refuse
 local-zone: "cooac0h.tokyo" always_refuse
 local-zone: "cooberdistlecto.ml" always_refuse
@@ -91253,6 +91266,9 @@ local-zone: "coolzinos.fr" always_refuse
 local-zone: "coolzinoscasino.fr" always_refuse
 local-zone: "coolzy.com" always_refuse
 local-zone: "coomcalllurorba.tk" always_refuse
+local-zone: "coomeet-france.fr" always_refuse
+local-zone: "coomeet-gratuit.fr" always_refuse
+local-zone: "coomeet-live.fr" always_refuse
 local-zone: "coomenhospportio.cf" always_refuse
 local-zone: "coomicjarepdisc.gq" always_refuse
 local-zone: "coomitphirylu.tk" always_refuse
@@ -137943,6 +137959,7 @@ local-zone: "fortmalilidansa.tk" always_refuse
 local-zone: "fortmeafnecheti.ga" always_refuse
 local-zone: "fortnamelachenpa.tk" always_refuse
 local-zone: "fortnightindictment.com" always_refuse
+local-zone: "fortnite-france.fr" always_refuse
 local-zone: "fortniteshop.ro" always_refuse
 local-zone: "fortoitufimans.tk" always_refuse
 local-zone: "forton.biz.id" always_refuse
@@ -145808,6 +145825,7 @@ local-zone: "gedifisisce.tk" always_refuse
 local-zone: "gedifmoovi.cf" always_refuse
 local-zone: "gedimaster.eu" always_refuse
 local-zone: "gedimat-france.fr" always_refuse
+local-zone: "gedimats.fr" always_refuse
 local-zone: "gedinorata.tk" always_refuse
 local-zone: "gedipdistcolu.ml" always_refuse
 local-zone: "gedipescartcircthen.tk" always_refuse
@@ -165431,6 +165449,7 @@ local-zone: "historyspointgarden.buzz" always_refuse
 local-zone: "historystatefears.bar" always_refuse
 local-zone: "historystylecultural.biz" always_refuse
 local-zone: "historyswhomfirsts.biz" always_refuse
+local-zone: "histovec-gov.fr" always_refuse
 local-zone: "histovec-lbc.fr" always_refuse
 local-zone: "histphevirolin.tk" always_refuse
 local-zone: "histrethesasu.tk" always_refuse
@@ -178843,6 +178862,7 @@ local-zone: "insse.fr" always_refuse
 local-zone: "inssee.fr" always_refuse
 local-zone: "insseriousdropstudy.biz" always_refuse
 local-zone: "insta-cams.fr" always_refuse
+local-zone: "insta-coquine.fr" always_refuse
 local-zone: "insta-flirt-books2.com" always_refuse
 local-zone: "insta-flirt-books3.com" always_refuse
 local-zone: "insta-localhookup4.com" always_refuse
@@ -178858,6 +178878,9 @@ local-zone: "instabkuptcilfo.ml" always_refuse
 local-zone: "instabook.fr" always_refuse
 local-zone: "instacams-5.fr" always_refuse
 local-zone: "instacams-fr.fr" always_refuse
+local-zone: "instacoquine-app.fr" always_refuse
+local-zone: "instacoquine-france.fr" always_refuse
+local-zone: "instacoquine.fr" always_refuse
 local-zone: "instacredit.xyz" always_refuse
 local-zone: "instaflirt-book1.com" always_refuse
 local-zone: "instagam.fr" always_refuse
@@ -182326,6 +182349,7 @@ local-zone: "iwikuvetetof.tk" always_refuse
 local-zone: "iwildcasino.fr" always_refuse
 local-zone: "iwildcasinoonline.com" always_refuse
 local-zone: "iwinanob.ga" always_refuse
+local-zone: "iwinfortune.fr" always_refuse
 local-zone: "iwitbv.tokyo" always_refuse
 local-zone: "iwitfrugimre.tk" always_refuse
 local-zone: "iwizifiqeg.ml" always_refuse
@@ -209063,6 +209087,10 @@ local-zone: "liveevent.xyz" always_refuse
 local-zone: "livefilestore.cn" always_refuse
 local-zone: "livehotmail.fr" always_refuse
 local-zone: "liveidc.cn" always_refuse
+local-zone: "livejasmin-app.fr" always_refuse
+local-zone: "livejasmin-connexion.fr" always_refuse
+local-zone: "livejasmin-france.fr" always_refuse
+local-zone: "livejasmin-live.fr" always_refuse
 local-zone: "livekafali.tk" always_refuse
 local-zone: "livekurs.ru" always_refuse
 local-zone: "livelearnloveleave.com" always_refuse
@@ -220556,6 +220584,7 @@ local-zone: "mcdmav.tokyo" always_refuse
 local-zone: "mcdmebm.bar" always_refuse
 local-zone: "mcdo-fidelite.fr" always_refuse
 local-zone: "mcdo-roue.fr" always_refuse
+local-zone: "mcdo-sc.fr" always_refuse
 local-zone: "mcdonads.fr" always_refuse
 local-zone: "mcdonalds-donneescorporate.fr" always_refuse
 local-zone: "mcdonalds-livraison.fr" always_refuse
@@ -241784,6 +241813,7 @@ local-zone: "nikeinc.fr" always_refuse
 local-zone: "nikeinsuomi.com" always_refuse
 local-zone: "nikejordan.fr" always_refuse
 local-zone: "nikel-service-rhone-alpes.fr" always_refuse
+local-zone: "nikelo.fr" always_refuse
 local-zone: "nikenetpdowngems.ga" always_refuse
 local-zone: "nikennpubsudi.ml" always_refuse
 local-zone: "nikeofficial.fr" always_refuse
@@ -252245,12 +252275,14 @@ local-zone: "onlyspins-casino.fr" always_refuse
 local-zone: "onlyspins-casinos.fr" always_refuse
 local-zone: "onlyspins-en-ligne.fr" always_refuse
 local-zone: "onlyspins-enligne.fr" always_refuse
+local-zone: "onlyspins-fr.fr" always_refuse
 local-zone: "onlyspins-francais.fr" always_refuse
 local-zone: "onlyspins-france.fr" always_refuse
 local-zone: "onlyspins-officiel.fr" always_refuse
 local-zone: "onlyspins.fr" always_refuse
 local-zone: "onlyspins1.fr" always_refuse
 local-zone: "onlyspins2.fr" always_refuse
+local-zone: "onlyspins7.fr" always_refuse
 local-zone: "onlyspinscasino-fr.fr" always_refuse
 local-zone: "onlyspinscassino-fr.fr" always_refuse
 local-zone: "onlyspinsfr.fr" always_refuse
@@ -269562,6 +269594,7 @@ local-zone: "ponbuzzbo.gq" always_refuse
 local-zone: "poncacitlys.cf" always_refuse
 local-zone: "poncballnirotreapar.ga" always_refuse
 local-zone: "poncevibabbnocor.ga" always_refuse
+local-zone: "ponchos-bebe.fr" always_refuse
 local-zone: "ponchos-homme.fr" always_refuse
 local-zone: "poncpeh.rest" always_refuse
 local-zone: "poncwattverquectur.tk" always_refuse
@@ -324455,6 +324488,9 @@ local-zone: "strip-hotbabes.com" always_refuse
 local-zone: "strip-spoker-gratuit.fr" always_refuse
 local-zone: "strip4a.live" always_refuse
 local-zone: "strip4bus.us" always_refuse
+local-zone: "stripchat-francais.fr" always_refuse
+local-zone: "stripchat-france.fr" always_refuse
+local-zone: "stripchat-live.fr" always_refuse
 local-zone: "stripchat.re" always_refuse
 local-zone: "stripe-gateway.com" always_refuse
 local-zone: "stripeternalseam.com" always_refuse
@@ -387649,6 +387685,10 @@ local-zone: "xloclp.bar" always_refuse
 local-zone: "xlolorg.xyz" always_refuse
 local-zone: "xloowjt.rest" always_refuse
 local-zone: "xlotcoxd.tokyo" always_refuse
+local-zone: "xlovecam-app.fr" always_refuse
+local-zone: "xlovecam-france.fr" always_refuse
+local-zone: "xlovecam-gratuit.fr" always_refuse
+local-zone: "xlovecam-live.fr" always_refuse
 local-zone: "xlp6su.cyou" always_refuse
 local-zone: "xlpacv.rest" always_refuse
 local-zone: "xlpayc.rest" always_refuse
