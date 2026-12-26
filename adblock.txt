@@ -52127,7 +52127,6 @@
 ||balachong.best^$document
 ||balagneimoulte.tk^$document
 ||balambra.fr^$document
-||balance-leben.at^$document
 ||balancecentrum.eu^$document
 ||balancedbodies.xyz^$document
 ||balanceddefensesterile.com^$document
@@ -55948,6 +55947,7 @@
 ||berlin-faq.com^$document
 ||berlin-heilpraktiker.eu^$document
 ||berlin-kids-psychotherapy.de^$document
+||berlin-moda.de^$document
 ||berlin60.com^$document
 ||berlin61.com^$document
 ||berlinale.fr^$document
@@ -58711,7 +58711,6 @@
 ||bierebeduro.tk^$document
 ||bieredelongchamp.fr^$document
 ||bieressyppbasgantfah.gq^$document
-||biergarten-am-kuenettegraben.de^$document
 ||bieria.xyz^$document
 ||bieronandouitomi.tk^$document
 ||bierothoburgsimp.gq^$document
@@ -99470,7 +99469,6 @@
 ||dankdrizelkeljo.tk^$document
 ||danke-fuer-nichts.de^$document
 ||dankenonpcamarpie.gq^$document
-||dankers-containers.de^$document
 ||dankgenestcalfsilk.tk^$document
 ||danklirirencheckhans.ga^$document
 ||dankness.best^$document
@@ -148705,11 +148703,9 @@
 ||gieseba.gq^$document
 ||giesernosigule.tk^$document
 ||giesler-drogerie.com^$document
-||giesportaquitaine.com^$document
 ||giesswein--schuhe.com^$document
 ||giesswein-outdoor.de^$document
 ||giesswein.com.de^$document
-||giesswein.ro^$document
 ||giessweinca.com^$document
 ||giessweins.es^$document
 ||giessweins.it^$document
@@ -166937,7 +166933,6 @@
 ||hojoratamesta.tk^$document
 ||hojzly.tokyo^$document
 ||hojzvt.shop^$document
-||hoka--shoes.com^$document
 ||hoka-canada.ca^$document
 ||hoka-outlet.fr^$document
 ||hoka-paris.fr^$document
@@ -191196,6 +191191,7 @@
 ||kaffeeuhlenbusch.de^$document
 ||kaffeevollautomat-kaufen.com^$document
 ||kaffeezentrale-de.com^$document
+||kaffegut.de^$document
 ||kafischnaps.xyz^$document
 ||kafjhgu.bar^$document
 ||kafmoibisligurkent.tk^$document
@@ -229222,6 +229218,7 @@
 ||mondrandsecen.gq^$document
 ||mondrazidastfor.gq^$document
 ||mondreteerremelsi.ga^$document
+||mondschiff.de^$document
 ||mondticrapados.tk^$document
 ||mondtogzamendmar.cf^$document
 ||mondturthandseke.ml^$document
@@ -275631,7 +275628,6 @@
 ||prokatvabakane.ru^$document
 ||prokilacextal.gq^$document
 ||prokilungosna.cf^$document
-||prokitchenwaresupply.com^$document
 ||prokliport.cf^$document
 ||prokobhotarel.tk^$document
 ||prokocakexiv.ml^$document
@@ -339472,7 +339468,6 @@
 ||thewellflouredkitchen.com^$document
 ||thewinbeatz-fr.fr^$document
 ||thewinbeatz.fr^$document
-||thewituka.shop^$document
 ||thewoodhouse.es^$document
 ||thewoodspalercha.gq^$document
 ||theword.xyz^$document
@@ -345603,7 +345598,6 @@
 ||tonickportatabsynch.ga^$document
 ||tonies-de.com^$document
 ||toniesrabattde.com^$document
-||toniesshop-de.com^$document
 ||toniesspielzeug.com^$document
 ||tonightnoteoften.bar^$document
 ||tonightpotentstiffen.com^$document
