@@ -93496,6 +93496,8 @@
 ::1 www.aspr8lt.cyou
 ::1 aspreslelanhive.gq
 ::1 www.aspreslelanhive.gq
+::1 asprime.fr
+::1 www.asprime.fr
 ::1 aspromalmeo.cf
 ::1 www.aspromalmeo.cf
 ::1 asprompl.xyz
@@ -121254,8 +121256,6 @@
 ::1 www.bizbet.fr
 ::1 bizcoladrama.cf
 ::1 www.bizcoladrama.cf
-::1 bizcox.net
-::1 www.bizcox.net
 ::1 bizdartrecva.tk
 ::1 www.bizdartrecva.tk
 ::1 bizgioucritook.ga
@@ -128462,6 +128462,8 @@
 ::1 www.bottegavenetafrance.fr
 ::1 bottegavenetasuomi.com
 ::1 www.bottegavenetasuomi.com
+::1 bottes-homme.fr
+::1 www.bottes-homme.fr
 ::1 bottescrispi.fr
 ::1 www.bottescrispi.fr
 ::1 bottesetsacs.fr
@@ -128478,6 +128480,8 @@
 ::1 www.bottfirsramcompplanva.ml
 ::1 bottgunmohemi.ml
 ::1 www.bottgunmohemi.ml
+::1 bottines-fourrees.fr
+::1 www.bottines-fourrees.fr
 ::1 bottinesetmanteaux.fr
 ::1 www.bottinesetmanteaux.fr
 ::1 bottkannnesslisimant.cf
@@ -131542,6 +131546,8 @@
 ::1 www.brennholzedegmbh.de
 ::1 brennholzescher.de
 ::1 www.brennholzescher.de
+::1 brennholzfriedrich.com
+::1 www.brennholzfriedrich.com
 ::1 brennholzgarten.de
 ::1 www.brennholzgarten.de
 ::1 brennholzhartig.de
@@ -136006,8 +136012,6 @@
 ::1 www.buntiphywebna.tk
 ::1 buntiwigsurug.tk
 ::1 www.buntiwigsurug.tk
-::1 buntnaturfamilie.com
-::1 www.buntnaturfamilie.com
 ::1 buntulanralong.tk
 ::1 www.buntulanralong.tk
 ::1 bunukn8.cyou
@@ -176272,6 +176276,8 @@
 ::1 www.commstaralamad.tk
 ::1 commune-annecy.fr
 ::1 www.commune-annecy.fr
+::1 commune-de-angerville.fr
+::1 www.commune-de-angerville.fr
 ::1 commune-de-saint-ouen.fr
 ::1 www.commune-de-saint-ouen.fr
 ::1 commune-poitiers.fr
@@ -192316,6 +192322,8 @@
 ::1 www.cultkickpriman.tk
 ::1 culttravemelfaapa.cf
 ::1 www.culttravemelfaapa.cf
+::1 cultura-prive.fr
+::1 www.cultura-prive.fr
 ::1 culturabulgara.org
 ::1 www.culturabulgara.org
 ::1 culturalbehavior.fr
@@ -211688,6 +211696,8 @@
 ::1 www.dickies-soldes.fr
 ::1 dickies.re
 ::1 www.dickies.re
+::1 dickiesfr.fr
+::1 www.dickiesfr.fr
 ::1 dickiesfrance.fr
 ::1 www.dickiesfrance.fr
 ::1 dickingrealsenf.web.app
@@ -263326,8 +263336,6 @@
 ::1 www.fc-lorient.fr
 ::1 fc-metz.fr
 ::1 www.fc-metz.fr
-::1 fc-moto-vip.com
-::1 www.fc-moto-vip.com
 ::1 fc-neman.ru
 ::1 www.fc-neman.ru
 ::1 fc-pflaumloch.de
@@ -274256,8 +274264,6 @@
 ::1 www.foktup.nl
 ::1 fokupasdoge.tk
 ::1 www.fokupasdoge.tk
-::1 fokusfinanz.com
-::1 www.fokusfinanz.com
 ::1 fokwj.cyou
 ::1 www.fokwj.cyou
 ::1 fol16hl.tokyo
@@ -309746,6 +309752,8 @@
 ::1 www.groupe-glsfrance.fr
 ::1 groupe-goursat.fr
 ::1 www.groupe-goursat.fr
+::1 groupe-hospitalier-nord-essonne.fr
+::1 www.groupe-hospitalier-nord-essonne.fr
 ::1 groupe-iliade.fr
 ::1 www.groupe-iliade.fr
 ::1 groupe-jean-floch.fr
@@ -314350,8 +314358,6 @@
 ::1 www.gymsharksoldes.fr
 ::1 gymsharkstore.fr
 ::1 www.gymsharkstore.fr
-::1 gymsharkstorejapan.net
-::1 www.gymsharkstorejapan.net
 ::1 gymsharkstores.fr
 ::1 www.gymsharkstores.fr
 ::1 gymsharkunitedstates.com
@@ -321382,8 +321388,6 @@
 ::1 www.hardwarefakeentertainment.com
 ::1 hardwaretoolzone.de
 ::1 www.hardwaretoolzone.de
-::1 hardwarewelt.com
-::1 www.hardwarewelt.com
 ::1 hardwarewerkzeugshop.com
 ::1 www.hardwarewerkzeugshop.com
 ::1 hardwealthhartsubgaso.tk
@@ -399686,6 +399690,8 @@
 ::1 www.lachovorcentha.ml
 ::1 lacie.dk
 ::1 www.lacie.dk
+::1 lacigognedusacrecoeur.fr
+::1 www.lacigognedusacrecoeur.fr
 ::1 lacivicadarfoboarioterme.it
 ::1 www.lacivicadarfoboarioterme.it
 ::1 lacjamardofstua.ga
@@ -425040,6 +425046,8 @@
 ::1 www.loveherbal.com
 ::1 lovehub.life
 ::1 www.lovehub.life
+::1 loveideaet.click
+::1 www.loveideaet.click
 ::1 loveisfreedomstore.com
 ::1 www.loveisfreedomstore.com
 ::1 lovekitchen.org
@@ -430238,6 +430246,8 @@
 ::1 www.lycee-charlespeguy.fr
 ::1 lycee-douai-biotech.fr
 ::1 www.lycee-douai-biotech.fr
+::1 lycee-georges-brassens.fr
+::1 www.lycee-georges-brassens.fr
 ::1 lycee-victor-lepine-normandie.fr
 ::1 www.lycee-victor-lepine-normandie.fr
 ::1 lyceebrequigny.fr
@@ -443706,6 +443716,8 @@
 ::1 www.megacasino1.fr
 ::1 megaccix.web.app
 ::1 www.megaccix.web.app
+::1 megacix.com
+::1 www.megacix.com
 ::1 megacomsoycom.tk
 ::1 www.megacomsoycom.tk
 ::1 megacontrol.eu
@@ -504116,8 +504128,6 @@
 ::1 www.on-linegolfballs.buzz
 ::1 on-outlet.shop
 ::1 www.on-outlet.shop
-::1 on-runningdeutschland.de
-::1 www.on-runningdeutschland.de
 ::1 on-runningfrance.fr
 ::1 www.on-runningfrance.fr
 ::1 on-view.eu
@@ -555502,6 +555512,8 @@
 ::1 www.pulitibrillanti.it
 ::1 pulits.xyz
 ::1 www.pulits.xyz
+::1 pull-col-roule.fr
+::1 www.pull-col-roule.fr
 ::1 pulladdmanmarkets.biz
 ::1 www.pulladdmanmarkets.biz
 ::1 pullanswer.com
@@ -557678,6 +557690,8 @@
 ::1 www.pyj1f6.cyou
 ::1 pyj6nla.cyou
 ::1 www.pyj6nla.cyou
+::1 pyjamas-femme.fr
+::1 www.pyjamas-femme.fr
 ::1 pyjamas-homme.fr
 ::1 www.pyjamas-homme.fr
 ::1 pyjamaspamper.com
@@ -581140,8 +581154,6 @@
 ::1 www.reinholdmetall.ee
 ::1 reinholdrasenmaher.com
 ::1 www.reinholdrasenmaher.com
-::1 reinholzexpress.com
-::1 www.reinholzexpress.com
 ::1 reinigungcampbad.com
 ::1 www.reinigungcampbad.com
 ::1 reinigungszubehor.com
@@ -591884,8 +591896,6 @@
 ::1 www.riowest.xyz
 ::1 riozdenbumpodogt.ml
 ::1 www.riozdenbumpodogt.ml
-::1 rip-curl.co.at
-::1 www.rip-curl.co.at
 ::1 rip-curl.fr
 ::1 www.rip-curl.fr
 ::1 ripabunavalr.tk
@@ -607228,6 +607238,8 @@
 ::1 www.sancvenlisoli.cf
 ::1 sandager-sandager.dk
 ::1 www.sandager-sandager.dk
+::1 sandale-compensee.fr
+::1 www.sandale-compensee.fr
 ::1 sandales-enfant.fr
 ::1 www.sandales-enfant.fr
 ::1 sandales-outlet.fr
@@ -649538,8 +649550,6 @@
 ::1 www.store.promomesh.com
 ::1 store.rensby.com
 ::1 www.store.rensby.com
-::1 store.roafy.com
-::1 www.store.roafy.com
 ::1 store190.top
 ::1 www.store190.top
 ::1 storearedfanchoide.tk
@@ -691036,8 +691046,6 @@
 ::1 www.tomsfrance.fr
 ::1 tomshuette-hohwacht.de
 ::1 www.tomshuette-hohwacht.de
-::1 tomsjapan.net
-::1 www.tomsjapan.net
 ::1 tomsparis.fr
 ::1 www.tomsparis.fr
 ::1 tomsplacefor.xyz
@@ -691916,8 +691924,6 @@
 ::1 www.topgirl.si
 ::1 topgjq.tokyo
 ::1 www.topgjq.tokyo
-::1 topglas.shop
-::1 www.topglas.shop
 ::1 topgnessuquar.ga
 ::1 www.topgnessuquar.ga
 ::1 topgolf.kr
@@ -692494,8 +692500,6 @@
 ::1 www.torportsalberstic.tk
 ::1 torq.xyz
 ::1 www.torq.xyz
-::1 torqueebikes.shop
-::1 www.torqueebikes.shop
 ::1 torquimetgu.ml
 ::1 www.torquimetgu.ml
 ::1 torquirampeastla.tk
@@ -714722,6 +714726,8 @@
 ::1 www.unive-catholille.fr
 ::1 unive-cotedazur.fr
 ::1 www.unive-cotedazur.fr
+::1 unive-gustave-eiffel.fr
+::1 www.unive-gustave-eiffel.fr
 ::1 unive-lille.fr
 ::1 www.unive-lille.fr
 ::1 unive-montp3.fr
@@ -728592,8 +728598,6 @@
 ::1 www.vendome-logistique.com
 ::1 vendomesaro.tk
 ::1 www.vendomesaro.tk
-::1 vendorhub.store
-::1 www.vendorhub.store
 ::1 vendormt2.pl
 ::1 www.vendormt2.pl
 ::1 vendostudio.pl
@@ -730774,8 +730778,6 @@
 ::1 www.vessfeherga.cf
 ::1 vessgettireaca.ga
 ::1 www.vessgettireaca.ga
-::1 vessijapan.net
-::1 www.vessijapan.net
 ::1 vessinederland.com
 ::1 www.vessinederland.com
 ::1 vessisdeutschland.com
