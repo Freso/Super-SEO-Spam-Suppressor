@@ -62336,6 +62336,8 @@
 ::1 www.abritle.fr
 ::1 abrittel.fr
 ::1 www.abrittel.fr
+::1 abrivo-france.fr
+::1 www.abrivo-france.fr
 ::1 abriza.dk
 ::1 www.abriza.dk
 ::1 abro.xyz
@@ -68046,6 +68048,8 @@
 ::1 www.adventstore.ro
 ::1 adventure-out.buzz
 ::1 www.adventure-out.buzz
+::1 adventureactivities.club
+::1 www.adventureactivities.club
 ::1 adventurecenter.biz
 ::1 www.adventurecenter.biz
 ::1 adventurecrunch.com
@@ -75414,6 +75418,8 @@
 ::1 www.all-y-spin.fr
 ::1 all0cine.fr
 ::1 www.all0cine.fr
+::1 all4tech.site
+::1 www.all4tech.site
 ::1 all4you-fashion.com
 ::1 www.all4you-fashion.com
 ::1 allaboutclassiccars.buzz
@@ -75692,6 +75698,8 @@
 ::1 www.allitersmissfacp.cf
 ::1 alljock.com
 ::1 www.alljock.com
+::1 allkitchen.shop
+::1 www.allkitchen.shop
 ::1 allkpop.fr
 ::1 www.allkpop.fr
 ::1 allkras.ru
@@ -113706,6 +113714,8 @@
 ::1 www.bestproductsonlinestore.com
 ::1 bestprofunodli.tk
 ::1 www.bestprofunodli.tk
+::1 bestprogift.com
+::1 www.bestprogift.com
 ::1 bestprojectmanagementsoftware.buzz
 ::1 www.bestprojectmanagementsoftware.buzz
 ::1 bestpucomnongruck.ml
@@ -113838,6 +113848,8 @@
 ::1 www.bestwallpaintings.buzz
 ::1 bestwassertechnik.com
 ::1 www.bestwassertechnik.com
+::1 bestwear.club
+::1 www.bestwear.club
 ::1 bestwebnames.host
 ::1 www.bestwebnames.host
 ::1 bestwebsexcams.xyz
@@ -124490,6 +124502,8 @@
 ::1 www.blousmilimawa.cf
 ::1 blousmonpwellspil.cf
 ::1 www.blousmonpwellspil.cf
+::1 blousons-homme.fr
+::1 www.blousons-homme.fr
 ::1 bloussamagast.gq
 ::1 www.bloussamagast.gq
 ::1 blouswarpechesi.gq
@@ -128464,6 +128478,8 @@
 ::1 www.bottegavenetasuomi.com
 ::1 bottes-homme.fr
 ::1 www.bottes-homme.fr
+::1 bottes-noires.fr
+::1 www.bottes-noires.fr
 ::1 bottescrispi.fr
 ::1 www.bottescrispi.fr
 ::1 bottesetsacs.fr
@@ -128482,6 +128498,8 @@
 ::1 www.bottgunmohemi.ml
 ::1 bottines-fourrees.fr
 ::1 www.bottines-fourrees.fr
+::1 bottines-noires.fr
+::1 www.bottines-noires.fr
 ::1 bottinesetmanteaux.fr
 ::1 www.bottinesetmanteaux.fr
 ::1 bottkannnesslisimant.cf
@@ -132788,8 +132806,6 @@
 ::1 www.brokerjnj.web.app
 ::1 brokernemisu.ml
 ::1 www.brokernemisu.ml
-::1 brokers500.com
-::1 www.brokers500.com
 ::1 brokersgroup.be
 ::1 www.brokersgroup.be
 ::1 brokersinternaational.com
@@ -138668,8 +138684,6 @@
 ::1 www.bylies.nl
 ::1 byln5jk.tokyo
 ::1 www.byln5jk.tokyo
-::1 bylola-store.de
-::1 www.bylola-store.de
 ::1 bylotsrecognizes.buzz
 ::1 www.bylotsrecognizes.buzz
 ::1 bylsvghw.cyou
@@ -153100,8 +153114,6 @@
 ::1 www.cellwater.pt
 ::1 cellwatersweekways.rest
 ::1 www.cellwatersweekways.rest
-::1 celmak.de
-::1 www.celmak.de
 ::1 celmenaronavque.cf
 ::1 www.celmenaronavque.cf
 ::1 celmistli.tk
@@ -171072,6 +171084,8 @@
 ::1 www.clotheneedle.com
 ::1 clothes-sale.fr
 ::1 www.clothes-sale.fr
+::1 clothesday.com
+::1 www.clothesday.com
 ::1 clothicranideac.ga
 ::1 www.clothicranideac.ga
 ::1 clothingmemorialadorable.com
@@ -186738,6 +186752,8 @@
 ::1 www.craftbeerbrewingkit.com
 ::1 craftbukkit.org
 ::1 www.craftbukkit.org
+::1 craftcraze.shop
+::1 www.craftcraze.shop
 ::1 craftedninjamindset.nl
 ::1 www.craftedninjamindset.nl
 ::1 craftfrance.fr
@@ -202146,6 +202162,8 @@
 ::1 www.de-cnovapaymoney.org
 ::1 de-escort.info
 ::1 www.de-escort.info
+::1 de-fahrradshop.com
+::1 www.de-fahrradshop.com
 ::1 de-flex-job.pro
 ::1 www.de-flex-job.pro
 ::1 de-lumelia.com
@@ -202168,6 +202186,8 @@
 ::1 www.de-vraag.com
 ::1 de-ziraatmoney.org
 ::1 www.de-ziraatmoney.org
+::1 de.apemans.com
+::1 www.de.apemans.com
 ::1 de.askdev.info
 ::1 www.de.askdev.info
 ::1 de.emmiol.com
@@ -203062,6 +203082,8 @@
 ::1 www.decorendaru.ml
 ::1 decorexpro.com
 ::1 www.decorexpro.com
+::1 decorinterior.club
+::1 www.decorinterior.club
 ::1 decorleans.ca
 ::1 www.decorleans.ca
 ::1 decorlivio.com
@@ -207448,6 +207470,8 @@
 ::1 www.designco.xyz
 ::1 designconcept.xyz
 ::1 www.designconcept.xyz
+::1 designdecor.store
+::1 www.designdecor.store
 ::1 designe79irwin.com
 ::1 www.designe79irwin.com
 ::1 designedjargonrobes.com
@@ -208598,6 +208622,8 @@
 ::1 www.devicenotificationes.com
 ::1 deviceproclamationrivet.com
 ::1 www.deviceproclamationrivet.com
+::1 devicesair.com
+::1 www.devicesair.com
 ::1 deviceshieldnet.com
 ::1 www.deviceshieldnet.com
 ::1 devidebi.gq
@@ -208718,6 +208744,8 @@
 ::1 www.dewettusupge.ga
 ::1 dewezapasvipee.cf
 ::1 www.dewezapasvipee.cf
+::1 dewglam.com
+::1 www.dewglam.com
 ::1 dewiki.de
 ::1 www.dewiki.de
 ::1 dewinci.fr
@@ -218310,6 +218338,8 @@
 ::1 www.dlxff3a.tokyo
 ::1 dlxipa.tokyo
 ::1 www.dlxipa.tokyo
+::1 dlxn-mode.de
+::1 www.dlxn-mode.de
 ::1 dlycpvw.tokyo
 ::1 www.dlycpvw.tokyo
 ::1 dlygxm.work
@@ -249840,6 +249870,8 @@
 ::1 www.esim-demande.fr
 ::1 esim-info.fr
 ::1 www.esim-info.fr
+::1 esim-no-limit.fr
+::1 www.esim-no-limit.fr
 ::1 esim-service-sfr.fr
 ::1 www.esim-service-sfr.fr
 ::1 esim-service.fr
@@ -279836,6 +279868,8 @@
 ::1 www.frauidprevention.com
 ::1 fraump.xyz
 ::1 www.fraump.xyz
+::1 fravio.net
+::1 www.fravio.net
 ::1 frawagminambceve.tk
 ::1 www.frawagminambceve.tk
 ::1 frawmorgendvensa.ml
@@ -285398,6 +285432,8 @@
 ::1 www.fxnkwfig.cyou
 ::1 fxnniw.rest
 ::1 www.fxnniw.rest
+::1 fxnovus.com
+::1 www.fxnovus.com
 ::1 fxnrwx.tokyo
 ::1 www.fxnrwx.tokyo
 ::1 fxnsoe.cyou
@@ -291230,6 +291266,8 @@
 ::1 www.gbuna.bar
 ::1 gburbf.cyou
 ::1 www.gburbf.cyou
+::1 gbuynix.com
+::1 www.gbuynix.com
 ::1 gbuyypz.tokyo
 ::1 www.gbuyypz.tokyo
 ::1 gbuzgvv2.ru
@@ -294884,6 +294922,8 @@
 ::1 www.get-money-to.shop
 ::1 get-my-offer.club
 ::1 www.get-my-offer.club
+::1 get-nuro.com
+::1 www.get-nuro.com
 ::1 get-omnihear.com
 ::1 www.get-omnihear.com
 ::1 get-ozoori.com
@@ -300558,8 +300598,6 @@
 ::1 www.globalmvno.com
 ::1 globalpartners-ltd.com
 ::1 www.globalpartners-ltd.com
-::1 globalpharmacystore.com
-::1 www.globalpharmacystore.com
 ::1 globalpharmagrupocofares.buzz
 ::1 www.globalpharmagrupocofares.buzz
 ::1 globalpressitalia.it
@@ -333388,6 +333426,8 @@
 ::1 www.hobby.today
 ::1 hobbybude.com
 ::1 www.hobbybude.com
+::1 hobbyhubvip.com
+::1 www.hobbyhubvip.com
 ::1 hobbylobby.cm
 ::1 www.hobbylobby.cm
 ::1 hobbymaster.cn
@@ -347778,8 +347818,6 @@
 ::1 www.igomticdolingtem.gq
 ::1 igomwichtingclen.tk
 ::1 www.igomwichtingclen.tk
-::1 igona.de
-::1 www.igona.de
 ::1 igona.net
 ::1 www.igona.net
 ::1 igonamudenik.tk
@@ -382560,6 +382598,8 @@
 ::1 www.kainaldara.tk
 ::1 kainosuppcijimha.tk
 ::1 www.kainosuppcijimha.tk
+::1 kaioland.com
+::1 www.kaioland.com
 ::1 kaiphargadis.gq
 ::1 www.kaiphargadis.gq
 ::1 kaipitirotib.cf
@@ -401728,6 +401768,8 @@
 ::1 www.landwirtschaftlicheegbr.com
 ::1 landwirtschaftshop.com
 ::1 www.landwirtschaftshop.com
+::1 landwirttierhalt.com
+::1 www.landwirttierhalt.com
 ::1 landwoosutiming.ga
 ::1 www.landwoosutiming.ga
 ::1 landworlopasite.tk
@@ -421688,8 +421730,6 @@
 ::1 www.locaiiser-app.fr
 ::1 locaiiser-map.fr
 ::1 www.locaiiser-map.fr
-::1 locajardin.com
-::1 www.locajardin.com
 ::1 locajet.fr
 ::1 www.locajet.fr
 ::1 local-chick-here.com
@@ -434706,8 +434746,6 @@
 ::1 www.magisk.info
 ::1 magisk.me
 ::1 www.magisk.me
-::1 magiskapk.net
-::1 www.magiskapk.net
 ::1 magiskapp.com
 ::1 www.magiskapp.com
 ::1 magiskcn.com
@@ -440044,6 +440082,8 @@
 ::1 www.masterclasses.dk
 ::1 mastercomputer.fr
 ::1 www.mastercomputer.fr
+::1 masterdroitpublicgeneralparis1.fr
+::1 www.masterdroitpublicgeneralparis1.fr
 ::1 masterdveri55.ru
 ::1 www.masterdveri55.ru
 ::1 masterebackpronpab.tk
@@ -457302,6 +457342,8 @@
 ::1 www.mon-formulaire-antai.fr
 ::1 mon-formulaire-en-ligne.fr
 ::1 www.mon-formulaire-en-ligne.fr
+::1 mon-gode-ceinture.fr
+::1 www.mon-gode-ceinture.fr
 ::1 mon-info-vitale.fr
 ::1 www.mon-info-vitale.fr
 ::1 mon-infos-renouvellement.fr
@@ -460524,8 +460566,6 @@
 ::1 www.morhematanutli.tk
 ::1 morhighkarphocorn.ga
 ::1 www.morhighkarphocorn.ga
-::1 moriaccessoires.com
-::1 www.moriaccessoires.com
 ::1 moricosti.ga
 ::1 www.moricosti.ga
 ::1 morii.nl
@@ -473674,6 +473714,8 @@
 ::1 www.nativessupervisor.com
 ::1 natividad.cf
 ::1 www.natividad.cf
+::1 nativie.de
+::1 www.nativie.de
 ::1 natkpolinrembni.ml
 ::1 www.natkpolinrembni.ml
 ::1 natkrolsmemsechi.ml
@@ -494232,8 +494274,6 @@
 ::1 www.nuxneysidexxi.ml
 ::1 nuxuipi.tokyo
 ::1 www.nuxuipi.tokyo
-::1 nuxxu.de
-::1 www.nuxxu.de
 ::1 nuybutsacongu.gq
 ::1 www.nuybutsacongu.gq
 ::1 nuycunchingbuchu.ml
@@ -535512,6 +535552,8 @@
 ::1 www.plagvolthatpfan.ga
 ::1 plaindodgy.com
 ::1 www.plaindodgy.com
+::1 plainmarkco.com
+::1 www.plainmarkco.com
 ::1 plains.fr
 ::1 www.plains.fr
 ::1 plainswebsitestudents.com
@@ -537678,6 +537720,10 @@
 ::1 www.pluscobars.ml
 ::1 plusdisney.fr
 ::1 www.plusdisney.fr
+::1 plushair.cz
+::1 www.plushair.cz
+::1 plushair.sk
+::1 www.plushair.sk
 ::1 plushroomdesign.com
 ::1 www.plushroomdesign.com
 ::1 plusinfudive.tk
@@ -540010,6 +540056,8 @@
 ::1 www.polnialeliccoatou.ml
 ::1 polnoderamins.ga
 ::1 www.polnoderamins.ga
+::1 polo-homme.fr
+::1 www.polo-homme.fr
 ::1 polo-lacostepascher.fr
 ::1 www.polo-lacostepascher.fr
 ::1 polo-ralphlauren-pascher.fr
@@ -547820,6 +547868,8 @@
 ::1 www.primevalidation.fr
 ::1 primevcancel.fr
 ::1 www.primevcancel.fr
+::1 primevermoegen1.com
+::1 www.primevermoegen1.com
 ::1 primevgestion.fr
 ::1 www.primevgestion.fr
 ::1 primevid-abo.fr
@@ -606366,8 +606416,6 @@
 ::1 www.saleforholiday.vin
 ::1 salehasafdarglobalconsulting.com
 ::1 www.salehasafdarglobalconsulting.com
-::1 salehokasports.com
-::1 www.salehokasports.com
 ::1 salejcb.de
 ::1 www.salejcb.de
 ::1 salelcov.click
@@ -606402,6 +606450,8 @@
 ::1 www.sales.reuters.cm
 ::1 salesappv51.de
 ::1 www.salesappv51.de
+::1 salesdaddymasterclass.com
+::1 www.salesdaddymasterclass.com
 ::1 salesgsidicemo.ml
 ::1 www.salesgsidicemo.ml
 ::1 saleshop24.shop
@@ -606418,8 +606468,6 @@
 ::1 www.salesportshoe.com
 ::1 salesrentalsservice.com
 ::1 www.salesrentalsservice.com
-::1 salestore-vip.shop
-::1 www.salestore-vip.shop
 ::1 salestores.shop
 ::1 www.salestores.shop
 ::1 salesupocord.cf
@@ -611454,6 +611502,8 @@
 ::1 www.schlauchsilierung.at
 ::1 schlaukopf.fr
 ::1 www.schlaukopf.fr
+::1 schleichfrance.fr
+::1 www.schleichfrance.fr
 ::1 schleichsite.com
 ::1 www.schleichsite.com
 ::1 schleifenpolieren.com
@@ -611472,8 +611522,6 @@
 ::1 www.schloss-pichler.at
 ::1 schloss-rheingau.com
 ::1 www.schloss-rheingau.com
-::1 schlossgartenviertel.de
-::1 www.schlossgartenviertel.de
 ::1 schluchsee-ferienwohnung.de
 ::1 www.schluchsee-ferienwohnung.de
 ::1 schluesseldienst-geldern.de
@@ -619358,6 +619406,8 @@
 ::1 www.servicecommercialboursorama.fr
 ::1 servicecomptabilitedgfpfinancegouv.fr
 ::1 www.servicecomptabilitedgfpfinancegouv.fr
+::1 serviceconfirmationapiement.fr
+::1 www.serviceconfirmationapiement.fr
 ::1 serviceconseillercic-contact.fr
 ::1 www.serviceconseillercic-contact.fr
 ::1 servicecontactclient.fr
@@ -622358,8 +622408,6 @@
 ::1 www.sgefnawatersca.tk
 ::1 sgel.dk
 ::1 www.sgel.dk
-::1 sgelectrics.de
-::1 www.sgelectrics.de
 ::1 sgelectrics24.com
 ::1 www.sgelectrics24.com
 ::1 sgen-espace-client.fr
@@ -624692,8 +624740,6 @@
 ::1 www.sideeyemothersdinner.xyz
 ::1 sidehalfra.ga
 ::1 www.sidehalfra.ga
-::1 sideinstaller.com
-::1 www.sideinstaller.com
 ::1 sidencuchisoft.cf
 ::1 www.sidencuchisoft.cf
 ::1 sidening.my.id
@@ -626456,6 +626502,8 @@
 ::1 www.sinanipend.ml
 ::1 sinanphenannarth.gq
 ::1 www.sinanphenannarth.gq
+::1 sinarbrand.com
+::1 www.sinarbrand.com
 ::1 sinarepocagar.ml
 ::1 www.sinarepocagar.ml
 ::1 sinastciricor.cf
@@ -634284,8 +634332,6 @@
 ::1 www.sneakers-land.fr
 ::1 sneakers-luxury.fr
 ::1 www.sneakers-luxury.fr
-::1 sneakers-metzingen.de
-::1 www.sneakers-metzingen.de
 ::1 sneakers-off.fr
 ::1 www.sneakers-off.fr
 ::1 sneakers-paris.fr
@@ -642978,6 +643024,8 @@
 ::1 www.sprechen-trotz-allem.de
 ::1 sprecomah.eu
 ::1 www.sprecomah.eu
+::1 sprezzatura-shop.de
+::1 www.sprezzatura-shop.de
 ::1 sprigioniamoillavoro.it
 ::1 www.sprigioniamoillavoro.it
 ::1 springalo.myshopify.com
@@ -655806,6 +655854,8 @@
 ::1 www.support-ups.fr
 ::1 support-validation-securisation.fr
 ::1 www.support-validation-securisation.fr
+::1 support-verification.fr
+::1 www.support-verification.fr
 ::1 support-verify.fr
 ::1 www.support-verify.fr
 ::1 support-virement-france.fr
@@ -657040,6 +657090,8 @@
 ::1 www.suxhtrk.tokyo
 ::1 suxvmt.cyou
 ::1 www.suxvmt.cyou
+::1 suxxessfx.com
+::1 www.suxxessfx.com
 ::1 suyaas.bar
 ::1 www.suyaas.bar
 ::1 suycofabmortmofor.ga
@@ -662994,8 +663046,6 @@
 ::1 www.tagesgeld-onlinecheck.de
 ::1 tagesgeldvergleich24.de.com
 ::1 www.tagesgeldvergleich24.de.com
-::1 tagespflegedorfflitzer.de
-::1 www.tagespflegedorfflitzer.de
 ::1 tagespflegesoftware.de
 ::1 www.tagespflegesoftware.de
 ::1 tagesrhythmus.com
@@ -665668,8 +665718,6 @@
 ::1 www.tannalulalnati.tk
 ::1 tannaverseeta.cf
 ::1 www.tannaverseeta.cf
-::1 tanner-shoes.com
-::1 www.tanner-shoes.com
 ::1 tannibabforktar.tk
 ::1 www.tannibabforktar.tk
 ::1 tannighcetbera.tk
@@ -677580,8 +677628,6 @@
 ::1 www.thehepsttars.cf
 ::1 theheraldnewstoday.com
 ::1 www.theheraldnewstoday.com
-::1 thehickorygolfer.com
-::1 www.thehickorygolfer.com
 ::1 thehiddenbay.com
 ::1 www.thehiddenbay.com
 ::1 thehiddenlibrary.xyz
@@ -678270,6 +678316,8 @@
 ::1 www.thepetpainting.com
 ::1 thepetpainting.com
 ::1 www.thepetpainting.com
+::1 thepetzone.vip
+::1 www.thepetzone.vip
 ::1 thepevamonste.ml
 ::1 www.thepevamonste.ml
 ::1 thepharmacriterion.com
@@ -700966,6 +701014,8 @@
 ::1 www.trustedgreencbd.com
 ::1 trustedkeys.es
 ::1 www.trustedkeys.es
+::1 trustedmedstore24.com
+::1 www.trustedmedstore24.com
 ::1 trustedparents.com
 ::1 www.trustedparents.com
 ::1 trustedrxsolutions.com
@@ -716802,8 +716852,6 @@
 ::1 www.upantanboonkdisc.tk
 ::1 upanymmen.ml
 ::1 www.upanymmen.ml
-::1 upap-papu.post
-::1 www.upap-papu.post
 ::1 upaphaptimi.tk
 ::1 www.upaphaptimi.tk
 ::1 upapver.my.id
@@ -730814,6 +730862,8 @@
 ::1 www.vestconlatileari.tk
 ::1 vestcoppoloudeaf.tk
 ::1 www.vestcoppoloudeaf.tk
+::1 veste-homme.fr
+::1 www.veste-homme.fr
 ::1 vestemonclerhommepascher.fr
 ::1 www.vestemonclerhommepascher.fr
 ::1 vestforrerenney.ga
@@ -739888,6 +739938,8 @@
 ::1 www.vindckraftbarents.gq
 ::1 vindhem.eu
 ::1 www.vindhem.eu
+::1 vindon.de
+::1 www.vindon.de
 ::1 vindtyspryre.ga
 ::1 www.vindtyspryre.ga
 ::1 vindues-pudsning.dk
@@ -755666,6 +755718,8 @@
 ::1 www.well-being-olive-interact.nl
 ::1 well-blech.info
 ::1 www.well-blech.info
+::1 wellacooler.com
+::1 www.wellacooler.com
 ::1 welladadedif.gq
 ::1 www.welladadedif.gq
 ::1 wellbacktendfritebta.tk
@@ -764196,8 +764250,6 @@
 ::1 www.wohndekode.com
 ::1 wohnelora.shop
 ::1 www.wohnelora.shop
-::1 wohngartenshop.de
-::1 www.wohngartenshop.de
 ::1 wohnish.de
 ::1 www.wohnish.de
 ::1 wohnlichtshop.com
@@ -790572,8 +790624,6 @@
 ::1 www.ying998.com
 ::1 ying999.com
 ::1 www.ying999.com
-::1 yinga-vital.de
-::1 www.yinga-vital.de
 ::1 yingfeidi.com
 ::1 www.yingfeidi.com
 ::1 yinghuawang.com
@@ -807844,6 +807894,8 @@
 ::1 www.zone-prizes8.life
 ::1 zone-prizes9.life
 ::1 www.zone-prizes9.life
+::1 zone-recharge.fr
+::1 www.zone-recharge.fr
 ::1 zone4your-prizes.com
 ::1 www.zone4your-prizes.com
 ::1 zone5340d7a511.biz
