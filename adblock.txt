@@ -44337,7 +44337,6 @@
 ||aquaristikteichstore.com^$document
 ||aquariumfishsource.com^$document
 ||aquariumzubehor24.com^$document
-||aquascapers-galerie.com^$document
 ||aquaschuheshop.com^$document
 ||aquataliaparis.fr^$document
 ||aquawin-fr.fr^$document
@@ -53403,7 +53402,6 @@
 ||basduffpowmenes.tk^$document
 ||base-usps.top^$document
 ||baseareascountry.biz^$document
-||baseballcapshop.de^$document
 ||baseballindoorcorporal.com^$document
 ||baseballoutlet.pl^$document
 ||basebawnds.gq^$document
@@ -54436,7 +54434,6 @@
 ||bdxccyv.tokyo^$document
 ||bdxdtd.rest^$document
 ||bdxdwl.bar^$document
-||bdxkepem.shop^$document
 ||bdxkhm.bar^$document
 ||bdxude.cyou^$document
 ||bdy1l.cyou^$document
@@ -62611,6 +62608,7 @@
 ||bmk20e.shop^$document
 ||bmkbqg.shop^$document
 ||bmkhbf.tokyo^$document
+||bmkprofisolar-de.com^$document
 ||bmksmjd.tokyo^$document
 ||bmlhgb.tokyo^$document
 ||bmlhtc.rest^$document
@@ -91502,7 +91500,6 @@
 ||coopfragole.it^$document
 ||coopgloria.it^$document
 ||coopgs.ga^$document
-||cooponline.de^$document
 ||coopturnpelporsla.ml^$document
 ||coopvoli.it^$document
 ||cooraan.bar^$document
@@ -99489,7 +99486,6 @@
 ||danielcasino.fr^$document
 ||danielibanez.xyz^$document
 ||danieliu.xyz^$document
-||danielius-rogovas.com^$document
 ||danielnestor93.xyz^$document
 ||danielohoulette.xyz^$document
 ||danielovicci.com^$document
@@ -117166,6 +117162,7 @@
 ||edenredservices.fr^$document
 ||edenredsolutions.fr^$document
 ||edenredsupport.fr^$document
+||edentech-handel.com^$document
 ||edepadadntinbup.tk^$document
 ||ederazehujom.tk^$document
 ||edersulymi.ga^$document
@@ -134349,6 +134346,7 @@
 ||finaqimumevi.cf^$document
 ||finaretermuder.ga^$document
 ||finarte.es^$document
+||finasport.de^$document
 ||finate.xyz^$document
 ||finauact.my.id^$document
 ||finaurex.com^$document
@@ -143968,7 +143966,6 @@
 ||gaborchaussure.fr^$document
 ||gaborparis.fr^$document
 ||gaborsfrance.fr^$document
-||gaborshoesoutlet.shop^$document
 ||gaborsverige.com^$document
 ||gaboumodescdi.ml^$document
 ||gabpectkefi.ml^$document
@@ -146370,6 +146367,7 @@
 ||geldermans.com^$document
 ||geldertchartiri.ga^$document
 ||geldgapodinat.cf^$document
+||geldpro.ai^$document
 ||geldrimistlatropu.cf^$document
 ||geldrocwestdercomp.cf^$document
 ||geldsigncarlper.ml^$document
@@ -265582,7 +265580,6 @@
 ||philippinesplant.org^$document
 ||philippinevisa.com^$document
 ||philippstassen.xyz^$document
-||philippsthomas.com^$document
 ||philipsfrance.fr^$document
 ||philldingmopbe.tk^$document
 ||phillee-sports.de^$document
@@ -300491,8 +300488,11 @@
 ||runcsenlozap.tk^$document
 ||rund-ums-pony-de.de^$document
 ||rundegeraperde.tk^$document
+||rundfunkbeitrag-24.de^$document
 ||rundfunkbeitrag-portal-online.de^$document
+||rundfunkbeitrag-service.de^$document
 ||rundfunkbeitragsserviceonline.de^$document
+||rundfunkonline.de^$document
 ||rundfunkportal.de^$document
 ||rundiffusion.com^$document
 ||rundrejser.eu^$document
@@ -391779,7 +391779,6 @@
 ||xxxhotblog.buzz^$document
 ||xxxlibz.com^$document
 ||xxxlogo.dk^$document
-||xxxlutz-eu.shop^$document
 ||xxxmeri.com^$document
 ||xxxmessages.com^$document
 ||xxxmom.webcam^$document
