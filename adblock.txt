@@ -43877,6 +43877,7 @@
 ||applicanttowardsbureau.com^$document
 ||applicanttrackingsoftware.buzz^$document
 ||applicatiltedmain.com^$document
+||application-betify.fr^$document
 ||application-esta.fr^$document
 ||application-g7.fr^$document
 ||application-prime.fr^$document
@@ -43961,6 +43962,7 @@
 ||apps-clients-pass-secu-sg-assurances.fr^$document
 ||apps-clients-vocal.fr^$document
 ||apps-ip.xyz^$document
+||apps-localiser.fr^$document
 ||apps-mailorangebank.fr^$document
 ||apps-nickel.fr^$document
 ||apps-prime.fr^$document
@@ -48762,7 +48764,6 @@
 ||auraboutique-shop.com^$document
 ||auracasino.fr^$document
 ||auraconventmean.com^$document
-||auradeals.shop^$document
 ||auralouf.xyz^$document
 ||auray-communaute.fr^$document
 ||aurbiven.xyz^$document
@@ -57244,16 +57245,24 @@
 ||betiffy.fr^$document
 ||betify--fr.fr^$document
 ||betify-1.fr^$document
+||betify-10.fr^$document
+||betify-11.fr^$document
+||betify-8.fr^$document
+||betify-9.fr^$document
 ||betify-android.fr^$document
 ||betify-apk.fr^$document
 ||betify-app.fr^$document
+||betify-application.fr^$document
 ||betify-applicationbonus.fr^$document
 ||betify-applicationconnexion.fr^$document
 ||betify-apps.fr^$document
+||betify-avis-retrait.fr^$document
 ||betify-bonus-code.fr^$document
+||betify-bonus-de-bienvenue.fr^$document
 ||betify-bonus.fr^$document
 ||betify-bonusconnexion.fr^$document
 ||betify-casino-app.fr^$document
+||betify-casino-application.fr^$document
 ||betify-casino-avis.fr^$document
 ||betify-casino-bonus-fr.fr^$document
 ||betify-casino-bonus-france.fr^$document
@@ -57296,6 +57305,7 @@
 ||betify-casinologin.fr^$document
 ||betify-casinos.fr^$document
 ||betify-casinos1.fr^$document
+||betify-code-promo.fr^$document
 ||betify-connexion.fr^$document
 ||betify-download-apk.fr^$document
 ||betify-download.fr^$document
@@ -57311,22 +57321,28 @@
 ||betify-frcasino.fr^$document
 ||betify-game.fr^$document
 ||betify-games.fr^$document
+||betify-inscription.fr^$document
 ||betify-ios.fr^$document
 ||betify-jeu.fr^$document
 ||betify-joue.fr^$document
 ||betify-jouer.fr^$document
+||betify-live.fr^$document
 ||betify-login.fr^$document
 ||betify-mobile.fr^$document
 ||betify-official-site.fr^$document
 ||betify-officiel1.fr^$document
 ||betify-officiel3.fr^$document
+||betify-offre-de-bienvenue.fr^$document
 ||betify-online.fr^$document
+||betify-paris-sportif.fr^$document
 ||betify-paris.fr^$document
 ||betify-ph.fr^$document
 ||betify-play.fr^$document
 ||betify-pro.fr^$document
 ||betify-promo.fr^$document
+||betify-retrait-avis.fr^$document
 ||betify-review.fr^$document
+||betify-se-connecter.fr^$document
 ||betify-sh.fr^$document
 ||betify-sign-in.fr^$document
 ||betify-site-officiel.fr^$document
@@ -57375,6 +57391,7 @@
 ||betifycasino11.fr^$document
 ||betifycasino3.fr^$document
 ||betifycasino4.fr^$document
+||betifycasinobonus.fr^$document
 ||betifycasinoconnexion.fr^$document
 ||betifycasinoenligne.fr^$document
 ||betifycasinofr.fr^$document
@@ -57395,6 +57412,7 @@
 ||betifyfrancecasino.fr^$document
 ||betifyfrcasino.fr^$document
 ||betifygame.fr^$document
+||betifyinscription.fr^$document
 ||betifyjeu.fr^$document
 ||betifyjeux.fr^$document
 ||betifylegal.fr^$document
@@ -57408,6 +57426,7 @@
 ||betifys-casino.fr^$document
 ||betifys-french.fr^$document
 ||betifysh.fr^$document
+||betifysite.fr^$document
 ||betifysiteofficiel.fr^$document
 ||betigma-casino.fr^$document
 ||betigmacasino.fr^$document
@@ -64241,6 +64260,7 @@
 ||bottegavenetasuomi.com^$document
 ||bottes-homme.fr^$document
 ||bottes-noires.fr^$document
+||bottes-vernies.fr^$document
 ||bottescrispi.fr^$document
 ||bottesetsacs.fr^$document
 ||botteshunter.fr^$document
@@ -64251,6 +64271,7 @@
 ||bottgunmohemi.ml^$document
 ||bottines-fourrees.fr^$document
 ||bottines-noires.fr^$document
+||bottines-talon-aiguille.fr^$document
 ||bottinesetmanteaux.fr^$document
 ||bottkannnesslisimant.cf^$document
 ||bottle-bottle.fr^$document
@@ -72645,6 +72666,7 @@
 ||cardiafraten.tk^$document
 ||cardibimatape.ml^$document
 ||cardifbnpparibas.fr^$document
+||cardigans-homme.fr^$document
 ||cardina68embrace.com^$document
 ||cardinal-casino.fr^$document
 ||cardinalboxes.com^$document
@@ -74814,6 +74836,7 @@
 ||caspuj.rest^$document
 ||caspulesundby.tk^$document
 ||casquade.fr^$document
+||casquette-homme.fr^$document
 ||casquetteoutlet.fr^$document
 ||casquetteshop.fr^$document
 ||casrepimactiter.gq^$document
@@ -86759,6 +86782,7 @@
 ||code-paper.com^$document
 ||code-promo-amazon.fr^$document
 ||code-promo-betify-casino.fr^$document
+||code-promo-betify.fr^$document
 ||code.i-harness.com^$document
 ||code911.top^$document
 ||codeaflasher.fr^$document
@@ -86798,6 +86822,7 @@
 ||codengineering.ru^$document
 ||codenong.com^$document
 ||codepcs.fr^$document
+||codepromobetify.fr^$document
 ||coder-solution-jp.com^$document
 ||coder-solution-ru.com^$document
 ||coder.gay^$document
@@ -89880,6 +89905,7 @@
 ||connexion-banquepostale.fr^$document
 ||connexion-banx0.fr^$document
 ||connexion-banxo.fr^$document
+||connexion-betify.fr^$document
 ||connexion-bnp-paribas.fr^$document
 ||connexion-bnpparibas-banque.fr^$document
 ||connexion-bnpparibas.fr^$document
@@ -103039,7 +103065,6 @@
 ||depot-official-store.com^$document
 ||depot-prime.fr^$document
 ||depot-products.cyou^$document
-||depot-sale.top^$document
 ||depot-telechargementdubordereau.fr^$document
 ||depotabtaitiose.gq^$document
 ||depotbury.com^$document
@@ -111999,7 +112024,6 @@
 ||drenrahela.web.app^$document
 ||drenrentvibesthalffe.ga^$document
 ||drensupptiriveno.tk^$document
-||dreodeutschland-de.com^$document
 ||dreodeutschland.com^$document
 ||drepapretore.tk^$document
 ||dresabaleh.tk^$document
@@ -119678,6 +119702,7 @@
 ||elitecasino.fr^$document
 ||elitecasinofr.fr^$document
 ||eliteforgetful.com^$document
+||elitefr.fr^$document
 ||eliteherald.com^$document
 ||elitelosangeles.biz^$document
 ||elitemailloshop.fr^$document
@@ -150300,6 +150325,7 @@
 ||globalmetal.fr^$document
 ||globalmvno.com^$document
 ||globalpartners-ltd.com^$document
+||globalpharmacystore.com^$document
 ||globalpharmagrupocofares.buzz^$document
 ||globalpressitalia.it^$document
 ||globalprofits.life^$document
@@ -152075,7 +152101,6 @@
 ||goodcheat.com^$document
 ||goodensolarenergylimited.com^$document
 ||goodereader.com^$document
-||goodersatzteileshop.com^$document
 ||goodfaimomelta.tk^$document
 ||goodgecolachi.ml^$document
 ||goodgir.net^$document
@@ -167203,6 +167228,7 @@
 ||holzundwerkzeug-bestequalitat.de^$document
 ||holzverkauf-lfl.shop^$document
 ||holzwaermedirekt.de^$document
+||holzweilerfrance.fr^$document
 ||holzwerke-unikat.de^$document
 ||holzwerks.de^$document
 ||hom2cxi.cyou^$document
@@ -195012,6 +195038,7 @@
 ||kiwg80y.shop^$document
 ||kiwhimattmodecomp.tk^$document
 ||kiwi-web.it^$document
+||kiwidrug.com^$document
 ||kiwifunk.com^$document
 ||kiwihelme.de^$document
 ||kiwinnorozurcho.tk^$document
@@ -207913,6 +207940,7 @@
 ||lilizaromi.ml^$document
 ||lilkxm.tokyo^$document
 ||lille-ac.fr^$document
+||lille-chu.fr^$document
 ||lille-fourriere.fr^$document
 ||lille-ieseg.fr^$document
 ||lille1university.fr^$document
@@ -231604,6 +231632,7 @@
 ||mrcatcasino.fr^$document
 ||mrcgihosting.biz^$document
 ||mrcls.pl^$document
+||mrcolis-suivi.fr^$document
 ||mrcpep.shop^$document
 ||mrctny.work^$document
 ||mrcuvv.bar^$document
@@ -245215,6 +245244,7 @@
 ||notification-ameli.fr^$document
 ||notification-assurance.fr^$document
 ||notification-auto.fr^$document
+||notification-bpaca-banquepopulaire.fr^$document
 ||notification-ca-aquitaine.fr^$document
 ||notification-carefour.fr^$document
 ||notification-chronopost.fr^$document
@@ -252337,7 +252367,6 @@
 ||onevrila.tk^$document
 ||onewithmotherscareers.buzz^$document
 ||oneworld99.com^$document
-||onex-trade.com^$document
 ||onexapcona.tk^$document
 ||onexception.dev^$document
 ||onexrisin.cf^$document
@@ -254324,7 +254353,6 @@
 ||orderedbeat.com^$document
 ||orderflowers.xyz^$document
 ||orderonceareanight.biz^$document
-||orderrxstore.com^$document
 ||orders-prime.fr^$document
 ||orderspointsheworks.biz^$document
 ||orderumbrella.com^$document
@@ -276758,7 +276786,6 @@
 ||prozbekrofacmijo.ga^$document
 ||prozdjecia.pl^$document
 ||prozeltiolinbooti.cf^$document
-||prozess-profi.de^$document
 ||prozgagahydingmou.tk^$document
 ||prozhardsweetjeanphoewen.cf^$document
 ||prozinercernigh.gq^$document
@@ -298912,6 +298939,7 @@
 ||rouconrounddenaramb.tk^$document
 ||roudpiguawhositick.tk^$document
 ||roueklinesesor.tk^$document
+||rouen-chu.fr^$document
 ||rouen2008.fr^$document
 ||roufenliagecahigh.gq^$document
 ||rougbaycore.cf^$document
@@ -311752,6 +311780,7 @@
 ||shop-pecuni.at^$document
 ||shop-pharmaccie.fr^$document
 ||shop-pharmacie-france.com^$document
+||shop-pharmacie-france.net^$document
 ||shop-pierce.com^$document
 ||shop-prime.fr^$document
 ||shop-redaction.com^$document
@@ -314194,6 +314223,7 @@
 ||site-news.site^$document
 ||site-nirvana-casino.fr^$document
 ||site-nv-casino.fr^$document
+||site-officiel-betify.fr^$document
 ||site-prime.fr^$document
 ||site4u.kz^$document
 ||siteameli.fr^$document
@@ -320591,6 +320621,7 @@
 ||spinbicasino.fr^$document
 ||spinbit-casino.fr^$document
 ||spinbob-casino.fr^$document
+||spinbob.fr^$document
 ||spinboggpyhtuhena.ga^$document
 ||spinbos.fr^$document
 ||spinboss-2026.fr^$document
@@ -320748,6 +320779,7 @@
 ||spinmama-online.fr^$document
 ||spinmama2.fr^$document
 ||spinmama3.fr^$document
+||spinmama5.fr^$document
 ||spinmamaapp.fr^$document
 ||spinmamabonus.fr^$document
 ||spinmamabonuscasino.fr^$document
@@ -334639,6 +334671,7 @@
 ||techsicecohempyou.cf^$document
 ||techsnfulsarenhiba.gq^$document
 ||techspazio.it^$document
+||techsupportchat.de^$document
 ||techswap.de^$document
 ||techtacarcums.tk^$document
 ||techtalk7.com^$document
@@ -341388,6 +341421,7 @@
 ||tifedulubi.ml^$document
 ||tifegeltpsokil.ml^$document
 ||tifenordlenfa.ga^$document
+||tiffany-france.fr^$document
 ||tiffanybeleuchtung.at^$document
 ||tiffanyfrance.fr^$document
 ||tiffanyparis.fr^$document
@@ -348233,7 +348267,6 @@
 ||transfield.ee^$document
 ||transformativtbibliotek.dk^$document
 ||transformingculture.eu^$document
-||transfsermarkt.de^$document
 ||transgendertallahassee.com^$document
 ||transhuman.xyz^$document
 ||transhumant.best^$document
@@ -350500,6 +350533,7 @@
 ||trustdice-fr.fr^$document
 ||trustdice1.fr^$document
 ||trustdicecasino.fr^$document
+||trusted-online-generic.com^$document
 ||trusted-sites.com^$document
 ||trustedallcbd.com^$document
 ||trustedcroatian.com^$document
@@ -359933,6 +359967,7 @@
 ||uttespisoto.tk^$document
 ||uttlin.xyz^$document
 ||uttorw.xyz^$document
+||uttpforum.st^$document
 ||uttudecembgan.tk^$document
 ||uttx40.shop^$document
 ||utu1gi.cyou^$document
@@ -379531,7 +379566,6 @@
 ||wikcs31.tokyo^$document
 ||wikdieprofpecro.gq^$document
 ||wikebygb.shop^$document
-||wikfinal.shop^$document
 ||wiki-mining.website^$document
 ||wiki-opel.ru^$document
 ||wiki-org.ru^$document
@@ -388892,6 +388926,7 @@
 ||xn--bapeespaa-s6a.com^$document
 ||xn--beautpriv-f4ae.fr^$document
 ||xn--beautstyle-f7a.fr^$document
+||xn--betify-application-tlcharger-urcb.fr^$document
 ||xn--bldina-cva.fr^$document
 ||xn--bornovoyage-ebb.fr^$document
 ||xn--boutiquelarivire-6pb.fr^$document

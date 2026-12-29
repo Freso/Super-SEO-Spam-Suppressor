@@ -87750,6 +87750,8 @@
 ::1 www.applicanttrackingsoftware.buzz
 ::1 applicatiltedmain.com
 ::1 www.applicatiltedmain.com
+::1 application-betify.fr
+::1 www.application-betify.fr
 ::1 application-esta.fr
 ::1 www.application-esta.fr
 ::1 application-g7.fr
@@ -87918,6 +87920,8 @@
 ::1 www.apps-clients-vocal.fr
 ::1 apps-ip.xyz
 ::1 www.apps-ip.xyz
+::1 apps-localiser.fr
+::1 www.apps-localiser.fr
 ::1 apps-mailorangebank.fr
 ::1 www.apps-mailorangebank.fr
 ::1 apps-nickel.fr
@@ -97520,8 +97524,6 @@
 ::1 www.auracasino.fr
 ::1 auraconventmean.com
 ::1 www.auraconventmean.com
-::1 auradeals.shop
-::1 www.auradeals.shop
 ::1 auralouf.xyz
 ::1 www.auralouf.xyz
 ::1 auray-communaute.fr
@@ -114484,26 +114486,42 @@
 ::1 www.betify--fr.fr
 ::1 betify-1.fr
 ::1 www.betify-1.fr
+::1 betify-10.fr
+::1 www.betify-10.fr
+::1 betify-11.fr
+::1 www.betify-11.fr
+::1 betify-8.fr
+::1 www.betify-8.fr
+::1 betify-9.fr
+::1 www.betify-9.fr
 ::1 betify-android.fr
 ::1 www.betify-android.fr
 ::1 betify-apk.fr
 ::1 www.betify-apk.fr
 ::1 betify-app.fr
 ::1 www.betify-app.fr
+::1 betify-application.fr
+::1 www.betify-application.fr
 ::1 betify-applicationbonus.fr
 ::1 www.betify-applicationbonus.fr
 ::1 betify-applicationconnexion.fr
 ::1 www.betify-applicationconnexion.fr
 ::1 betify-apps.fr
 ::1 www.betify-apps.fr
+::1 betify-avis-retrait.fr
+::1 www.betify-avis-retrait.fr
 ::1 betify-bonus-code.fr
 ::1 www.betify-bonus-code.fr
+::1 betify-bonus-de-bienvenue.fr
+::1 www.betify-bonus-de-bienvenue.fr
 ::1 betify-bonus.fr
 ::1 www.betify-bonus.fr
 ::1 betify-bonusconnexion.fr
 ::1 www.betify-bonusconnexion.fr
 ::1 betify-casino-app.fr
 ::1 www.betify-casino-app.fr
+::1 betify-casino-application.fr
+::1 www.betify-casino-application.fr
 ::1 betify-casino-avis.fr
 ::1 www.betify-casino-avis.fr
 ::1 betify-casino-bonus-fr.fr
@@ -114588,6 +114606,8 @@
 ::1 www.betify-casinos.fr
 ::1 betify-casinos1.fr
 ::1 www.betify-casinos1.fr
+::1 betify-code-promo.fr
+::1 www.betify-code-promo.fr
 ::1 betify-connexion.fr
 ::1 www.betify-connexion.fr
 ::1 betify-download-apk.fr
@@ -114618,6 +114638,8 @@
 ::1 www.betify-game.fr
 ::1 betify-games.fr
 ::1 www.betify-games.fr
+::1 betify-inscription.fr
+::1 www.betify-inscription.fr
 ::1 betify-ios.fr
 ::1 www.betify-ios.fr
 ::1 betify-jeu.fr
@@ -114626,6 +114648,8 @@
 ::1 www.betify-joue.fr
 ::1 betify-jouer.fr
 ::1 www.betify-jouer.fr
+::1 betify-live.fr
+::1 www.betify-live.fr
 ::1 betify-login.fr
 ::1 www.betify-login.fr
 ::1 betify-mobile.fr
@@ -114636,8 +114660,12 @@
 ::1 www.betify-officiel1.fr
 ::1 betify-officiel3.fr
 ::1 www.betify-officiel3.fr
+::1 betify-offre-de-bienvenue.fr
+::1 www.betify-offre-de-bienvenue.fr
 ::1 betify-online.fr
 ::1 www.betify-online.fr
+::1 betify-paris-sportif.fr
+::1 www.betify-paris-sportif.fr
 ::1 betify-paris.fr
 ::1 www.betify-paris.fr
 ::1 betify-ph.fr
@@ -114648,8 +114676,12 @@
 ::1 www.betify-pro.fr
 ::1 betify-promo.fr
 ::1 www.betify-promo.fr
+::1 betify-retrait-avis.fr
+::1 www.betify-retrait-avis.fr
 ::1 betify-review.fr
 ::1 www.betify-review.fr
+::1 betify-se-connecter.fr
+::1 www.betify-se-connecter.fr
 ::1 betify-sh.fr
 ::1 www.betify-sh.fr
 ::1 betify-sign-in.fr
@@ -114746,6 +114778,8 @@
 ::1 www.betifycasino3.fr
 ::1 betifycasino4.fr
 ::1 www.betifycasino4.fr
+::1 betifycasinobonus.fr
+::1 www.betifycasinobonus.fr
 ::1 betifycasinoconnexion.fr
 ::1 www.betifycasinoconnexion.fr
 ::1 betifycasinoenligne.fr
@@ -114786,6 +114820,8 @@
 ::1 www.betifyfrcasino.fr
 ::1 betifygame.fr
 ::1 www.betifygame.fr
+::1 betifyinscription.fr
+::1 www.betifyinscription.fr
 ::1 betifyjeu.fr
 ::1 www.betifyjeu.fr
 ::1 betifyjeux.fr
@@ -114812,6 +114848,8 @@
 ::1 www.betifys-french.fr
 ::1 betifysh.fr
 ::1 www.betifysh.fr
+::1 betifysite.fr
+::1 www.betifysite.fr
 ::1 betifysiteofficiel.fr
 ::1 www.betifysiteofficiel.fr
 ::1 betigma-casino.fr
@@ -128478,6 +128516,8 @@
 ::1 www.bottes-homme.fr
 ::1 bottes-noires.fr
 ::1 www.bottes-noires.fr
+::1 bottes-vernies.fr
+::1 www.bottes-vernies.fr
 ::1 bottescrispi.fr
 ::1 www.bottescrispi.fr
 ::1 bottesetsacs.fr
@@ -128498,6 +128538,8 @@
 ::1 www.bottines-fourrees.fr
 ::1 bottines-noires.fr
 ::1 www.bottines-noires.fr
+::1 bottines-talon-aiguille.fr
+::1 www.bottines-talon-aiguille.fr
 ::1 bottinesetmanteaux.fr
 ::1 www.bottinesetmanteaux.fr
 ::1 bottkannnesslisimant.cf
@@ -145286,6 +145328,8 @@
 ::1 www.cardibimatape.ml
 ::1 cardifbnpparibas.fr
 ::1 www.cardifbnpparibas.fr
+::1 cardigans-homme.fr
+::1 www.cardigans-homme.fr
 ::1 cardina68embrace.com
 ::1 www.cardina68embrace.com
 ::1 cardinal-casino.fr
@@ -149624,6 +149668,8 @@
 ::1 www.caspulesundby.tk
 ::1 casquade.fr
 ::1 www.casquade.fr
+::1 casquette-homme.fr
+::1 www.casquette-homme.fr
 ::1 casquetteoutlet.fr
 ::1 www.casquetteoutlet.fr
 ::1 casquetteshop.fr
@@ -173514,6 +173560,8 @@
 ::1 www.code-promo-amazon.fr
 ::1 code-promo-betify-casino.fr
 ::1 www.code-promo-betify-casino.fr
+::1 code-promo-betify.fr
+::1 www.code-promo-betify.fr
 ::1 code.i-harness.com
 ::1 www.code.i-harness.com
 ::1 code911.top
@@ -173592,6 +173640,8 @@
 ::1 www.codenong.com
 ::1 codepcs.fr
 ::1 www.codepcs.fr
+::1 codepromobetify.fr
+::1 www.codepromobetify.fr
 ::1 coder-solution-jp.com
 ::1 www.coder-solution-jp.com
 ::1 coder-solution-ru.com
@@ -179756,6 +179806,8 @@
 ::1 www.connexion-banx0.fr
 ::1 connexion-banxo.fr
 ::1 www.connexion-banxo.fr
+::1 connexion-betify.fr
+::1 www.connexion-betify.fr
 ::1 connexion-bnp-paribas.fr
 ::1 www.connexion-bnp-paribas.fr
 ::1 connexion-bnpparibas-banque.fr
@@ -206074,8 +206126,6 @@
 ::1 www.depot-prime.fr
 ::1 depot-products.cyou
 ::1 www.depot-products.cyou
-::1 depot-sale.top
-::1 www.depot-sale.top
 ::1 depot-telechargementdubordereau.fr
 ::1 www.depot-telechargementdubordereau.fr
 ::1 depotabtaitiose.gq
@@ -223994,8 +224044,6 @@
 ::1 www.drenrentvibesthalffe.ga
 ::1 drensupptiriveno.tk
 ::1 www.drensupptiriveno.tk
-::1 dreodeutschland-de.com
-::1 www.dreodeutschland-de.com
 ::1 dreodeutschland.com
 ::1 www.dreodeutschland.com
 ::1 drepapretore.tk
@@ -239352,6 +239400,8 @@
 ::1 www.elitecasinofr.fr
 ::1 eliteforgetful.com
 ::1 www.eliteforgetful.com
+::1 elitefr.fr
+::1 www.elitefr.fr
 ::1 eliteherald.com
 ::1 www.eliteherald.com
 ::1 elitelosangeles.biz
@@ -300596,6 +300646,8 @@
 ::1 www.globalmvno.com
 ::1 globalpartners-ltd.com
 ::1 www.globalpartners-ltd.com
+::1 globalpharmacystore.com
+::1 www.globalpharmacystore.com
 ::1 globalpharmagrupocofares.buzz
 ::1 www.globalpharmagrupocofares.buzz
 ::1 globalpressitalia.it
@@ -304146,8 +304198,6 @@
 ::1 www.goodensolarenergylimited.com
 ::1 goodereader.com
 ::1 www.goodereader.com
-::1 goodersatzteileshop.com
-::1 www.goodersatzteileshop.com
 ::1 goodfaimomelta.tk
 ::1 www.goodfaimomelta.tk
 ::1 goodgecolachi.ml
@@ -334402,6 +334452,8 @@
 ::1 www.holzverkauf-lfl.shop
 ::1 holzwaermedirekt.de
 ::1 www.holzwaermedirekt.de
+::1 holzweilerfrance.fr
+::1 www.holzweilerfrance.fr
 ::1 holzwerke-unikat.de
 ::1 www.holzwerke-unikat.de
 ::1 holzwerks.de
@@ -390020,6 +390072,8 @@
 ::1 www.kiwhimattmodecomp.tk
 ::1 kiwi-web.it
 ::1 www.kiwi-web.it
+::1 kiwidrug.com
+::1 www.kiwidrug.com
 ::1 kiwifunk.com
 ::1 www.kiwifunk.com
 ::1 kiwihelme.de
@@ -415822,6 +415876,8 @@
 ::1 www.lilkxm.tokyo
 ::1 lille-ac.fr
 ::1 www.lille-ac.fr
+::1 lille-chu.fr
+::1 www.lille-chu.fr
 ::1 lille-fourriere.fr
 ::1 www.lille-fourriere.fr
 ::1 lille-ieseg.fr
@@ -463204,6 +463260,8 @@
 ::1 www.mrcgihosting.biz
 ::1 mrcls.pl
 ::1 www.mrcls.pl
+::1 mrcolis-suivi.fr
+::1 www.mrcolis-suivi.fr
 ::1 mrcpep.shop
 ::1 www.mrcpep.shop
 ::1 mrctny.work
@@ -490426,6 +490484,8 @@
 ::1 www.notification-assurance.fr
 ::1 notification-auto.fr
 ::1 www.notification-auto.fr
+::1 notification-bpaca-banquepopulaire.fr
+::1 www.notification-bpaca-banquepopulaire.fr
 ::1 notification-ca-aquitaine.fr
 ::1 www.notification-ca-aquitaine.fr
 ::1 notification-carefour.fr
@@ -504670,8 +504730,6 @@
 ::1 www.onewithmotherscareers.buzz
 ::1 oneworld99.com
 ::1 www.oneworld99.com
-::1 onex-trade.com
-::1 www.onex-trade.com
 ::1 onexapcona.tk
 ::1 www.onexapcona.tk
 ::1 onexception.dev
@@ -508644,8 +508702,6 @@
 ::1 www.orderflowers.xyz
 ::1 orderonceareanight.biz
 ::1 www.orderonceareanight.biz
-::1 orderrxstore.com
-::1 www.orderrxstore.com
 ::1 orders-prime.fr
 ::1 www.orders-prime.fr
 ::1 orderspointsheworks.biz
@@ -553512,8 +553568,6 @@
 ::1 www.prozdjecia.pl
 ::1 prozeltiolinbooti.cf
 ::1 www.prozeltiolinbooti.cf
-::1 prozess-profi.de
-::1 www.prozess-profi.de
 ::1 prozgagahydingmou.tk
 ::1 www.prozgagahydingmou.tk
 ::1 prozhardsweetjeanphoewen.cf
@@ -597820,6 +597874,8 @@
 ::1 www.roudpiguawhositick.tk
 ::1 roueklinesesor.tk
 ::1 www.roueklinesesor.tk
+::1 rouen-chu.fr
+::1 www.rouen-chu.fr
 ::1 rouen2008.fr
 ::1 www.rouen2008.fr
 ::1 roufenliagecahigh.gq
@@ -623500,6 +623556,8 @@
 ::1 www.shop-pharmaccie.fr
 ::1 shop-pharmacie-france.com
 ::1 www.shop-pharmacie-france.com
+::1 shop-pharmacie-france.net
+::1 www.shop-pharmacie-france.net
 ::1 shop-pierce.com
 ::1 www.shop-pierce.com
 ::1 shop-prime.fr
@@ -628384,6 +628442,8 @@
 ::1 www.site-nirvana-casino.fr
 ::1 site-nv-casino.fr
 ::1 www.site-nv-casino.fr
+::1 site-officiel-betify.fr
+::1 www.site-officiel-betify.fr
 ::1 site-prime.fr
 ::1 www.site-prime.fr
 ::1 site4u.kz
@@ -641178,6 +641238,8 @@
 ::1 www.spinbit-casino.fr
 ::1 spinbob-casino.fr
 ::1 www.spinbob-casino.fr
+::1 spinbob.fr
+::1 www.spinbob.fr
 ::1 spinboggpyhtuhena.ga
 ::1 www.spinboggpyhtuhena.ga
 ::1 spinbos.fr
@@ -641492,6 +641554,8 @@
 ::1 www.spinmama2.fr
 ::1 spinmama3.fr
 ::1 www.spinmama3.fr
+::1 spinmama5.fr
+::1 www.spinmama5.fr
 ::1 spinmamaapp.fr
 ::1 www.spinmamaapp.fr
 ::1 spinmamabonus.fr
@@ -669274,6 +669338,8 @@
 ::1 www.techsnfulsarenhiba.gq
 ::1 techspazio.it
 ::1 www.techspazio.it
+::1 techsupportchat.de
+::1 www.techsupportchat.de
 ::1 techswap.de
 ::1 www.techswap.de
 ::1 techtacarcums.tk
@@ -682772,6 +682838,8 @@
 ::1 www.tifegeltpsokil.ml
 ::1 tifenordlenfa.ga
 ::1 www.tifenordlenfa.ga
+::1 tiffany-france.fr
+::1 www.tiffany-france.fr
 ::1 tiffanybeleuchtung.at
 ::1 www.tiffanybeleuchtung.at
 ::1 tiffanyfrance.fr
@@ -696462,8 +696530,6 @@
 ::1 www.transformativtbibliotek.dk
 ::1 transformingculture.eu
 ::1 www.transformingculture.eu
-::1 transfsermarkt.de
-::1 www.transfsermarkt.de
 ::1 transgendertallahassee.com
 ::1 www.transgendertallahassee.com
 ::1 transhuman.xyz
@@ -700996,6 +701062,8 @@
 ::1 www.trustdice1.fr
 ::1 trustdicecasino.fr
 ::1 www.trustdicecasino.fr
+::1 trusted-online-generic.com
+::1 www.trusted-online-generic.com
 ::1 trusted-sites.com
 ::1 www.trusted-sites.com
 ::1 trustedallcbd.com
@@ -719862,6 +719930,8 @@
 ::1 www.uttlin.xyz
 ::1 uttorw.xyz
 ::1 www.uttorw.xyz
+::1 uttpforum.st
+::1 www.uttpforum.st
 ::1 uttudecembgan.tk
 ::1 www.uttudecembgan.tk
 ::1 uttx40.shop
@@ -759058,8 +759128,6 @@
 ::1 www.wikdieprofpecro.gq
 ::1 wikebygb.shop
 ::1 www.wikebygb.shop
-::1 wikfinal.shop
-::1 www.wikfinal.shop
 ::1 wiki-mining.website
 ::1 www.wiki-mining.website
 ::1 wiki-opel.ru
@@ -777780,6 +777848,8 @@
 ::1 www.xn--beautpriv-f4ae.fr
 ::1 xn--beautstyle-f7a.fr
 ::1 www.xn--beautstyle-f7a.fr
+::1 xn--betify-application-tlcharger-urcb.fr
+::1 www.xn--betify-application-tlcharger-urcb.fr
 ::1 xn--bldina-cva.fr
 ::1 www.xn--bldina-cva.fr
 ::1 xn--bornovoyage-ebb.fr

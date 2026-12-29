@@ -87750,6 +87750,8 @@
 0.0.0.0 www.applicanttrackingsoftware.buzz
 0.0.0.0 applicatiltedmain.com
 0.0.0.0 www.applicatiltedmain.com
+0.0.0.0 application-betify.fr
+0.0.0.0 www.application-betify.fr
 0.0.0.0 application-esta.fr
 0.0.0.0 www.application-esta.fr
 0.0.0.0 application-g7.fr
@@ -87918,6 +87920,8 @@
 0.0.0.0 www.apps-clients-vocal.fr
 0.0.0.0 apps-ip.xyz
 0.0.0.0 www.apps-ip.xyz
+0.0.0.0 apps-localiser.fr
+0.0.0.0 www.apps-localiser.fr
 0.0.0.0 apps-mailorangebank.fr
 0.0.0.0 www.apps-mailorangebank.fr
 0.0.0.0 apps-nickel.fr
@@ -97520,8 +97524,6 @@
 0.0.0.0 www.auracasino.fr
 0.0.0.0 auraconventmean.com
 0.0.0.0 www.auraconventmean.com
-0.0.0.0 auradeals.shop
-0.0.0.0 www.auradeals.shop
 0.0.0.0 auralouf.xyz
 0.0.0.0 www.auralouf.xyz
 0.0.0.0 auray-communaute.fr
@@ -114484,26 +114486,42 @@
 0.0.0.0 www.betify--fr.fr
 0.0.0.0 betify-1.fr
 0.0.0.0 www.betify-1.fr
+0.0.0.0 betify-10.fr
+0.0.0.0 www.betify-10.fr
+0.0.0.0 betify-11.fr
+0.0.0.0 www.betify-11.fr
+0.0.0.0 betify-8.fr
+0.0.0.0 www.betify-8.fr
+0.0.0.0 betify-9.fr
+0.0.0.0 www.betify-9.fr
 0.0.0.0 betify-android.fr
 0.0.0.0 www.betify-android.fr
 0.0.0.0 betify-apk.fr
 0.0.0.0 www.betify-apk.fr
 0.0.0.0 betify-app.fr
 0.0.0.0 www.betify-app.fr
+0.0.0.0 betify-application.fr
+0.0.0.0 www.betify-application.fr
 0.0.0.0 betify-applicationbonus.fr
 0.0.0.0 www.betify-applicationbonus.fr
 0.0.0.0 betify-applicationconnexion.fr
 0.0.0.0 www.betify-applicationconnexion.fr
 0.0.0.0 betify-apps.fr
 0.0.0.0 www.betify-apps.fr
+0.0.0.0 betify-avis-retrait.fr
+0.0.0.0 www.betify-avis-retrait.fr
 0.0.0.0 betify-bonus-code.fr
 0.0.0.0 www.betify-bonus-code.fr
+0.0.0.0 betify-bonus-de-bienvenue.fr
+0.0.0.0 www.betify-bonus-de-bienvenue.fr
 0.0.0.0 betify-bonus.fr
 0.0.0.0 www.betify-bonus.fr
 0.0.0.0 betify-bonusconnexion.fr
 0.0.0.0 www.betify-bonusconnexion.fr
 0.0.0.0 betify-casino-app.fr
 0.0.0.0 www.betify-casino-app.fr
+0.0.0.0 betify-casino-application.fr
+0.0.0.0 www.betify-casino-application.fr
 0.0.0.0 betify-casino-avis.fr
 0.0.0.0 www.betify-casino-avis.fr
 0.0.0.0 betify-casino-bonus-fr.fr
@@ -114588,6 +114606,8 @@
 0.0.0.0 www.betify-casinos.fr
 0.0.0.0 betify-casinos1.fr
 0.0.0.0 www.betify-casinos1.fr
+0.0.0.0 betify-code-promo.fr
+0.0.0.0 www.betify-code-promo.fr
 0.0.0.0 betify-connexion.fr
 0.0.0.0 www.betify-connexion.fr
 0.0.0.0 betify-download-apk.fr
@@ -114618,6 +114638,8 @@
 0.0.0.0 www.betify-game.fr
 0.0.0.0 betify-games.fr
 0.0.0.0 www.betify-games.fr
+0.0.0.0 betify-inscription.fr
+0.0.0.0 www.betify-inscription.fr
 0.0.0.0 betify-ios.fr
 0.0.0.0 www.betify-ios.fr
 0.0.0.0 betify-jeu.fr
@@ -114626,6 +114648,8 @@
 0.0.0.0 www.betify-joue.fr
 0.0.0.0 betify-jouer.fr
 0.0.0.0 www.betify-jouer.fr
+0.0.0.0 betify-live.fr
+0.0.0.0 www.betify-live.fr
 0.0.0.0 betify-login.fr
 0.0.0.0 www.betify-login.fr
 0.0.0.0 betify-mobile.fr
@@ -114636,8 +114660,12 @@
 0.0.0.0 www.betify-officiel1.fr
 0.0.0.0 betify-officiel3.fr
 0.0.0.0 www.betify-officiel3.fr
+0.0.0.0 betify-offre-de-bienvenue.fr
+0.0.0.0 www.betify-offre-de-bienvenue.fr
 0.0.0.0 betify-online.fr
 0.0.0.0 www.betify-online.fr
+0.0.0.0 betify-paris-sportif.fr
+0.0.0.0 www.betify-paris-sportif.fr
 0.0.0.0 betify-paris.fr
 0.0.0.0 www.betify-paris.fr
 0.0.0.0 betify-ph.fr
@@ -114648,8 +114676,12 @@
 0.0.0.0 www.betify-pro.fr
 0.0.0.0 betify-promo.fr
 0.0.0.0 www.betify-promo.fr
+0.0.0.0 betify-retrait-avis.fr
+0.0.0.0 www.betify-retrait-avis.fr
 0.0.0.0 betify-review.fr
 0.0.0.0 www.betify-review.fr
+0.0.0.0 betify-se-connecter.fr
+0.0.0.0 www.betify-se-connecter.fr
 0.0.0.0 betify-sh.fr
 0.0.0.0 www.betify-sh.fr
 0.0.0.0 betify-sign-in.fr
@@ -114746,6 +114778,8 @@
 0.0.0.0 www.betifycasino3.fr
 0.0.0.0 betifycasino4.fr
 0.0.0.0 www.betifycasino4.fr
+0.0.0.0 betifycasinobonus.fr
+0.0.0.0 www.betifycasinobonus.fr
 0.0.0.0 betifycasinoconnexion.fr
 0.0.0.0 www.betifycasinoconnexion.fr
 0.0.0.0 betifycasinoenligne.fr
@@ -114786,6 +114820,8 @@
 0.0.0.0 www.betifyfrcasino.fr
 0.0.0.0 betifygame.fr
 0.0.0.0 www.betifygame.fr
+0.0.0.0 betifyinscription.fr
+0.0.0.0 www.betifyinscription.fr
 0.0.0.0 betifyjeu.fr
 0.0.0.0 www.betifyjeu.fr
 0.0.0.0 betifyjeux.fr
@@ -114812,6 +114848,8 @@
 0.0.0.0 www.betifys-french.fr
 0.0.0.0 betifysh.fr
 0.0.0.0 www.betifysh.fr
+0.0.0.0 betifysite.fr
+0.0.0.0 www.betifysite.fr
 0.0.0.0 betifysiteofficiel.fr
 0.0.0.0 www.betifysiteofficiel.fr
 0.0.0.0 betigma-casino.fr
@@ -128478,6 +128516,8 @@
 0.0.0.0 www.bottes-homme.fr
 0.0.0.0 bottes-noires.fr
 0.0.0.0 www.bottes-noires.fr
+0.0.0.0 bottes-vernies.fr
+0.0.0.0 www.bottes-vernies.fr
 0.0.0.0 bottescrispi.fr
 0.0.0.0 www.bottescrispi.fr
 0.0.0.0 bottesetsacs.fr
@@ -128498,6 +128538,8 @@
 0.0.0.0 www.bottines-fourrees.fr
 0.0.0.0 bottines-noires.fr
 0.0.0.0 www.bottines-noires.fr
+0.0.0.0 bottines-talon-aiguille.fr
+0.0.0.0 www.bottines-talon-aiguille.fr
 0.0.0.0 bottinesetmanteaux.fr
 0.0.0.0 www.bottinesetmanteaux.fr
 0.0.0.0 bottkannnesslisimant.cf
@@ -145286,6 +145328,8 @@
 0.0.0.0 www.cardibimatape.ml
 0.0.0.0 cardifbnpparibas.fr
 0.0.0.0 www.cardifbnpparibas.fr
+0.0.0.0 cardigans-homme.fr
+0.0.0.0 www.cardigans-homme.fr
 0.0.0.0 cardina68embrace.com
 0.0.0.0 www.cardina68embrace.com
 0.0.0.0 cardinal-casino.fr
@@ -149624,6 +149668,8 @@
 0.0.0.0 www.caspulesundby.tk
 0.0.0.0 casquade.fr
 0.0.0.0 www.casquade.fr
+0.0.0.0 casquette-homme.fr
+0.0.0.0 www.casquette-homme.fr
 0.0.0.0 casquetteoutlet.fr
 0.0.0.0 www.casquetteoutlet.fr
 0.0.0.0 casquetteshop.fr
@@ -173514,6 +173560,8 @@
 0.0.0.0 www.code-promo-amazon.fr
 0.0.0.0 code-promo-betify-casino.fr
 0.0.0.0 www.code-promo-betify-casino.fr
+0.0.0.0 code-promo-betify.fr
+0.0.0.0 www.code-promo-betify.fr
 0.0.0.0 code.i-harness.com
 0.0.0.0 www.code.i-harness.com
 0.0.0.0 code911.top
@@ -173592,6 +173640,8 @@
 0.0.0.0 www.codenong.com
 0.0.0.0 codepcs.fr
 0.0.0.0 www.codepcs.fr
+0.0.0.0 codepromobetify.fr
+0.0.0.0 www.codepromobetify.fr
 0.0.0.0 coder-solution-jp.com
 0.0.0.0 www.coder-solution-jp.com
 0.0.0.0 coder-solution-ru.com
@@ -179756,6 +179806,8 @@
 0.0.0.0 www.connexion-banx0.fr
 0.0.0.0 connexion-banxo.fr
 0.0.0.0 www.connexion-banxo.fr
+0.0.0.0 connexion-betify.fr
+0.0.0.0 www.connexion-betify.fr
 0.0.0.0 connexion-bnp-paribas.fr
 0.0.0.0 www.connexion-bnp-paribas.fr
 0.0.0.0 connexion-bnpparibas-banque.fr
@@ -206074,8 +206126,6 @@
 0.0.0.0 www.depot-prime.fr
 0.0.0.0 depot-products.cyou
 0.0.0.0 www.depot-products.cyou
-0.0.0.0 depot-sale.top
-0.0.0.0 www.depot-sale.top
 0.0.0.0 depot-telechargementdubordereau.fr
 0.0.0.0 www.depot-telechargementdubordereau.fr
 0.0.0.0 depotabtaitiose.gq
@@ -223994,8 +224044,6 @@
 0.0.0.0 www.drenrentvibesthalffe.ga
 0.0.0.0 drensupptiriveno.tk
 0.0.0.0 www.drensupptiriveno.tk
-0.0.0.0 dreodeutschland-de.com
-0.0.0.0 www.dreodeutschland-de.com
 0.0.0.0 dreodeutschland.com
 0.0.0.0 www.dreodeutschland.com
 0.0.0.0 drepapretore.tk
@@ -239352,6 +239400,8 @@
 0.0.0.0 www.elitecasinofr.fr
 0.0.0.0 eliteforgetful.com
 0.0.0.0 www.eliteforgetful.com
+0.0.0.0 elitefr.fr
+0.0.0.0 www.elitefr.fr
 0.0.0.0 eliteherald.com
 0.0.0.0 www.eliteherald.com
 0.0.0.0 elitelosangeles.biz
@@ -300596,6 +300646,8 @@
 0.0.0.0 www.globalmvno.com
 0.0.0.0 globalpartners-ltd.com
 0.0.0.0 www.globalpartners-ltd.com
+0.0.0.0 globalpharmacystore.com
+0.0.0.0 www.globalpharmacystore.com
 0.0.0.0 globalpharmagrupocofares.buzz
 0.0.0.0 www.globalpharmagrupocofares.buzz
 0.0.0.0 globalpressitalia.it
@@ -304146,8 +304198,6 @@
 0.0.0.0 www.goodensolarenergylimited.com
 0.0.0.0 goodereader.com
 0.0.0.0 www.goodereader.com
-0.0.0.0 goodersatzteileshop.com
-0.0.0.0 www.goodersatzteileshop.com
 0.0.0.0 goodfaimomelta.tk
 0.0.0.0 www.goodfaimomelta.tk
 0.0.0.0 goodgecolachi.ml
@@ -334402,6 +334452,8 @@
 0.0.0.0 www.holzverkauf-lfl.shop
 0.0.0.0 holzwaermedirekt.de
 0.0.0.0 www.holzwaermedirekt.de
+0.0.0.0 holzweilerfrance.fr
+0.0.0.0 www.holzweilerfrance.fr
 0.0.0.0 holzwerke-unikat.de
 0.0.0.0 www.holzwerke-unikat.de
 0.0.0.0 holzwerks.de
@@ -390020,6 +390072,8 @@
 0.0.0.0 www.kiwhimattmodecomp.tk
 0.0.0.0 kiwi-web.it
 0.0.0.0 www.kiwi-web.it
+0.0.0.0 kiwidrug.com
+0.0.0.0 www.kiwidrug.com
 0.0.0.0 kiwifunk.com
 0.0.0.0 www.kiwifunk.com
 0.0.0.0 kiwihelme.de
@@ -415822,6 +415876,8 @@
 0.0.0.0 www.lilkxm.tokyo
 0.0.0.0 lille-ac.fr
 0.0.0.0 www.lille-ac.fr
+0.0.0.0 lille-chu.fr
+0.0.0.0 www.lille-chu.fr
 0.0.0.0 lille-fourriere.fr
 0.0.0.0 www.lille-fourriere.fr
 0.0.0.0 lille-ieseg.fr
@@ -463204,6 +463260,8 @@
 0.0.0.0 www.mrcgihosting.biz
 0.0.0.0 mrcls.pl
 0.0.0.0 www.mrcls.pl
+0.0.0.0 mrcolis-suivi.fr
+0.0.0.0 www.mrcolis-suivi.fr
 0.0.0.0 mrcpep.shop
 0.0.0.0 www.mrcpep.shop
 0.0.0.0 mrctny.work
@@ -490426,6 +490484,8 @@
 0.0.0.0 www.notification-assurance.fr
 0.0.0.0 notification-auto.fr
 0.0.0.0 www.notification-auto.fr
+0.0.0.0 notification-bpaca-banquepopulaire.fr
+0.0.0.0 www.notification-bpaca-banquepopulaire.fr
 0.0.0.0 notification-ca-aquitaine.fr
 0.0.0.0 www.notification-ca-aquitaine.fr
 0.0.0.0 notification-carefour.fr
@@ -504670,8 +504730,6 @@
 0.0.0.0 www.onewithmotherscareers.buzz
 0.0.0.0 oneworld99.com
 0.0.0.0 www.oneworld99.com
-0.0.0.0 onex-trade.com
-0.0.0.0 www.onex-trade.com
 0.0.0.0 onexapcona.tk
 0.0.0.0 www.onexapcona.tk
 0.0.0.0 onexception.dev
@@ -508644,8 +508702,6 @@
 0.0.0.0 www.orderflowers.xyz
 0.0.0.0 orderonceareanight.biz
 0.0.0.0 www.orderonceareanight.biz
-0.0.0.0 orderrxstore.com
-0.0.0.0 www.orderrxstore.com
 0.0.0.0 orders-prime.fr
 0.0.0.0 www.orders-prime.fr
 0.0.0.0 orderspointsheworks.biz
@@ -553512,8 +553568,6 @@
 0.0.0.0 www.prozdjecia.pl
 0.0.0.0 prozeltiolinbooti.cf
 0.0.0.0 www.prozeltiolinbooti.cf
-0.0.0.0 prozess-profi.de
-0.0.0.0 www.prozess-profi.de
 0.0.0.0 prozgagahydingmou.tk
 0.0.0.0 www.prozgagahydingmou.tk
 0.0.0.0 prozhardsweetjeanphoewen.cf
@@ -597820,6 +597874,8 @@
 0.0.0.0 www.roudpiguawhositick.tk
 0.0.0.0 roueklinesesor.tk
 0.0.0.0 www.roueklinesesor.tk
+0.0.0.0 rouen-chu.fr
+0.0.0.0 www.rouen-chu.fr
 0.0.0.0 rouen2008.fr
 0.0.0.0 www.rouen2008.fr
 0.0.0.0 roufenliagecahigh.gq
@@ -623500,6 +623556,8 @@
 0.0.0.0 www.shop-pharmaccie.fr
 0.0.0.0 shop-pharmacie-france.com
 0.0.0.0 www.shop-pharmacie-france.com
+0.0.0.0 shop-pharmacie-france.net
+0.0.0.0 www.shop-pharmacie-france.net
 0.0.0.0 shop-pierce.com
 0.0.0.0 www.shop-pierce.com
 0.0.0.0 shop-prime.fr
@@ -628384,6 +628442,8 @@
 0.0.0.0 www.site-nirvana-casino.fr
 0.0.0.0 site-nv-casino.fr
 0.0.0.0 www.site-nv-casino.fr
+0.0.0.0 site-officiel-betify.fr
+0.0.0.0 www.site-officiel-betify.fr
 0.0.0.0 site-prime.fr
 0.0.0.0 www.site-prime.fr
 0.0.0.0 site4u.kz
@@ -641178,6 +641238,8 @@
 0.0.0.0 www.spinbit-casino.fr
 0.0.0.0 spinbob-casino.fr
 0.0.0.0 www.spinbob-casino.fr
+0.0.0.0 spinbob.fr
+0.0.0.0 www.spinbob.fr
 0.0.0.0 spinboggpyhtuhena.ga
 0.0.0.0 www.spinboggpyhtuhena.ga
 0.0.0.0 spinbos.fr
@@ -641492,6 +641554,8 @@
 0.0.0.0 www.spinmama2.fr
 0.0.0.0 spinmama3.fr
 0.0.0.0 www.spinmama3.fr
+0.0.0.0 spinmama5.fr
+0.0.0.0 www.spinmama5.fr
 0.0.0.0 spinmamaapp.fr
 0.0.0.0 www.spinmamaapp.fr
 0.0.0.0 spinmamabonus.fr
@@ -669274,6 +669338,8 @@
 0.0.0.0 www.techsnfulsarenhiba.gq
 0.0.0.0 techspazio.it
 0.0.0.0 www.techspazio.it
+0.0.0.0 techsupportchat.de
+0.0.0.0 www.techsupportchat.de
 0.0.0.0 techswap.de
 0.0.0.0 www.techswap.de
 0.0.0.0 techtacarcums.tk
@@ -682772,6 +682838,8 @@
 0.0.0.0 www.tifegeltpsokil.ml
 0.0.0.0 tifenordlenfa.ga
 0.0.0.0 www.tifenordlenfa.ga
+0.0.0.0 tiffany-france.fr
+0.0.0.0 www.tiffany-france.fr
 0.0.0.0 tiffanybeleuchtung.at
 0.0.0.0 www.tiffanybeleuchtung.at
 0.0.0.0 tiffanyfrance.fr
@@ -696462,8 +696530,6 @@
 0.0.0.0 www.transformativtbibliotek.dk
 0.0.0.0 transformingculture.eu
 0.0.0.0 www.transformingculture.eu
-0.0.0.0 transfsermarkt.de
-0.0.0.0 www.transfsermarkt.de
 0.0.0.0 transgendertallahassee.com
 0.0.0.0 www.transgendertallahassee.com
 0.0.0.0 transhuman.xyz
@@ -700996,6 +701062,8 @@
 0.0.0.0 www.trustdice1.fr
 0.0.0.0 trustdicecasino.fr
 0.0.0.0 www.trustdicecasino.fr
+0.0.0.0 trusted-online-generic.com
+0.0.0.0 www.trusted-online-generic.com
 0.0.0.0 trusted-sites.com
 0.0.0.0 www.trusted-sites.com
 0.0.0.0 trustedallcbd.com
@@ -719862,6 +719930,8 @@
 0.0.0.0 www.uttlin.xyz
 0.0.0.0 uttorw.xyz
 0.0.0.0 www.uttorw.xyz
+0.0.0.0 uttpforum.st
+0.0.0.0 www.uttpforum.st
 0.0.0.0 uttudecembgan.tk
 0.0.0.0 www.uttudecembgan.tk
 0.0.0.0 uttx40.shop
@@ -759058,8 +759128,6 @@
 0.0.0.0 www.wikdieprofpecro.gq
 0.0.0.0 wikebygb.shop
 0.0.0.0 www.wikebygb.shop
-0.0.0.0 wikfinal.shop
-0.0.0.0 www.wikfinal.shop
 0.0.0.0 wiki-mining.website
 0.0.0.0 www.wiki-mining.website
 0.0.0.0 wiki-opel.ru
@@ -777780,6 +777848,8 @@
 0.0.0.0 www.xn--beautpriv-f4ae.fr
 0.0.0.0 xn--beautstyle-f7a.fr
 0.0.0.0 www.xn--beautstyle-f7a.fr
+0.0.0.0 xn--betify-application-tlcharger-urcb.fr
+0.0.0.0 www.xn--betify-application-tlcharger-urcb.fr
 0.0.0.0 xn--bldina-cva.fr
 0.0.0.0 www.xn--bldina-cva.fr
 0.0.0.0 xn--bornovoyage-ebb.fr
