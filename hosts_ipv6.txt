@@ -69974,6 +69974,8 @@
 ::1 www.agentur-hagemeier.de
 ::1 agenturawell.eu
 ::1 www.agenturawell.eu
+::1 agenturdienste-de.com
+::1 www.agenturdienste-de.com
 ::1 agentwayworkrecentlys.biz
 ::1 www.agentwayworkrecentlys.biz
 ::1 agentweakermental.com
@@ -71446,8 +71448,6 @@
 ::1 www.ai-concept.art
 ::1 ai-dreamgirls.com
 ::1 www.ai-dreamgirls.com
-::1 ai-energy.net
-::1 www.ai-energy.net
 ::1 ai-fantasy-art.com
 ::1 www.ai-fantasy-art.com
 ::1 ai-fantasy-art.com
@@ -98486,8 +98486,6 @@
 ::1 www.autoteilelogistikzentrum.eu
 ::1 autoteileonlineshop.com
 ::1 www.autoteileonlineshop.com
-::1 autoteilepilotpluss.de
-::1 www.autoteilepilotpluss.de
 ::1 autoteilepreisvergleich.org
 ::1 www.autoteilepreisvergleich.org
 ::1 autotimeit.buzz
@@ -120900,8 +120898,6 @@
 ::1 www.bitcoin-xact.fr
 ::1 bitcoinblackfriday.com
 ::1 www.bitcoinblackfriday.com
-::1 bitcoinera.app
-::1 www.bitcoinera.app
 ::1 bitcoinera.com
 ::1 www.bitcoinera.com
 ::1 bitcoinge.pw
@@ -124874,6 +124870,8 @@
 ::1 www.blumarksystems.pl
 ::1 blumcentrazame.ga
 ::1 www.blumcentrazame.ga
+::1 blumchemie.com
+::1 www.blumchemie.com
 ::1 blumeligaric.cf
 ::1 www.blumeligaric.cf
 ::1 blumen-fusshoeller.de
@@ -126744,6 +126742,10 @@
 ::1 www.boischauffage.shop
 ::1 boiscolomb.fr
 ::1 www.boiscolomb.fr
+::1 boisdirect24.fr
+::1 www.boisdirect24.fr
+::1 boisenergiecentre.com
+::1 www.boisenergiecentre.com
 ::1 boisforegnorodfi.cf
 ::1 www.boisforegnorodfi.cf
 ::1 boisleekguaverta.cf
@@ -127064,8 +127066,6 @@
 ::1 www.bomfynk.bar
 ::1 bomgawankind.tk
 ::1 www.bomgawankind.tk
-::1 bomiafx.com
-::1 www.bomiafx.com
 ::1 bomiljeogrillendchan.tk
 ::1 www.bomiljeogrillendchan.tk
 ::1 bomjjx.tokyo
@@ -189618,8 +189618,6 @@
 ::1 www.crocsfranceshop.fr
 ::1 crocsfrpromo.fr
 ::1 www.crocsfrpromo.fr
-::1 crocsoutlet.co.at
-::1 www.crocsoutlet.co.at
 ::1 crocsoutletparis.fr
 ::1 www.crocsoutletparis.fr
 ::1 crocss.fr
@@ -238866,8 +238864,6 @@
 ::1 www.elektriker-hilfe.at
 ::1 elektriker-hoffmeyer.de
 ::1 www.elektriker-hoffmeyer.de
-::1 elektriker-koc.at
-::1 www.elektriker-koc.at
 ::1 elektriker.lindens.at
 ::1 www.elektriker.lindens.at
 ::1 elektrimehed.ee
@@ -238898,6 +238894,8 @@
 ::1 www.elektro-willi.de
 ::1 elektro.aktiv24.at
 ::1 www.elektro.aktiv24.at
+::1 elektrocenters.de
+::1 www.elektrocenters.de
 ::1 elektrodomus.de
 ::1 www.elektrodomus.de
 ::1 elektroenergetika.info
@@ -241130,6 +241128,8 @@
 ::1 www.emlusj.tokyo
 ::1 emlxbcj.work
 ::1 www.emlxbcj.work
+::1 emma-keller.de
+::1 www.emma-keller.de
 ::1 emma-lingeri.dk
 ::1 www.emma-lingeri.dk
 ::1 emmabisodandle.cf
@@ -243746,6 +243746,8 @@
 ::1 www.ennqfd.rest
 ::1 ennrotcodomont.tk
 ::1 www.ennrotcodomont.tk
+::1 ennsbrunn.at
+::1 www.ennsbrunn.at
 ::1 ennsurobcremoded.tk
 ::1 www.ennsurobcremoded.tk
 ::1 ennucareso.tk
@@ -279622,8 +279624,6 @@
 ::1 www.frankcasino1.fr
 ::1 frankdeblok.fr
 ::1 www.frankdeblok.fr
-::1 franke-kaufhaus.de
-::1 www.franke-kaufhaus.de
 ::1 frankefahrrad.de
 ::1 www.frankefahrrad.de
 ::1 frankencamping.de
@@ -289136,8 +289136,6 @@
 ::1 www.gamestools.info
 ::1 gamestopde.com
 ::1 www.gamestopde.com
-::1 gamestopland.com
-::1 www.gamestopland.com
 ::1 gamestwist.fr
 ::1 www.gamestwist.fr
 ::1 gamesuggestsowner.biz
@@ -304194,6 +304192,8 @@
 ::1 www.goodensolarenergylimited.com
 ::1 goodereader.com
 ::1 www.goodereader.com
+::1 goodersatzteileshop.com
+::1 www.goodersatzteileshop.com
 ::1 goodfaimomelta.tk
 ::1 www.goodfaimomelta.tk
 ::1 goodgecolachi.ml
@@ -334396,6 +334396,8 @@
 ::1 www.holzgutexpress.de
 ::1 holzhack-schnitzel.de
 ::1 www.holzhack-schnitzel.de
+::1 holzhandelpolen.de
+::1 www.holzhandelpolen.de
 ::1 holzhausenug.de
 ::1 www.holzhausenug.de
 ::1 holzheiz.com
@@ -335612,6 +335614,8 @@
 ::1 www.horsupptroublar.tk
 ::1 horszatirepsupp.ga
 ::1 www.horszatirepsupp.ga
+::1 hortapalo.com
+::1 www.hortapalo.com
 ::1 hortasehrvsetarcan.ga
 ::1 www.hortasehrvsetarcan.ga
 ::1 hortec.ee
@@ -365008,6 +365012,8 @@
 ::1 www.ivensidava.cf
 ::1 iveperranturfspir.tk
 ::1 www.iveperranturfspir.tk
+::1 ivermectin-apotheke.com
+::1 www.ivermectin-apotheke.com
 ::1 ivermectin.org
 ::1 www.ivermectin.org
 ::1 ivermectinkoupit.com
@@ -392970,6 +392976,8 @@
 ::1 www.konboobenreabo.cf
 ::1 koncafebvtip.cf
 ::1 www.koncafebvtip.cf
+::1 koncepta-shop.live
+::1 www.koncepta-shop.live
 ::1 kondispplunneuterf.ga
 ::1 www.kondispplunneuterf.ga
 ::1 konditorei-mohrholz.de
@@ -419248,6 +419256,8 @@
 ::1 www.livodotocer.gq
 ::1 livohaus.com
 ::1 www.livohaus.com
+::1 livorelle.shop
+::1 www.livorelle.shop
 ::1 livorno-freedating.space
 ::1 www.livorno-freedating.space
 ::1 livoro-deutschland.com
@@ -427368,6 +427378,8 @@
 ::1 www.luckeygnischengast.tk
 ::1 luckhash.org
 ::1 www.luckhash.org
+::1 lucki-elektro.com
+::1 www.lucki-elektro.com
 ::1 lucki.fr
 ::1 www.lucki.fr
 ::1 lucki31fr.fr
@@ -437264,6 +437276,8 @@
 ::1 www.mancutsstudentfact.biz
 ::1 manda-marketing.de
 ::1 www.manda-marketing.de
+::1 manda24.com
+::1 www.manda24.com
 ::1 mandabbpickmargrust.tk
 ::1 www.mandabbpickmargrust.tk
 ::1 mandabeztrusov.cf
@@ -438578,6 +438592,8 @@
 ::1 www.mardofeedsmaspegen.ga
 ::1 mardowndesmatchxy.ga
 ::1 www.mardowndesmatchxy.ga
+::1 marduenal.net
+::1 www.marduenal.net
 ::1 mareaparciote.cf
 ::1 www.mareaparciote.cf
 ::1 mareatanlinkdefheart.cf
@@ -439120,6 +439136,8 @@
 ::1 www.marktederterggrim.ml
 ::1 marktexpress.com
 ::1 www.marktexpress.com
+::1 marktfundus.com
+::1 www.marktfundus.com
 ::1 markthandcomrajiggslav.ga
 ::1 www.markthandcomrajiggslav.ga
 ::1 marktkarree-langenfeld.de
@@ -443374,6 +443392,8 @@
 ::1 www.medikusnn.ru
 ::1 medilink.xyz
 ::1 www.medilink.xyz
+::1 medimax-kiel.de
+::1 www.medimax-kiel.de
 ::1 medimaxstore.de
 ::1 www.medimaxstore.de
 ::1 medimocraftic.ee
@@ -455782,6 +455802,8 @@
 ::1 www.modellbauwerke.de
 ::1 modelleisenbahnrabatt.com
 ::1 www.modelleisenbahnrabatt.com
+::1 modelllok.com
+::1 www.modelllok.com
 ::1 modellsupplystore.com
 ::1 www.modellsupplystore.com
 ::1 modellzubehor.com
@@ -456040,8 +456062,6 @@
 ::1 www.moebelstil.com
 ::1 moebeluber.de
 ::1 www.moebeluber.de
-::1 moebelundgarten.com
-::1 www.moebelundgarten.com
 ::1 moebelundzubehoer.com
 ::1 www.moebelundzubehoer.com
 ::1 moebelverlosung.de
@@ -505392,6 +505412,8 @@
 ::1 www.onlineticket.fr
 ::1 onlinetoolsale.com
 ::1 www.onlinetoolsale.com
+::1 onlinetopgarden.com
+::1 www.onlinetopgarden.com
 ::1 onlinetreeningud.ee
 ::1 www.onlinetreeningud.ee
 ::1 onlinetruehd.agency
@@ -545582,8 +545604,6 @@
 ::1 www.premiumedelnicetrachtenmo.shop
 ::1 premiumfeuer.com
 ::1 www.premiumfeuer.com
-::1 premiumholzhandel.pl
-::1 www.premiumholzhandel.pl
 ::1 premiuminquiry.com
 ::1 www.premiuminquiry.com
 ::1 premiumpurchase.news
@@ -570808,8 +570828,6 @@
 ::1 www.rabattswix.de
 ::1 rabattwerkzeuge.com
 ::1 www.rabattwerkzeuge.com
-::1 rabattzelte.com
-::1 www.rabattzelte.com
 ::1 rabbailupufdoma.tk
 ::1 www.rabbailupufdoma.tk
 ::1 rabbbotychibench.tk
@@ -574674,6 +574692,8 @@
 ::1 www.rasenpro.com
 ::1 rasenrobo.com
 ::1 www.rasenrobo.com
+::1 rasenrobot.com
+::1 www.rasenrobot.com
 ::1 rasenshop24.com
 ::1 www.rasenshop24.com
 ::1 rasenstolz.com
@@ -581236,6 +581256,8 @@
 ::1 www.reinewsdwatun.gq
 ::1 reineygultuilos.ga
 ::1 www.reineygultuilos.ga
+::1 reinhard-hofegger.at
+::1 www.reinhard-hofegger.at
 ::1 reinholdmetall.ee
 ::1 www.reinholdmetall.ee
 ::1 reinholdrasenmaher.com
@@ -592762,8 +592784,6 @@
 ::1 www.ritualsecretododesligue.shop
 ::1 ritualshopper.com
 ::1 www.ritualshopper.com
-::1 ritualsnectar.shop
-::1 www.ritualsnectar.shop
 ::1 ritualsofself.shop
 ::1 www.ritualsofself.shop
 ::1 ritualsoutlet.fr
@@ -622452,8 +622472,6 @@
 ::1 www.sgefnawatersca.tk
 ::1 sgel.dk
 ::1 www.sgel.dk
-::1 sgelectrics24.com
-::1 www.sgelectrics24.com
 ::1 sgen-espace-client.fr
 ::1 www.sgen-espace-client.fr
 ::1 sgenacexberna.cf
@@ -625774,6 +625792,8 @@
 ::1 www.silaschepemestpet.tk
 ::1 silasila.tk
 ::1 www.silasila.tk
+::1 silbarkrift.com
+::1 www.silbarkrift.com
 ::1 silbecherila.tk
 ::1 www.silbecherila.tk
 ::1 silberschmuckpro.com
@@ -637074,8 +637094,6 @@
 ::1 www.solovair-fr.fr
 ::1 solovair-france.fr
 ::1 www.solovair-france.fr
-::1 solovair.at
-::1 www.solovair.at
 ::1 solovairbelgium.net
 ::1 www.solovairbelgium.net
 ::1 solovairbrasil.com
@@ -645506,6 +645524,8 @@
 ::1 www.stammeskleidung.de
 ::1 stammholz.com
 ::1 www.stammholz.com
+::1 stammholzhandel.pl
+::1 www.stammholzhandel.pl
 ::1 stamnesvingrenfo.tk
 ::1 www.stamnesvingrenfo.tk
 ::1 stampfetid.com
@@ -667434,6 +667454,8 @@
 ::1 www.tavorello.net
 ::1 tavorn.ru
 ::1 www.tavorn.ru
+::1 tavreskol.cloud
+::1 www.tavreskol.cloud
 ::1 tavxuj.tokyo
 ::1 www.tavxuj.tokyo
 ::1 tawacrolecint.tk
@@ -701102,6 +701124,8 @@
 ::1 www.trustonlinepharmacy.com
 ::1 trustpharm.to
 ::1 www.trustpharm.to
+::1 trustpharmsonline.com
+::1 www.trustpharmsonline.com
 ::1 trustpilot-fr.fr
 ::1 www.trustpilot-fr.fr
 ::1 trustss.com
@@ -701224,6 +701248,8 @@
 ::1 www.try0vg.cyou
 ::1 try2explore.com
 ::1 www.try2explore.com
+::1 trybal.net
+::1 www.trybal.net
 ::1 trybod.my.id
 ::1 www.trybod.my.id
 ::1 trycasmaloori.cf
@@ -728552,6 +728578,8 @@
 ::1 www.veltingdellra.tk
 ::1 veltriscapital.com
 ::1 www.veltriscapital.com
+::1 veltronprime24.com
+::1 www.veltronprime24.com
 ::1 velttemptavesinlie.gq
 ::1 www.velttemptavesinlie.gq
 ::1 velucrafounquikind.gq
@@ -804010,8 +804038,6 @@
 ::1 www.zenithwave.nl
 ::1 zenitybeauty.ro
 ::1 www.zenitybeauty.ro
-::1 zeniya.pro
-::1 www.zeniya.pro
 ::1 zenlinks.info
 ::1 www.zenlinks.info
 ::1 zenlisebezzterb.ml
@@ -809946,6 +809972,8 @@
 ::1 www.zuli.pm
 ::1 zuliconcklininex.ml
 ::1 www.zuliconcklininex.ml
+::1 zuljacek.pl
+::1 www.zuljacek.pl
 ::1 zulkba.bar
 ::1 www.zulkba.bar
 ::1 zulkba.rest
