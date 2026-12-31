@@ -65812,6 +65812,7 @@
 ||brennholzhochwald-de.com^$document
 ||brennholzhof-marktzeuln.de^$document
 ||brennholzkamin.de^$document
+||brennholzlager.com^$document
 ||brennholzmeister.de^$document
 ||brennholzmuscheid.com^$document
 ||brennholzrupp.de^$document
@@ -67681,6 +67682,7 @@
 ||buildingsevening.biz^$document
 ||buildingwealth.xyz^$document
 ||buildinpublic.site^$document
+||buildmaterialstore.com^$document
 ||buildproblemsalthoughs.mom^$document
 ||buildsmeetquestions.bar^$document
 ||buildspointsmothers.de^$document
@@ -78412,6 +78414,7 @@
 ||chalet-igloo.com^$document
 ||chaletin.eu^$document
 ||chalets-des-saules.fr^$document
+||chaletwelt.com^$document
 ||chalgporsilicep.tk^$document
 ||chalice84chewbac.men^$document
 ||chalidehb.com^$document
@@ -160741,6 +160744,7 @@
 ||hardwarebox.fr^$document
 ||hardwarefakeentertainment.com^$document
 ||hardwaretoolzone.de^$document
+||hardwarewelt.com^$document
 ||hardwarewerkzeugshop.com^$document
 ||hardwealthhartsubgaso.tk^$document
 ||hardwicudonge.tk^$document
@@ -217405,6 +217409,7 @@
 ||magisk.download^$document
 ||magisk.info^$document
 ||magisk.me^$document
+||magiskapk.net^$document
 ||magiskapp.com^$document
 ||magiskcn.com^$document
 ||magiskmanager.com^$document
@@ -219584,6 +219589,7 @@
 ||marktraverso.com^$document
 ||marktsmart.de^$document
 ||markvexo-ai.com^$document
+||markvexoki.at^$document
 ||markw4.cyou^$document
 ||marlaciroloo.tk^$document
 ||marlacumedet.ml^$document
@@ -232261,7 +232267,6 @@
 ||muckbootchaussures.fr^$document
 ||muckbootdanmark.com^$document
 ||muckbootsfrance.fr^$document
-||muckbootsosterreich.at^$document
 ||muckbootsoutletstore.de^$document
 ||muckbootssverige.com^$document
 ||muckih.tokyo^$document
@@ -297412,7 +297417,6 @@
 ||robooktahealth.cf^$document
 ||robopapoliter.ml^$document
 ||roborockfrance.fr^$document
-||roborockosterreich.at^$document
 ||roborocks.de^$document
 ||robosriegreenan.tk^$document
 ||robot-tonde-aspir.com^$document
@@ -303249,6 +303253,7 @@
 ||salefecupa.ml^$document
 ||saleforholiday.vin^$document
 ||salehasafdarglobalconsulting.com^$document
+||salehokasports.com^$document
 ||salejcb.de^$document
 ||salelcov.click^$document
 ||salemeds24.com^$document
@@ -312411,6 +312416,7 @@
 ||sidee.xyz^$document
 ||sideeyemothersdinner.xyz^$document
 ||sidehalfra.ga^$document
+||sideinstaller.com^$document
 ||sidencuchisoft.cf^$document
 ||sidening.my.id^$document
 ||sidennabarcha.tk^$document
@@ -328569,7 +328575,6 @@
 ||suvasegalrockchinf.tk^$document
 ||suvatie.xyz^$document
 ||suvcztc.bar^$document
-||suveneoutlet.com^$document
 ||suveravi.cf^$document
 ||suverbehorkindre.cf^$document
 ||suvesut.xyz^$document
@@ -332905,6 +332910,7 @@
 ||tannaeblacnersta.gq^$document
 ||tannalulalnati.tk^$document
 ||tannaverseeta.cf^$document
+||tanner-shoes.com^$document
 ||tannibabforktar.tk^$document
 ||tannighcetbera.tk^$document
 ||tannimurni.tk^$document
@@ -338862,6 +338868,7 @@
 ||thehenryrange.co.uk^$document
 ||thehepsttars.cf^$document
 ||theheraldnewstoday.com^$document
+||thehickorygolfer.com^$document
 ||thehiddenbay.com^$document
 ||thehiddenlibrary.xyz^$document
 ||thehjgja561e2p.biz^$document
@@ -358475,6 +358482,7 @@
 ||upangioringsleev.tk^$document
 ||upantanboonkdisc.tk^$document
 ||upanymmen.ml^$document
+||upap-papu.post^$document
 ||upaphaptimi.tk^$document
 ||upapver.my.id^$document
 ||upaq507.shop^$document
@@ -359983,6 +359991,7 @@
 ||uttespisoto.tk^$document
 ||uttlin.xyz^$document
 ||uttorw.xyz^$document
+||uttpforum.st^$document
 ||uttudecembgan.tk^$document
 ||uttx40.shop^$document
 ||utu1gi.cyou^$document
@@ -395363,6 +395372,7 @@
 ||ying997.com^$document
 ||ying998.com^$document
 ||ying999.com^$document
+||yinga-vital.de^$document
 ||yingfeidi.com^$document
 ||yinghuawang.com^$document
 ||yingkehz.com^$document

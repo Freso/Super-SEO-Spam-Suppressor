@@ -131620,6 +131620,8 @@
 ::1 www.brennholzhof-marktzeuln.de
 ::1 brennholzkamin.de
 ::1 www.brennholzkamin.de
+::1 brennholzlager.com
+::1 www.brennholzlager.com
 ::1 brennholzmeister.de
 ::1 www.brennholzmeister.de
 ::1 brennholzmuscheid.com
@@ -135358,6 +135360,8 @@
 ::1 www.buildingwealth.xyz
 ::1 buildinpublic.site
 ::1 www.buildinpublic.site
+::1 buildmaterialstore.com
+::1 www.buildmaterialstore.com
 ::1 buildproblemsalthoughs.mom
 ::1 www.buildproblemsalthoughs.mom
 ::1 buildsmeetquestions.bar
@@ -156820,6 +156824,8 @@
 ::1 www.chaletin.eu
 ::1 chalets-des-saules.fr
 ::1 www.chalets-des-saules.fr
+::1 chaletwelt.com
+::1 www.chaletwelt.com
 ::1 chalgporsilicep.tk
 ::1 www.chalgporsilicep.tk
 ::1 chalice84chewbac.men
@@ -321478,6 +321484,8 @@
 ::1 www.hardwarefakeentertainment.com
 ::1 hardwaretoolzone.de
 ::1 www.hardwaretoolzone.de
+::1 hardwarewelt.com
+::1 www.hardwarewelt.com
 ::1 hardwarewerkzeugshop.com
 ::1 www.hardwarewerkzeugshop.com
 ::1 hardwealthhartsubgaso.tk
@@ -434806,6 +434814,8 @@
 ::1 www.magisk.info
 ::1 magisk.me
 ::1 www.magisk.me
+::1 magiskapk.net
+::1 www.magiskapk.net
 ::1 magiskapp.com
 ::1 www.magiskapp.com
 ::1 magiskcn.com
@@ -439164,6 +439174,8 @@
 ::1 www.marktsmart.de
 ::1 markvexo-ai.com
 ::1 www.markvexo-ai.com
+::1 markvexoki.at
+::1 www.markvexoki.at
 ::1 markw4.cyou
 ::1 www.markw4.cyou
 ::1 marlaciroloo.tk
@@ -464518,8 +464530,6 @@
 ::1 www.muckbootdanmark.com
 ::1 muckbootsfrance.fr
 ::1 www.muckbootsfrance.fr
-::1 muckbootsosterreich.at
-::1 www.muckbootsosterreich.at
 ::1 muckbootsoutletstore.de
 ::1 www.muckbootsoutletstore.de
 ::1 muckbootssverige.com
@@ -594820,8 +594830,6 @@
 ::1 www.robopapoliter.ml
 ::1 roborockfrance.fr
 ::1 www.roborockfrance.fr
-::1 roborockosterreich.at
-::1 www.roborockosterreich.at
 ::1 roborocks.de
 ::1 www.roborocks.de
 ::1 robosriegreenan.tk
@@ -606494,6 +606502,8 @@
 ::1 www.saleforholiday.vin
 ::1 salehasafdarglobalconsulting.com
 ::1 www.salehasafdarglobalconsulting.com
+::1 salehokasports.com
+::1 www.salehokasports.com
 ::1 salejcb.de
 ::1 www.salejcb.de
 ::1 salelcov.click
@@ -624818,6 +624828,8 @@
 ::1 www.sideeyemothersdinner.xyz
 ::1 sidehalfra.ga
 ::1 www.sidehalfra.ga
+::1 sideinstaller.com
+::1 www.sideinstaller.com
 ::1 sidencuchisoft.cf
 ::1 www.sidencuchisoft.cf
 ::1 sidening.my.id
@@ -657134,8 +657146,6 @@
 ::1 www.suvatie.xyz
 ::1 suvcztc.bar
 ::1 www.suvcztc.bar
-::1 suveneoutlet.com
-::1 www.suveneoutlet.com
 ::1 suveravi.cf
 ::1 www.suveravi.cf
 ::1 suverbehorkindre.cf
@@ -665806,6 +665816,8 @@
 ::1 www.tannalulalnati.tk
 ::1 tannaverseeta.cf
 ::1 www.tannaverseeta.cf
+::1 tanner-shoes.com
+::1 www.tanner-shoes.com
 ::1 tannibabforktar.tk
 ::1 www.tannibabforktar.tk
 ::1 tannighcetbera.tk
@@ -677720,6 +677732,8 @@
 ::1 www.thehepsttars.cf
 ::1 theheraldnewstoday.com
 ::1 www.theheraldnewstoday.com
+::1 thehickorygolfer.com
+::1 www.thehickorygolfer.com
 ::1 thehiddenbay.com
 ::1 www.thehiddenbay.com
 ::1 thehiddenlibrary.xyz
@@ -716946,6 +716960,8 @@
 ::1 www.upantanboonkdisc.tk
 ::1 upanymmen.ml
 ::1 www.upanymmen.ml
+::1 upap-papu.post
+::1 www.upap-papu.post
 ::1 upaphaptimi.tk
 ::1 www.upaphaptimi.tk
 ::1 upapver.my.id
@@ -719962,6 +719978,8 @@
 ::1 www.uttlin.xyz
 ::1 uttorw.xyz
 ::1 www.uttorw.xyz
+::1 uttpforum.st
+::1 www.uttpforum.st
 ::1 uttudecembgan.tk
 ::1 www.uttudecembgan.tk
 ::1 uttx40.shop
@@ -790722,6 +790740,8 @@
 ::1 www.ying998.com
 ::1 ying999.com
 ::1 www.ying999.com
+::1 yinga-vital.de
+::1 www.yinga-vital.de
 ::1 yingfeidi.com
 ::1 www.yingfeidi.com
 ::1 yinghuawang.com

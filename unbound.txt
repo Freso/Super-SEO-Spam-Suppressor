@@ -65677,6 +65677,7 @@ local-zone: "brennholzhaus.de" always_refuse
 local-zone: "brennholzhochwald-de.com" always_refuse
 local-zone: "brennholzhof-marktzeuln.de" always_refuse
 local-zone: "brennholzkamin.de" always_refuse
+local-zone: "brennholzlager.com" always_refuse
 local-zone: "brennholzmeister.de" always_refuse
 local-zone: "brennholzmuscheid.com" always_refuse
 local-zone: "brennholzrupp.de" always_refuse
@@ -67546,6 +67547,7 @@ local-zone: "buildingscompany.biz" always_refuse
 local-zone: "buildingsevening.biz" always_refuse
 local-zone: "buildingwealth.xyz" always_refuse
 local-zone: "buildinpublic.site" always_refuse
+local-zone: "buildmaterialstore.com" always_refuse
 local-zone: "buildproblemsalthoughs.mom" always_refuse
 local-zone: "buildsmeetquestions.bar" always_refuse
 local-zone: "buildspointsmothers.de" always_refuse
@@ -78270,6 +78272,7 @@ local-zone: "chalenges.fr" always_refuse
 local-zone: "chalet-igloo.com" always_refuse
 local-zone: "chaletin.eu" always_refuse
 local-zone: "chalets-des-saules.fr" always_refuse
+local-zone: "chaletwelt.com" always_refuse
 local-zone: "chalgporsilicep.tk" always_refuse
 local-zone: "chalice84chewbac.men" always_refuse
 local-zone: "chalidehb.com" always_refuse
@@ -160423,6 +160426,7 @@ local-zone: "hardvirodrocan.ga" always_refuse
 local-zone: "hardwarebox.fr" always_refuse
 local-zone: "hardwarefakeentertainment.com" always_refuse
 local-zone: "hardwaretoolzone.de" always_refuse
+local-zone: "hardwarewelt.com" always_refuse
 local-zone: "hardwarewerkzeugshop.com" always_refuse
 local-zone: "hardwealthhartsubgaso.tk" always_refuse
 local-zone: "hardwicudonge.tk" always_refuse
@@ -216993,6 +216997,7 @@ local-zone: "magischesparfum.de" always_refuse
 local-zone: "magisk.download" always_refuse
 local-zone: "magisk.info" always_refuse
 local-zone: "magisk.me" always_refuse
+local-zone: "magiskapk.net" always_refuse
 local-zone: "magiskapp.com" always_refuse
 local-zone: "magiskcn.com" always_refuse
 local-zone: "magiskmanager.com" always_refuse
@@ -219165,6 +219170,7 @@ local-zone: "marktranevlanreco.gq" always_refuse
 local-zone: "marktraverso.com" always_refuse
 local-zone: "marktsmart.de" always_refuse
 local-zone: "markvexo-ai.com" always_refuse
+local-zone: "markvexoki.at" always_refuse
 local-zone: "markw4.cyou" always_refuse
 local-zone: "marlaciroloo.tk" always_refuse
 local-zone: "marlacumedet.ml" always_refuse
@@ -231822,7 +231828,6 @@ local-zone: "muck-boots.fr" always_refuse
 local-zone: "muckbootchaussures.fr" always_refuse
 local-zone: "muckbootdanmark.com" always_refuse
 local-zone: "muckbootsfrance.fr" always_refuse
-local-zone: "muckbootsosterreich.at" always_refuse
 local-zone: "muckbootsoutletstore.de" always_refuse
 local-zone: "muckbootssverige.com" always_refuse
 local-zone: "muckih.tokyo" always_refuse
@@ -296816,7 +296821,6 @@ local-zone: "robomocoppa.ml" always_refuse
 local-zone: "robooktahealth.cf" always_refuse
 local-zone: "robopapoliter.ml" always_refuse
 local-zone: "roborockfrance.fr" always_refuse
-local-zone: "roborockosterreich.at" always_refuse
 local-zone: "roborocks.de" always_refuse
 local-zone: "robosriegreenan.tk" always_refuse
 local-zone: "robot-tonde-aspir.com" always_refuse
@@ -302650,6 +302654,7 @@ local-zone: "saleemrizwan.com" always_refuse
 local-zone: "salefecupa.ml" always_refuse
 local-zone: "saleforholiday.vin" always_refuse
 local-zone: "salehasafdarglobalconsulting.com" always_refuse
+local-zone: "salehokasports.com" always_refuse
 local-zone: "salejcb.de" always_refuse
 local-zone: "salelcov.click" always_refuse
 local-zone: "salemeds24.com" always_refuse
@@ -311797,6 +311802,7 @@ local-zone: "sidedistdofa.cf" always_refuse
 local-zone: "sidee.xyz" always_refuse
 local-zone: "sideeyemothersdinner.xyz" always_refuse
 local-zone: "sidehalfra.ga" always_refuse
+local-zone: "sideinstaller.com" always_refuse
 local-zone: "sidencuchisoft.cf" always_refuse
 local-zone: "sidening.my.id" always_refuse
 local-zone: "sidennabarcha.tk" always_refuse
@@ -327907,7 +327913,6 @@ local-zone: "suvalacerfe.gq" always_refuse
 local-zone: "suvasegalrockchinf.tk" always_refuse
 local-zone: "suvatie.xyz" always_refuse
 local-zone: "suvcztc.bar" always_refuse
-local-zone: "suveneoutlet.com" always_refuse
 local-zone: "suveravi.cf" always_refuse
 local-zone: "suverbehorkindre.cf" always_refuse
 local-zone: "suvesut.xyz" always_refuse
@@ -332237,6 +332242,7 @@ local-zone: "tanmykarnopusyn.gq" always_refuse
 local-zone: "tannaeblacnersta.gq" always_refuse
 local-zone: "tannalulalnati.tk" always_refuse
 local-zone: "tannaverseeta.cf" always_refuse
+local-zone: "tanner-shoes.com" always_refuse
 local-zone: "tannibabforktar.tk" always_refuse
 local-zone: "tannighcetbera.tk" always_refuse
 local-zone: "tannimurni.tk" always_refuse
@@ -338185,6 +338191,7 @@ local-zone: "thehealthyrituals.shop" always_refuse
 local-zone: "thehenryrange.co.uk" always_refuse
 local-zone: "thehepsttars.cf" always_refuse
 local-zone: "theheraldnewstoday.com" always_refuse
+local-zone: "thehickorygolfer.com" always_refuse
 local-zone: "thehiddenbay.com" always_refuse
 local-zone: "thehiddenlibrary.xyz" always_refuse
 local-zone: "thehjgja561e2p.biz" always_refuse
@@ -357761,6 +357768,7 @@ local-zone: "upanexbema.ga" always_refuse
 local-zone: "upangioringsleev.tk" always_refuse
 local-zone: "upantanboonkdisc.tk" always_refuse
 local-zone: "upanymmen.ml" always_refuse
+local-zone: "upap-papu.post" always_refuse
 local-zone: "upaphaptimi.tk" always_refuse
 local-zone: "upapver.my.id" always_refuse
 local-zone: "upaq507.shop" always_refuse
@@ -359268,6 +359276,7 @@ local-zone: "uttelywallutt.gq" always_refuse
 local-zone: "uttespisoto.tk" always_refuse
 local-zone: "uttlin.xyz" always_refuse
 local-zone: "uttorw.xyz" always_refuse
+local-zone: "uttpforum.st" always_refuse
 local-zone: "uttudecembgan.tk" always_refuse
 local-zone: "uttx40.shop" always_refuse
 local-zone: "utu1gi.cyou" always_refuse
@@ -394613,6 +394622,7 @@ local-zone: "ying996.com" always_refuse
 local-zone: "ying997.com" always_refuse
 local-zone: "ying998.com" always_refuse
 local-zone: "ying999.com" always_refuse
+local-zone: "yinga-vital.de" always_refuse
 local-zone: "yingfeidi.com" always_refuse
 local-zone: "yinghuawang.com" always_refuse
 local-zone: "yingkehz.com" always_refuse
