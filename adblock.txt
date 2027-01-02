@@ -64267,7 +64267,9 @@
 ||bottfirsramcompplanva.ml^$document
 ||bottgunmohemi.ml^$document
 ||bottines-compensees.fr^$document
+||bottines-dorees.fr^$document
 ||bottines-fourrees.fr^$document
+||bottines-leopard.fr^$document
 ||bottines-noires.fr^$document
 ||bottines-talon-aiguille.fr^$document
 ||bottinesetmanteaux.fr^$document
@@ -65783,6 +65785,7 @@
 ||brenner-berlin.com^$document
 ||brennholz-anhaenger.de^$document
 ||brennholz-brennstoff.com^$document
+||brennholz-cazenave.com^$document
 ||brennholz-forstservice-gilbert.de^$document
 ||brennholz-friedrich.com^$document
 ||brennholz-hans.de^$document
@@ -68273,7 +68276,6 @@
 ||burringcurtougi.ga^$document
 ||burriscu.xyz^$document
 ||burritigo.ml^$document
-||burritos-hermanos.de^$document
 ||burrlabragafibat.ml^$document
 ||burrosevis.ga^$document
 ||bursbenzosesel.gq^$document
@@ -68339,6 +68341,7 @@
 ||busconfrathenor.gq^$document
 ||buscpartrenzooreal.gq^$document
 ||busdetimadan.cf^$document
+||busdorf-handel.com^$document
 ||busebobsmepect.tk^$document
 ||busedidagentibb.cf^$document
 ||buseekotowesa.cf^$document
@@ -71399,6 +71402,7 @@
 ||calofourqui.gq^$document
 ||calooserwestperc.tk^$document
 ||caloriewalk.com^$document
+||calorlenastore.com^$document
 ||caloshyrockker.gq^$document
 ||calothecountpa.ga^$document
 ||caloubois.com^$document
@@ -87957,7 +87961,6 @@
 ||comfy.gift^$document
 ||comfy.icu^$document
 ||comfy.org^$document
-||comfyure.com^$document
 ||comgabalcompsi.tk^$document
 ||comgedicatchly.cf^$document
 ||comgegilsaba.tk^$document
@@ -98823,6 +98826,7 @@
 ||dachbet-casino-online.de^$document
 ||dachbet.fr^$document
 ||dachbetcasino.fr^$document
+||dachcamp.shop^$document
 ||dacheccessral.tk^$document
 ||dachfensterwartung.de^$document
 ||dachorsemontee.ga^$document
@@ -103072,6 +103076,7 @@
 ||depotchronpost.fr^$document
 ||depoz.company^$document
 ||depozit-mart.cyou^$document
+||deppe-brennholz.com^$document
 ||deppel.rest^$document
 ||deppestjupumo.tk^$document
 ||deppidentzardmillli.gq^$document
@@ -103571,7 +103576,6 @@
 ||dervaipedsaltsympba.ga^$document
 ||derviasaporchco.tk^$document
 ||dervibucningwhitt.ga^$document
-||dervixline.com^$document
 ||dervmk.tokyo^$document
 ||dervosemdiscsahan.tk^$document
 ||derwaramicmo.ml^$document
@@ -114805,6 +114809,7 @@
 ||e-baby.lv^$document
 ||e-beneficiairecnp.fr^$document
 ||e-bikehandel.de^$document
+||e-bikeholding.com^$document
 ||e-bikeholding.de^$document
 ||e-bikermarkt.de^$document
 ||e-bikesmkgmbh-de.com^$document
@@ -116839,6 +116844,7 @@
 ||ecooflow.shop^$document
 ||ecop.ee^$document
 ||ecopaper.ro^$document
+||ecopellets-dimerte.com^$document
 ||ecopmarkapa.tk^$document
 ||ecoposbie.ga^$document
 ||ecopus.co^$document
@@ -119467,6 +119473,7 @@
 ||elektrokueche.de^$document
 ||elektromedis.com^$document
 ||elektronikdesigner.de^$document
+||elektronikgmbh.de^$document
 ||elektronikoutlet.com^$document
 ||elektronikshopping.com^$document
 ||elektroniksigarashop.biz^$document
@@ -122295,6 +122302,7 @@
 ||entrax.fr^$document
 ||entrebaraplawpho.cf^$document
 ||entrelec.fr^$document
+||entrepotservajean.com^$document
 ||entrepreneur-individuel.fr^$document
 ||entrepreneurideas.buzz^$document
 ||entrepreneurmillenniumbrowse.com^$document
@@ -167209,6 +167217,7 @@
 ||holzhausenug.de^$document
 ||holzheiz.com^$document
 ||holzjosh.de^$document
+||holzkaminor.de^$document
 ||holzkerssenbrock.de^$document
 ||holzklima.de^$document
 ||holzkohler.com^$document
@@ -184404,6 +184413,7 @@
 ||jadorephotography.si^$document
 ||jadotupastfa.cf^$document
 ||jadowzg.tokyo^$document
+||jadrelzena.com^$document
 ||jadspro.live^$document
 ||jadsptxm.tokyo^$document
 ||jadudecters.tk^$document
@@ -191325,6 +191335,7 @@
 ||kaimobotito.tk^$document
 ||kaimosynsanon.gq^$document
 ||kaimrehvid.ee^$document
+||kainachtal.com^$document
 ||kainaldara.tk^$document
 ||kainosuppcijimha.tk^$document
 ||kaioland.com^$document
@@ -217993,9 +218004,11 @@
 ||maison-tregor.eu^$document
 ||maison.20minutes.fr^$document
 ||maisonalhambra.fr^$document
+||maisonbrival.fr^$document
 ||maisoncardin.fr^$document
 ||maisondescopeaux.fr^$document
 ||maisondoucefr.fr^$document
+||maisongalatee.fr^$document
 ||maisonkway.fr^$document
 ||maisonoutletbirkenstock.fr^$document
 ||maisonpierrecardin.fr^$document
@@ -218258,7 +218271,6 @@
 ||maleraperci.ga^$document
 ||malereelza.tk^$document
 ||malerfachbetrieb-bruegger.de^$document
-||malergeschaft.com^$document
 ||malerkabine-tp.dk^$document
 ||malerscreatsigto.gq^$document
 ||malerti.web.app^$document
@@ -221927,6 +221939,7 @@
 ||megadjzu.web.app^$document
 ||megafishwins-online.fr^$document
 ||megafishwinscasino.fr^$document
+||megafliesen24.de^$document
 ||megaflirtbook2.com^$document
 ||megagear.com.hk^$document
 ||megahandel.shop^$document
@@ -227627,6 +227640,7 @@
 ||mobile-wellnessoase.de^$document
 ||mobile2card.eu^$document
 ||mobileadv.com^$document
+||mobileakku.com^$document
 ||mobileappmarket.info^$document
 ||mobileautumn-point.xyz^$document
 ||mobileautumn-slot.xyz^$document
@@ -227814,6 +227828,7 @@
 ||mocantdexnibu.tk^$document
 ||mocanveti.tk^$document
 ||mocardistcogne.ga^$document
+||mocassin-beige.fr^$document
 ||mocatherhiltgi.ga^$document
 ||mocd9m4.cyou^$document
 ||mocend.xyz^$document
@@ -236960,6 +236975,7 @@
 ||naturaparkpalinuro.it^$document
 ||naturasailing.it^$document
 ||naturbaustoffe-onlineshop.de^$document
+||naturboischauffage.fr^$document
 ||naturdeko.dk^$document
 ||nature-experience.de^$document
 ||nature-handicap.eu^$document
@@ -245493,7 +245509,6 @@
 ||novatalent.agency^$document
 ||novator-consulting.com^$document
 ||novavitale.info^$document
-||novavitalia.de^$document
 ||novavitalis.info^$document
 ||novaws.es^$document
 ||novbox.buzz^$document
@@ -254372,6 +254387,7 @@
 ||orderedbeat.com^$document
 ||orderflowers.xyz^$document
 ||orderonceareanight.biz^$document
+||orderrxstore.com^$document
 ||orders-prime.fr^$document
 ||orderspointsheworks.biz^$document
 ||orderumbrella.com^$document
@@ -262049,6 +262065,7 @@
 ||paysandu.info^$document
 ||payscorifleb.gq^$document
 ||paysdepieces.fr^$document
+||paysderetzatlantique.fr^$document
 ||payseadetib.cf^$document
 ||paysebathte.cf^$document
 ||payseclbc.fr^$document
@@ -263581,6 +263598,7 @@
 ||pephovadooma.tk^$document
 ||pepihomedecor.xyz^$document
 ||pepiniere-valderdre.fr^$document
+||pepiteshop.fr^$document
 ||pepizm.rest^$document
 ||peplingguphentri.ml^$document
 ||pepminohaginnperr.tk^$document
@@ -270129,6 +270147,7 @@
 ||polyethylene.website^$document
 ||polyfill.io^$document
 ||polygon.com^$document
+||polygor.de^$document
 ||polygraphfrigilityfrigility.com^$document
 ||polyharmonic.site^$document
 ||polymarket-fr.fr^$document
@@ -277967,6 +277986,7 @@
 ||punchbow.com^$document
 ||puncheon.xyz^$document
 ||punchfinglamari.tk^$document
+||punchfitco.store^$document
 ||punching-magdeburg.de^$document
 ||punchlergehapar.tk^$document
 ||punchmilisobe.ml^$document
@@ -280939,7 +280959,6 @@
 ||qidaty.com^$document
 ||qide7k.cyou^$document
 ||qidewg.shop^$document
-||qidjrsgroup.shop^$document
 ||qidl1hp.shop^$document
 ||qidq.xyz^$document
 ||qie3p3t.shop^$document
@@ -290894,6 +290913,7 @@
 ||relais-col-is.fr^$document
 ||relais-colissimo.fr^$document
 ||relais-infos-services.fr^$document
+||relais-mondial.fr^$document
 ||relais-notification.fr^$document
 ||relais-planifier.com^$document
 ||relais-suivi.fr^$document
@@ -302945,6 +302965,7 @@
 ||safetyguard.dk^$document
 ||safetyguard.xyz^$document
 ||safetyks.com^$document
+||safetyundwork.com^$document
 ||safetywebgate.com^$document
 ||safewayus.com^$document
 ||safewebbrowsing-zone.com^$document
@@ -304642,6 +304663,7 @@
 ||sauformideti.ga^$document
 ||saugamovomime.ga^$document
 ||saugarbarcfitmoukh.gq^$document
+||saugerauto.com^$document
 ||saugetefos.tk^$document
 ||sauglitover.cf^$document
 ||saugloucawapten.gq^$document
@@ -305952,6 +305974,7 @@
 ||schraders-pension.de^$document
 ||schrannenhallemuenchen.buzz^$document
 ||schraubenhub.de^$document
+||schrauberp.com^$document
 ||schravenschilderwerken.nl^$document
 ||schrebergarten-finden.de^$document
 ||schreeu.tokyo^$document
@@ -314901,6 +314924,7 @@
 ||skimsfr.fr^$document
 ||skimsfrance.fr^$document
 ||skimsfrancefr.fr^$document
+||skimspolska.pl^$document
 ||skimsromania.com^$document
 ||skimss.at^$document
 ||skimssuomi.com^$document
@@ -322076,7 +322100,6 @@
 ||srxn8a.tokyo^$document
 ||srxsiq.shop^$document
 ||srybllo.tokyo^$document
-||srylab.bio^$document
 ||srzenq.cyou^$document
 ||srzje63.cyou^$document
 ||srzlfk.tokyo^$document
@@ -326338,6 +326361,7 @@
 ||sucbingkingpen.ga^$document
 ||sucbiophocimade.gq^$document
 ||succatetyfmu.tk^$document
+||succesdigitalpro.fr^$document
 ||success.ai^$document
 ||success.ai^$document
 ||success666.com^$document
@@ -338857,7 +338881,6 @@
 ||theharbourplace.com^$document
 ||theharityhild.buzz^$document
 ||thehealthyapron.com^$document
-||thehealthyrituals.shop^$document
 ||thehenryrange.co.uk^$document
 ||thehepsttars.cf^$document
 ||theheraldnewstoday.com^$document
@@ -346029,6 +346052,7 @@
 ||topgameserver.fr^$document
 ||topgartenservice.de^$document
 ||topgastronomie.com^$document
+||topgear.to^$document
 ||topgilosi.ml^$document
 ||topgirl.si^$document
 ||topgjq.tokyo^$document
@@ -349219,6 +349243,7 @@
 ||tretvicacofur.gq^$document
 ||tretymtrannomarthems.cf^$document
 ||treu8b.shop^$document
+||treubiss.shop^$document
 ||treudata-service.de^$document
 ||treuhand-cologne.de^$document
 ||treuhand-consulta.de^$document
@@ -357324,6 +357349,7 @@
 ||unite.ai^$document
 ||unite.ai^$document
 ||unitechnica.com^$document
+||unitednudesale.com^$document
 ||unitedweswing.com^$document
 ||unitel.xyz^$document
 ||unitfxcom.xyz^$document
@@ -388621,6 +388647,7 @@
 ||xmanpower.fr^$document
 ||xmasschmuck.com^$document
 ||xmate.pp.ua^$document
+||xmaxi-soins.fr^$document
 ||xmb.cc^$document
 ||xmbjqp.shop^$document
 ||xmbsiu.cyou^$document
